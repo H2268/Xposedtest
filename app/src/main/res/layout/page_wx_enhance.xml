@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/page_wx_enhance"
+    android:clipToPadding="false"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:overScrollMode="never">
+    <LinearLayout
+        android:orientation="vertical"
+        android:paddingTop="8dp"
+        android:paddingBottom="24dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp">
+        <TextView
+            android:textSize="12.5sp"
+            android:textColor="@color/brand_on_container"
+            android:background="@drawable/bg_pill"
+            android:paddingTop="10dp"
+            android:paddingBottom="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            android:text="防撤回、朋友圈去广告已默认开启 · 所有开关改动立即生效，无需重启微信"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"/>
+        <com.google.android.material.card.MaterialCardView style="@style/SectionCard">
+            <LinearLayout
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <TextView
+                    android:text="去广告与净化"
+                    style="@style/SectionCardTitle"/>
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/wx_mp_no_ad"
+                    android:text="公众号文章去广告（隐藏底部与文中广告）"
+                    style="@style/CardSwitch"/>
+                <View style="@style/CardDivider"/>
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/wx_biz_tl_no_ad"
+                    android:text="公众号信息流去广告（屏蔽订阅号列表广告卡片）"
+                    style="@style/CardSwitch"/>
+                <View style="@style/CardDivider"/>
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/wx_appbrand_no_ad"
+                    android:text="小程序通用去开屏广告（不影响激励视频）"
+                    style="@style/CardSwitch"/>
+                <View style="@style/CardDivider"/>
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/wx_skip_link_intercept"
+                    android:text="跳过外链安全拦截页（直接打开目标网址）"
+                    style="@style/CardSwitch"/>
+                <View style="@style/CardDivider"/>
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/wx_block_update"
+                    android:text="屏蔽微信版本更新弹窗（拦截升级提示页）"
+                    style="@style/CardSwitch"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView style="@style/SectionCard">
+            <LinearLayout
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <TextView
+                    android:text="聊天与消息体验"
+                    style="@style/SectionCardTitle"/>
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/wx_show_msg_time"
+                    android:text="每条消息显示精确发送时间（精确到秒）"
+                    style="@style/CardSwitch"/>
+                <View style="@style/CardDivider"/>
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/wx_block_pat"
+                    android:text="拍一拍防误触（双击头像时弹窗确认）"
+                    style="@style/CardSwitch"/>
+                <View style="@style/CardDivider"/>
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/wx_hide_typing"
+                    android:text="隐藏「对方正在输入…」（不上报打字状态）"
+                    style="@style/CardSwitch"/>
+                <View style="@style/CardDivider"/>
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/wx_original_img"
+                    android:text="发图默认勾选原图 + 点开自动加载原图"
+                    style="@style/CardSwitch"/>
+                <View style="@style/CardDivider"/>
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/wx_auto_pc_login"
+                    android:text="PC / Mac / Pad 扫码登录自动确认"
+                    style="@style/CardSwitch"/>
+                <View style="@style/CardDivider"/>
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/wx_unlimit_select"
+                    android:text="突破转发 9 人 / 聊天发图 9 张限制（99 人 / 30 张）"
+                    style="@style/CardSwitch"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView style="@style/SectionCard">
+            <LinearLayout
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <TextView
+                    android:text="语音、表情与朋友圈"
+                    style="@style/SectionCardTitle"/>
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/wx_auto_voice_text"
+                    android:text="收到语音自动转文字（气泡下方原生显示）"
+                    style="@style/CardSwitch"/>
+                <View style="@style/CardDivider"/>
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/wx_voice_enhance"
+                    android:text="语音转发 / 倍速 / 导出（长按语音菜单）"
+                    style="@style/CardSwitch"/>
+                <View style="@style/CardDivider"/>
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/wx_emoji_save"
+                    android:text="表情包保存原图 / 动图（长按菜单入口）"
+                    style="@style/CardSwitch"/>
+                <View style="@style/CardDivider"/>
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/wx_sns_no_fold"
+                    android:text="朋友圈防折叠（发长文与长评论不折叠）"
+                    style="@style/CardSwitch"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView style="@style/SectionCard">
+            <LinearLayout
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <TextView
+                    android:text="后台省电与精简"
+                    style="@style/SectionCardTitle"/>
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/wx_ps_sensor"
+                    android:text="后台传感器治理（自动释放加速度/陀螺仪，不影响听筒）"
+                    style="@style/CardSwitch"/>
+                <View style="@style/CardDivider"/>
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/wx_ps_preload"
+                    android:text="禁止小程序与 XWeb 后台预热（点开时再按需启动）"
+                    style="@style/CardSwitch"/>
+                <View style="@style/CardDivider"/>
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/wx_ps_finder_preload"
+                    android:text="禁止视频号后台预加载（不影响手动打开视频号）"
+                    style="@style/CardSwitch"/>
+                <View style="@style/CardDivider"/>
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/wx_ps_monitor"
+                    android:text="精简 Matrix 性能监控与 5 分钟流量统计唤醒"
+                    style="@style/CardSwitch"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+</ScrollView>

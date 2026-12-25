@@ -1,0 +1,27 @@
+# Built application files
+*.apk
+*.ap_
+*.aab
+
+# Signing keys
+*.keystore
+*.jks
+keystore.properties
+
+# Gradle / Build
+.gradle/
+build/
+app/build/
+captures/
+
+# Local / IDE configuration
+local.properties
+.idea/
+*.iml
+.DS_Store
+
+# Decompile extraction artifacts
+_extracted/
+_decompiled*/
+_smali_fix/
+_javac_errs.txt

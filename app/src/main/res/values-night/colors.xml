@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_card">#ff171b24</color>
+    <color name="bg_input">#ff1f2430</color>
+    <color name="bg_nav">#ff141820</color>
+    <color name="bg_page">#ff0e1117</color>
+    <color name="brand_container">#ff172554</color>
+    <color name="brand_on_container">#ffbfdbfe</color>
+    <color name="brand_on_primary">#ff0b1120</color>
+    <color name="brand_primary">#ff60a5fa</color>
+    <color name="brand_primary_dark">#ff3b82f6</color>
+    <color name="divider_subtle">#ff222836</color>
+    <color name="stroke_subtle">#ff262d3b</color>
+    <color name="text_hint">#ff6b7280</color>
+    <color name="text_primary">#fff3f4f6</color>
+    <color name="text_secondary">#ff9ca3af</color>
+</resources>

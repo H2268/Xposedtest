@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:icon="@drawable/ic_nav_wechat"
+        android:id="@+id/nav_wx_enhance"
+        android:title="微信增强"/>
+    <item
+        android:icon="@drawable/ic_nav_reply"
+        android:id="@+id/nav_ai_reply"
+        android:title="自动回复"/>
+    <item
+        android:icon="@drawable/ic_nav_model"
+        android:id="@+id/nav_ai_models"
+        android:title="模型配置"/>
+    <item
+        android:icon="@drawable/ic_nav_tools"
+        android:id="@+id/nav_system_tools"
+        android:title="系统工具"/>
+</menu>
