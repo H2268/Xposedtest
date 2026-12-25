@@ -124,7 +124,7 @@
                 <EditText
                     android:gravity="top"
                     android:id="@+id/ar_style"
-                    android:hint="短句连发、爱用「��」「我服了」、很少用句号"
+                    android:hint="短句连发、爱用「🐮」「我服了」、很少用句号"
                     android:minLines="2"
                     android:inputType="textMultiLine"
                     style="@style/RoundedInput"/>
