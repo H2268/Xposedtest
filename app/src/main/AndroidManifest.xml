@@ -48,8 +48,5 @@
         <meta-data
             android:name="xposedmodule"
             android:value="true" />
-        <meta-data
-            android:name="xposedsharedprefs"
-            android:value="true" />
     </application>
 </manifest>

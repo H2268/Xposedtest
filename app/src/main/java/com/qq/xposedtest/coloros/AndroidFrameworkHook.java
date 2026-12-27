@@ -36,6 +36,7 @@ public final class AndroidFrameworkHook {
         Intrinsics.checkNotNullParameter(lpparam, "lpparam");
         ClassLoader cl = lpparam.classLoader;
         Intrinsics.checkNotNull(cl);
+        hookAllowSelfPrefsAccess(cl);
         hookDisableFlagSecure(cl);
         hookRemove72hPassword(cl);
         hookRemoveAdbInstallConfirm(cl);
@@ -43,6 +44,62 @@ public final class AndroidFrameworkHook {
         hookAllowDowngrade(cl);
         hookRedirectBrowser(cl);
         hookClearOngoingNotif();
+    }
+
+    private final void hookAllowSelfPrefsAccess(ClassLoader cl) {
+        try {
+            int visCount = 0;
+            Class<?> appsFilterCls = XposedHelpers.findClassIfExists("com.android.server.pm.AppsFilterBase", cl);
+            if (appsFilterCls == null) {
+                appsFilterCls = XposedHelpers.findClassIfExists("com.android.server.pm.AppsFilter", cl);
+            }
+            if (appsFilterCls != null) {
+                XC_MethodHook allowVisibility = new XC_MethodHook() {
+                    @Override
+                    protected void beforeHookedMethod(XC_MethodHook.MethodHookParam param) {
+                        if (param.args == null) return;
+                        for (int i = param.args.length - 1; i >= 0; i--) {
+                            Object arg = param.args[i];
+                            if (arg == null) continue;
+                            try {
+                                Object pkg = XposedHelpers.callMethod(arg, "getPackageName");
+                                if ("com.qq.xposedtest".equals(pkg)) {
+                                    param.setResult(false);
+                                    return;
+                                }
+                            } catch (Throwable ignored) {}
+                        }
+                    }
+                };
+                visCount += XposedBridge.hookAllMethods(appsFilterCls, "shouldFilterApplicationInternal", allowVisibility).size();
+                visCount += XposedBridge.hookAllMethods(appsFilterCls, "shouldFilterApplication", allowVisibility).size();
+            }
+            int startupCount = 0;
+            Class<?> strategyCls = XposedHelpers.findClassIfExists("com.android.server.am.OplusAppStartupManager$OplusStartupStrategy", cl);
+            if (strategyCls != null) {
+                startupCount += XposedBridge.hookAllMethods(strategyCls, "inGlobalWhiteList", new XC_MethodHook() {
+                    @Override
+                    protected void beforeHookedMethod(XC_MethodHook.MethodHookParam param) {
+                        if (param.args != null && param.args.length > 0 && "com.qq.xposedtest".equals(param.args[0])) {
+                            param.setResult(true);
+                        }
+                    }
+                }).size();
+                startupCount += XposedBridge.hookAllMethods(strategyCls, "isDefaultAllowStart", new XC_MethodHook() {
+                    @Override
+                    protected void beforeHookedMethod(XC_MethodHook.MethodHookParam param) {
+                        if (param.args != null && param.args.length > 0 && param.args[0] instanceof android.content.pm.ApplicationInfo) {
+                            if ("com.qq.xposedtest".equals(((android.content.pm.ApplicationInfo) param.args[0]).packageName)) {
+                                param.setResult(true);
+                            }
+                        }
+                    }
+                }).size();
+            }
+            log("已安装模块配置跨进程放行 Hook (AppsFilter=" + visCount + ", Startup=" + startupCount + ")");
+        } catch (Throwable t) {
+            log("模块配置跨进程放行 Hook 失败: " + t);
+        }
     }
 
     private final void hookDisableFlagSecure(ClassLoader cl) {

@@ -158,56 +158,9 @@ public final class RemotePrefs implements SharedPreferences {
         public final SharedPreferences openModulePrefs(Context ctx, String fileName) {
             Intrinsics.checkNotNullParameter(ctx, "ctx");
             Intrinsics.checkNotNullParameter(fileName, "fileName");
-            try {
-                SharedPreferences worldSp = ctx.getSharedPreferences(fileName, 1);
-                if (worldSp.getAll().isEmpty()) {
-                    try {
-                        Result.Companion companion = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                        Companion companion2 = this;
-                        File file = new File(new File(ctx.getApplicationInfo().dataDir, "shared_prefs"), fileName + ".xml");
-                        if (file.isFile() && file.canRead()) {
-                            Map<String, Object> prefsXml = companion2.readPrefsXml(file);
-                            if (!prefsXml.isEmpty()) {
-                                SharedPreferences.Editor editorEdit = worldSp.edit();
-                                for (Map.Entry<String, Object> entry : prefsXml.entrySet()) {
-                                    String key = entry.getKey();
-                                    Object value = entry.getValue();
-                                    if (value instanceof Boolean) {
-                                        editorEdit.putBoolean(key, ((Boolean) value).booleanValue());
-                                    } else if (value instanceof Integer) {
-                                        editorEdit.putInt(key, ((Number) value).intValue());
-                                    } else if (value instanceof Long) {
-                                        editorEdit.putLong(key, ((Number) value).longValue());
-                                    } else if (value instanceof Float) {
-                                        editorEdit.putFloat(key, ((Number) value).floatValue());
-                                    } else if (value instanceof String) {
-                                        editorEdit.putString(key, (String) value);
-                                    } else if (value instanceof Set) {
-                                        LinkedHashSet linkedHashSet = new LinkedHashSet();
-                                        for (Object obj : (Set) value) {
-                                            if (obj instanceof String) {
-                                                linkedHashSet.add(obj);
-                                            }
-                                        }
-                                        editorEdit.putStringSet(key, linkedHashSet);
-                                    }
-                                }
-                                editorEdit.apply();
-                            }
-                        }
-                        com.qq.xposedtest.KtShim.Result.m3559constructorimpl(Unit.INSTANCE);
-                    } catch (Throwable th) {
-                        Result.Companion companion3 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                        com.qq.xposedtest.KtShim.Result.m3559constructorimpl(ResultKt.createFailure(th));
-                    }
-                }
-                Intrinsics.checkNotNull(worldSp);
-                return worldSp;
-            } catch (SecurityException e) {
-                SharedPreferences sharedPreferences = ctx.getSharedPreferences(fileName, 0);
-                Intrinsics.checkNotNullExpressionValue(sharedPreferences, "getSharedPreferences(...)");
-                return sharedPreferences;
-            }
+            SharedPreferences sharedPreferences = ctx.getSharedPreferences(fileName, 0);
+            Intrinsics.checkNotNullExpressionValue(sharedPreferences, "getSharedPreferences(...)");
+            return sharedPreferences;
         }
 
         /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */
@@ -461,16 +414,6 @@ public final class RemotePrefs implements SharedPreferences {
                 applySnapshot(all);
                 this.lastSuccessMs.set(System.currentTimeMillis());
                 return;
-            }
-            XSharedPreferences sp = getXsp();
-            if (sp != null) {
-                sp.reload();
-                Map<String, ?> all2 = sp.getAll();
-                if (all2 != null && !all2.isEmpty()) {
-                    applySnapshot(all2);
-                    this.lastSuccessMs.set(System.currentTimeMillis());
-                    return;
-                }
             }
             if (ctx != null && (res = ctx.getContentResolver().call(PrefsProvider.INSTANCE.getCONTENT_URI(), "getAll", this.fileName, (Bundle) null)) != null && (data = res.getBundle("data")) != null) {
                 ArrayList<String> stringArrayList = res.getStringArrayList("string_set_keys");
