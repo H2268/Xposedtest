@@ -65,8 +65,40 @@ public final class AutoReplyPrefs {
     private static final Pattern VISION_NAME = Pattern.compile("(?i)(\\d(\\.\\d)?v(\\b|-|$)|(^|[-_.])vl([-_.]|\\d|$)|vision|omni|glm-\\d+(\\.\\d+)?v)");
     public static final String[] MODEL_IDS = {"claude-opus-5-5", "claude-sonnet-5-5", "claude-haiku-5-5", "claude-fable-5-1"};
     public static final String[] MODEL_LABELS = {"Claude Opus 5.5（默认，聪明、速度适中）", "Claude Sonnet 5.5（更快，便宜一半）", "Claude Haiku 5.5（最快最便宜，质量一般）", "Claude Fable 5.1（最强，最贵最慢）"};
+    public static final String[] EFFORT_IDS = {"minimal", "low", "medium", "high"};
+    public static final String[] EFFORT_LABELS = {"最低（minimal，最快最省）", "低（low）", "中（medium）", "高（high，深度思考）"};
 
     private AutoReplyPrefs() {
+    }
+
+    public static String effortKey(String use) {
+        if ("memory".equals(use)) {
+            return "effort_memory";
+        }
+        if ("advisor".equals(use)) {
+            return "effort_advisor";
+        }
+        return "effort";
+    }
+
+    public static String defaultEffort(String use) {
+        return "advisor".equals(use) ? "medium" : "low";
+    }
+
+    public static String effort(SharedPreferences sp, String use) {
+        String v = sp.getString(effortKey(use), "");
+        return (v == null || v.isEmpty()) ? defaultEffort(use) : v;
+    }
+
+    public static int effortIndex(String effort) {
+        if (effort != null) {
+            for (int i = 0; i < EFFORT_IDS.length; i++) {
+                if (EFFORT_IDS[i].equalsIgnoreCase(effort)) {
+                    return i;
+                }
+            }
+        }
+        return 1;
     }
 
     public static int providerIndex(String id) {

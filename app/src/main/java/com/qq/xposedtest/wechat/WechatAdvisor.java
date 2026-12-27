@@ -1244,7 +1244,7 @@ public final class WechatAdvisor {
 
     private final void runGroupSummary(final Activity act, final String talker, final String rangeDesc, final long from, final int cap, final int min) {
         RemotePrefs p = prefs();
-        final ClaudeReplier.Llm llm = new ClaudeReplier.Llm(AutoReplyPrefs.llm(p, "advisor"));
+        final ClaudeReplier.Llm llm = new ClaudeReplier.Llm(AutoReplyPrefs.llm(p, "advisor"), AutoReplyPrefs.effort(p, "advisor"));
         String key = llm.key;
         Intrinsics.checkNotNullExpressionValue(key, "key");
         if (StringsKt.isBlank(key)) {
@@ -1847,7 +1847,7 @@ public final class WechatAdvisor {
         }
         this.unreadAdvice.remove(talker);
         RemotePrefs p = prefs();
-        final ClaudeReplier.Llm llm = new ClaudeReplier.Llm(AutoReplyPrefs.llm(p, "advisor"));
+        final ClaudeReplier.Llm llm = new ClaudeReplier.Llm(AutoReplyPrefs.llm(p, "advisor"), AutoReplyPrefs.effort(p, "advisor"));
         String string = p.getString("style_note", "");
         final String style = string == null ? "" : string;
         final String name = WechatData.INSTANCE.displayName(talker);
@@ -2594,7 +2594,7 @@ public final class WechatAdvisor {
             Toast.makeText($act, "AI 正在回复上一条，稍等一下", 0).show();
         } else {
             RemotePrefs p = this$0.prefs();
-            final ClaudeReplier.Llm llm = new ClaudeReplier.Llm(AutoReplyPrefs.llm(p, "advisor"));
+            final ClaudeReplier.Llm llm = new ClaudeReplier.Llm(AutoReplyPrefs.llm(p, "advisor"), AutoReplyPrefs.effort(p, "advisor"));
             String key = llm.key;
             Intrinsics.checkNotNullExpressionValue(key, "key");
             if (StringsKt.isBlank(key)) {

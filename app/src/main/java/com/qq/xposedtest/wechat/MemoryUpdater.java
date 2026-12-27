@@ -201,7 +201,7 @@ public final class MemoryUpdater {
                 if (MemoryUpdater.INSTANCE.blocked(remotePrefsOf, talker)) {
                     throw new IllegalStateException("对方在「永不」名单里，不更新记忆");
                 }
-                ClaudeReplier.Llm llm = new ClaudeReplier.Llm(AutoReplyPrefs.llm(remotePrefsOf, "memory"));
+                ClaudeReplier.Llm llm = new ClaudeReplier.Llm(AutoReplyPrefs.llm(remotePrefsOf, "memory"), AutoReplyPrefs.effort(remotePrefsOf, "memory"));
                 String key = llm.key;
                 Intrinsics.checkNotNullExpressionValue(key, "key");
                 if (StringsKt.isBlank(key)) {
@@ -316,7 +316,7 @@ public final class MemoryUpdater {
             if (blocked(remotePrefsOf, str2)) {
                 throw new IllegalStateException("对方在「永不」名单里，不建档");
             }
-            ClaudeReplier.Llm llm = new ClaudeReplier.Llm(AutoReplyPrefs.llm(remotePrefsOf, "memory"));
+            ClaudeReplier.Llm llm = new ClaudeReplier.Llm(AutoReplyPrefs.llm(remotePrefsOf, "memory"), AutoReplyPrefs.effort(remotePrefsOf, "memory"));
             String key = llm.key;
             Intrinsics.checkNotNullExpressionValue(key, "key");
             if (StringsKt.isBlank(key)) {

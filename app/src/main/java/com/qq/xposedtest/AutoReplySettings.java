@@ -182,6 +182,9 @@ public final class AutoReplySettings {
         pv.model.setOnItemSelectedListener(modelListener(sp, pv, "reply", refreshStatus));
         pv.modelMem.setOnItemSelectedListener(modelListener(sp, pv, "memory", refreshStatus));
         pv.modelAdv.setOnItemSelectedListener(modelListener(sp, pv, "advisor", refreshStatus));
+        bindEffort(a, sp, (Spinner) a.findViewById(R.id.ar_effort_reply), "reply");
+        bindEffort(a, sp, (Spinner) a.findViewById(R.id.ar_effort_memory), "memory");
+        bindEffort(a, sp, (Spinner) a.findViewById(R.id.ar_effort_advisor), "advisor");
         refresh.setOnClickListener(new View.OnClickListener() { // from class: com.qq.xposedtest.AutoReplySettings$$ExternalSyntheticLambda7
             @Override // android.view.View.OnClickListener
             public final void onClick(View view) {
@@ -654,6 +657,31 @@ public final class AutoReplySettings {
             return;
         }
         sp.edit().putString(saveKey, models.get(idx)).apply();
+    }
+
+    private static void bindEffort(Activity a, final SharedPreferences sp, Spinner sp2, final String use) {
+        if (sp2 == null) {
+            return;
+        }
+        ArrayAdapter<String> ad = new ArrayAdapter<>(a, 17367048, AutoReplyPrefs.EFFORT_LABELS);
+        ad.setDropDownViewResource(17367049);
+        sp2.setAdapter((SpinnerAdapter) ad);
+        final int[] curIdx = {AutoReplyPrefs.effortIndex(AutoReplyPrefs.effort(sp, use))};
+        sp2.setSelection(curIdx[0], false);
+        sp2.setOnItemSelectedListener(new AdapterView.OnItemSelectedListener() { // from class: com.qq.xposedtest.AutoReplySettings.EffortListener
+            @Override // android.widget.AdapterView.OnItemSelectedListener
+            public void onItemSelected(AdapterView<?> p, View v, int pos, long id) {
+                if (pos == curIdx[0]) {
+                    return;
+                }
+                curIdx[0] = pos;
+                sp.edit().putString(AutoReplyPrefs.effortKey(use), AutoReplyPrefs.EFFORT_IDS[pos]).apply();
+            }
+
+            @Override // android.widget.AdapterView.OnItemSelectedListener
+            public void onNothingSelected(AdapterView<?> p) {
+            }
+        });
     }
 
     private static void bindToggle(final Activity a, final SharedPreferences sp, CompoundButton btn, final String key, boolean def, final String label) {

@@ -139,6 +139,70 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content">
                 <TextView
+                    android:text="思考强度（Gemini / Claude）"
+                    style="@style/SectionCardTitle"/>
+                <TextView
+                    android:layout_marginTop="2dp"
+                    android:text="自动回复思考强度（默认低；选最低可提速省 token）"
+                    style="@style/AutoReplyLabel"/>
+                <FrameLayout
+                    android:background="@drawable/bg_input"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingStart="4dp"
+                    android:paddingEnd="4dp">
+                    <Spinner
+                        android:id="@+id/ar_effort_reply"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:minHeight="46dp"/>
+                </FrameLayout>
+                <TextView
+                    android:text="整理记忆 / 深度建档思考强度（默认低）"
+                    style="@style/AutoReplyLabel"/>
+                <FrameLayout
+                    android:background="@drawable/bg_input"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingStart="4dp"
+                    android:paddingEnd="4dp">
+                    <Spinner
+                        android:id="@+id/ar_effort_memory"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:minHeight="46dp"/>
+                </FrameLayout>
+                <TextView
+                    android:text="AI 参谋分析 / 讨论思考强度（默认中）"
+                    style="@style/AutoReplyLabel"/>
+                <FrameLayout
+                    android:background="@drawable/bg_input"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingStart="4dp"
+                    android:paddingEnd="4dp">
+                    <Spinner
+                        android:id="@+id/ar_effort_advisor"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:minHeight="46dp"/>
+                </FrameLayout>
+                <TextView
+                    android:textSize="11.5sp"
+                    android:textColor="@color/text_secondary"
+                    android:layout_marginTop="8dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="仅对支持思考强度的 Gemini / Claude 模型生效（Claude 选最低时自动按低处理）"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView style="@style/SectionCard">
+            <LinearLayout
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <TextView
                     android:text="多模态看图"
                     style="@style/SectionCardTitle"/>
                 <com.google.android.material.materialswitch.MaterialSwitch
