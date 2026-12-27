@@ -86,114 +86,117 @@
                 </LinearLayout>
                 <TextView
                     android:layout_marginTop="4dp"
-                    android:text="自动回复模型（要快，建议选便宜的普通模型）"
+                    android:text="自动回复（模型 / 思考强度，默认低）"
                     style="@style/AutoReplyLabel"/>
-                <FrameLayout
-                    android:background="@drawable/bg_input"
+                <LinearLayout
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
                     android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:paddingStart="4dp"
-                    android:paddingEnd="4dp">
-                    <Spinner
-                        android:id="@+id/ar_model"
-                        android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+                    <FrameLayout
+                        android:background="@drawable/bg_input"
+                        android:layout_width="0dp"
                         android:layout_height="wrap_content"
-                        android:minHeight="46dp"/>
-                </FrameLayout>
+                        android:layout_weight="1"
+                        android:paddingStart="4dp"
+                        android:paddingEnd="4dp">
+                        <Spinner
+                            android:id="@+id/ar_model"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:minHeight="46dp"/>
+                    </FrameLayout>
+                    <FrameLayout
+                        android:background="@drawable/bg_input"
+                        android:layout_width="92dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:paddingStart="2dp"
+                        android:paddingEnd="2dp">
+                        <Spinner
+                            android:id="@+id/ar_effort_reply"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:minHeight="46dp"/>
+                    </FrameLayout>
+                </LinearLayout>
                 <TextView
-                    android:text="整理记忆模型（后台跑，没选过就跟自动回复一样）"
+                    android:text="整理记忆 / 深度建档（模型 / 思考强度，默认低）"
                     style="@style/AutoReplyLabel"/>
-                <FrameLayout
-                    android:background="@drawable/bg_input"
+                <LinearLayout
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
                     android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:paddingStart="4dp"
-                    android:paddingEnd="4dp">
-                    <Spinner
-                        android:id="@+id/ar_model_mem"
-                        android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+                    <FrameLayout
+                        android:background="@drawable/bg_input"
+                        android:layout_width="0dp"
                         android:layout_height="wrap_content"
-                        android:minHeight="46dp"/>
-                </FrameLayout>
+                        android:layout_weight="1"
+                        android:paddingStart="4dp"
+                        android:paddingEnd="4dp">
+                        <Spinner
+                            android:id="@+id/ar_model_mem"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:minHeight="46dp"/>
+                    </FrameLayout>
+                    <FrameLayout
+                        android:background="@drawable/bg_input"
+                        android:layout_width="92dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:paddingStart="2dp"
+                        android:paddingEnd="2dp">
+                        <Spinner
+                            android:id="@+id/ar_effort_memory"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:minHeight="46dp"/>
+                    </FrameLayout>
+                </LinearLayout>
                 <TextView
-                    android:text="AI 参谋分析模型（手动点分析时用，可选更强的）"
+                    android:text="AI 参谋分析 / 讨论（模型 / 思考强度，默认中）"
                     style="@style/AutoReplyLabel"/>
-                <FrameLayout
-                    android:background="@drawable/bg_input"
+                <LinearLayout
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
                     android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:paddingStart="4dp"
-                    android:paddingEnd="4dp">
-                    <Spinner
-                        android:id="@+id/ar_model_adv"
-                        android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+                    <FrameLayout
+                        android:background="@drawable/bg_input"
+                        android:layout_width="0dp"
                         android:layout_height="wrap_content"
-                        android:minHeight="46dp"/>
-                </FrameLayout>
-            </LinearLayout>
-        </com.google.android.material.card.MaterialCardView>
-        <com.google.android.material.card.MaterialCardView style="@style/SectionCard">
-            <LinearLayout
-                android:orientation="vertical"
-                android:padding="16dp"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content">
-                <TextView
-                    android:text="思考强度（Gemini / Claude）"
-                    style="@style/SectionCardTitle"/>
-                <TextView
-                    android:layout_marginTop="2dp"
-                    android:text="自动回复思考强度（默认低；选最低可提速省 token）"
-                    style="@style/AutoReplyLabel"/>
-                <FrameLayout
-                    android:background="@drawable/bg_input"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:paddingStart="4dp"
-                    android:paddingEnd="4dp">
-                    <Spinner
-                        android:id="@+id/ar_effort_reply"
-                        android:layout_width="match_parent"
+                        android:layout_weight="1"
+                        android:paddingStart="4dp"
+                        android:paddingEnd="4dp">
+                        <Spinner
+                            android:id="@+id/ar_model_adv"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:minHeight="46dp"/>
+                    </FrameLayout>
+                    <FrameLayout
+                        android:background="@drawable/bg_input"
+                        android:layout_width="92dp"
                         android:layout_height="wrap_content"
-                        android:minHeight="46dp"/>
-                </FrameLayout>
-                <TextView
-                    android:text="整理记忆 / 深度建档思考强度（默认低）"
-                    style="@style/AutoReplyLabel"/>
-                <FrameLayout
-                    android:background="@drawable/bg_input"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:paddingStart="4dp"
-                    android:paddingEnd="4dp">
-                    <Spinner
-                        android:id="@+id/ar_effort_memory"
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:minHeight="46dp"/>
-                </FrameLayout>
-                <TextView
-                    android:text="AI 参谋分析 / 讨论思考强度（默认中）"
-                    style="@style/AutoReplyLabel"/>
-                <FrameLayout
-                    android:background="@drawable/bg_input"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:paddingStart="4dp"
-                    android:paddingEnd="4dp">
-                    <Spinner
-                        android:id="@+id/ar_effort_advisor"
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:minHeight="46dp"/>
-                </FrameLayout>
+                        android:layout_marginStart="8dp"
+                        android:paddingStart="2dp"
+                        android:paddingEnd="2dp">
+                        <Spinner
+                            android:id="@+id/ar_effort_advisor"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:minHeight="46dp"/>
+                    </FrameLayout>
+                </LinearLayout>
                 <TextView
                     android:textSize="11.5sp"
                     android:textColor="@color/text_secondary"
                     android:layout_marginTop="8dp"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="仅对支持思考强度的 Gemini / Claude 模型生效（Claude 选最低时自动按低处理）"/>
+                    android:text="右侧思考强度仅对支持的 Gemini / Claude 模型生效（Claude 选最低按低处理）"/>
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
         <com.google.android.material.card.MaterialCardView style="@style/SectionCard">

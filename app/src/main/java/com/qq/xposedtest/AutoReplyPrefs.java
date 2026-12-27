@@ -66,7 +66,7 @@ public final class AutoReplyPrefs {
     public static final String[] MODEL_IDS = {"claude-opus-5-5", "claude-sonnet-5-5", "claude-haiku-5-5", "claude-fable-5-1"};
     public static final String[] MODEL_LABELS = {"Claude Opus 5.5（默认，聪明、速度适中）", "Claude Sonnet 5.5（更快，便宜一半）", "Claude Haiku 5.5（最快最便宜，质量一般）", "Claude Fable 5.1（最强，最贵最慢）"};
     public static final String[] EFFORT_IDS = {"minimal", "low", "medium", "high"};
-    public static final String[] EFFORT_LABELS = {"最低（minimal，最快最省）", "低（low）", "中（medium）", "高（high，深度思考）"};
+    public static final String[] EFFORT_LABELS = {"最低", "低", "中", "高"};
 
     private AutoReplyPrefs() {
     }
