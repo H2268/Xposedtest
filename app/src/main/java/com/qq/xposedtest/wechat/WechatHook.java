@@ -358,3108 +358,606 @@ public final class WechatHook {
         return null;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Code duplicated, block: B:1001:0x09d6 A[EXC_TOP_SPLITTER, SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:1017:0x0838 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:1021:0x0913 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:1022:0x09ae A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:1023:0x09b2 A[EDGE_INSN: B:1023:0x09b2->B:254:0x09b2 BREAK  A[LOOP:4: B:240:0x094b->B:252:0x09a9], SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:1024:0x09a2 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:1025:0x0999 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:1028:0x1441 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:1030:0x14b9 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:1036:0x156c A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:1037:0x15f4 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:1038:0x15fa A[EDGE_INSN: B:1038:0x15fa->B:634:0x15fa BREAK  A[LOOP:9: B:614:0x1580->B:632:0x15ed], SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:1039:0x15dd A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:1040:0x15e6 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:1041:0x0b1b A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:1042:0x0b15 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:1043:0x0b09 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:1044:0x0b04 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:202:0x0839 A[Catch: all -> 0x0858, LOOP:2: B:189:0x07e7->B:202:0x0839, LOOP_END, TryCatch #27 {all -> 0x0858, blocks: (B:179:0x07cc, B:182:0x07d4, B:186:0x07de, B:188:0x07e4, B:190:0x07e9, B:192:0x07f9, B:194:0x0809, B:206:0x084c, B:202:0x0839, B:178:0x07c2, B:175:0x07b2), top: B:841:0x07ad, inners: #69 }] */
-    /* JADX WARN: Code duplicated, block: B:231:0x0909  */
-    /* JADX WARN: Code duplicated, block: B:234:0x090f A[Catch: all -> 0x0916, TRY_LEAVE, TryCatch #103 {all -> 0x0916, blocks: (B:218:0x08cc, B:229:0x0903, B:232:0x090b, B:234:0x090f, B:228:0x08f9, B:242:0x0951, B:244:0x0972), top: B:993:0x08cc }] */
-    /* JADX WARN: Code duplicated, block: B:242:0x0951 A[Catch: all -> 0x0916, TRY_ENTER, TryCatch #103 {all -> 0x0916, blocks: (B:218:0x08cc, B:229:0x0903, B:232:0x090b, B:234:0x090f, B:228:0x08f9, B:242:0x0951, B:244:0x0972), top: B:993:0x08cc }] */
-    /* JADX WARN: Code duplicated, block: B:244:0x0972 A[Catch: all -> 0x0916, TRY_LEAVE, TryCatch #103 {all -> 0x0916, blocks: (B:218:0x08cc, B:229:0x0903, B:232:0x090b, B:234:0x090f, B:228:0x08f9, B:242:0x0951, B:244:0x0972), top: B:993:0x08cc }] */
-    /* JADX WARN: Code duplicated, block: B:247:0x099b A[LOOP:5: B:243:0x0970->B:247:0x099b, LOOP_END] */
-    /* JADX WARN: Code duplicated, block: B:252:0x09a9 A[LOOP:4: B:240:0x094b->B:252:0x09a9, LOOP_END] */
-    /* JADX WARN: Code duplicated, block: B:281:0x0a43  */
-    /* JADX WARN: Code duplicated, block: B:289:0x0ac1 A[Catch: all -> 0x0b36, TryCatch #8 {all -> 0x0b36, blocks: (B:286:0x0a57, B:287:0x0abb, B:289:0x0ac1, B:291:0x0ad4, B:293:0x0af0, B:306:0x0b1f, B:308:0x0b25, B:296:0x0b06), top: B:803:0x0a57 }] */
-    /* JADX WARN: Code duplicated, block: B:291:0x0ad4 A[Catch: all -> 0x0b36, TryCatch #8 {all -> 0x0b36, blocks: (B:286:0x0a57, B:287:0x0abb, B:289:0x0ac1, B:291:0x0ad4, B:293:0x0af0, B:306:0x0b1f, B:308:0x0b25, B:296:0x0b06), top: B:803:0x0a57 }] */
-    /* JADX WARN: Code duplicated, block: B:293:0x0af0 A[Catch: all -> 0x0b36, TryCatch #8 {all -> 0x0b36, blocks: (B:286:0x0a57, B:287:0x0abb, B:289:0x0ac1, B:291:0x0ad4, B:293:0x0af0, B:306:0x0b1f, B:308:0x0b25, B:296:0x0b06), top: B:803:0x0a57 }] */
-    /* JADX WARN: Code duplicated, block: B:296:0x0b06 A[Catch: all -> 0x0b36, LOOP:12: B:292:0x0aee->B:296:0x0b06, LOOP_END, TryCatch #8 {all -> 0x0b36, blocks: (B:286:0x0a57, B:287:0x0abb, B:289:0x0ac1, B:291:0x0ad4, B:293:0x0af0, B:306:0x0b1f, B:308:0x0b25, B:296:0x0b06), top: B:803:0x0a57 }] */
-    /* JADX WARN: Code duplicated, block: B:299:0x0b0c  */
-    /* JADX WARN: Code duplicated, block: B:300:0x0b0e  */
-    /* JADX WARN: Code duplicated, block: B:304:0x0b16 A[LOOP:11: B:287:0x0abb->B:304:0x0b16, LOOP_END] */
-    /* JADX WARN: Code duplicated, block: B:308:0x0b25 A[Catch: all -> 0x0b36, TRY_LEAVE, TryCatch #8 {all -> 0x0b36, blocks: (B:286:0x0a57, B:287:0x0abb, B:289:0x0ac1, B:291:0x0ad4, B:293:0x0af0, B:306:0x0b1f, B:308:0x0b25, B:296:0x0b06), top: B:803:0x0a57 }] */
-    /* JADX WARN: Code duplicated, block: B:310:0x0b2e  */
-    /* JADX WARN: Code duplicated, block: B:316:0x0b90  */
-    /* JADX WARN: Code duplicated, block: B:326:0x0bfd  */
-    /* JADX WARN: Code duplicated, block: B:338:0x0c2c  */
-    /* JADX WARN: Code duplicated, block: B:343:0x0c62  */
-    /* JADX WARN: Code duplicated, block: B:359:0x0d0e  */
-    /* JADX WARN: Code duplicated, block: B:371:0x0d44  */
-    /* JADX WARN: Code duplicated, block: B:376:0x0d84  */
-    /* JADX WARN: Code duplicated, block: B:382:0x0de1  */
-    /* JADX WARN: Code duplicated, block: B:394:0x0e10  */
-    /* JADX WARN: Code duplicated, block: B:399:0x0e52  */
-    /* JADX WARN: Code duplicated, block: B:405:0x0ea1  */
-    /* JADX WARN: Code duplicated, block: B:417:0x0ed0  */
-    /* JADX WARN: Code duplicated, block: B:422:0x0f14  */
-    /* JADX WARN: Code duplicated, block: B:428:0x0f63  */
-    /* JADX WARN: Code duplicated, block: B:440:0x0f92  */
-    /* JADX WARN: Code duplicated, block: B:445:0x0fd8  */
-    /* JADX WARN: Code duplicated, block: B:451:0x1034  */
-    /* JADX WARN: Code duplicated, block: B:463:0x1063  */
-    /* JADX WARN: Code duplicated, block: B:468:0x10ab  */
-    /* JADX WARN: Code duplicated, block: B:477:0x117d  */
-    /* JADX WARN: Code duplicated, block: B:489:0x11ac  */
-    /* JADX WARN: Code duplicated, block: B:492:0x11b1  */
-    /* JADX WARN: Code duplicated, block: B:496:0x11fb  */
-    /* JADX WARN: Code duplicated, block: B:502:0x1254  */
-    /* JADX WARN: Code duplicated, block: B:514:0x1283  */
-    /* JADX WARN: Code duplicated, block: B:519:0x12cf  */
-    /* JADX WARN: Code duplicated, block: B:525:0x1335  */
-    /* JADX WARN: Code duplicated, block: B:537:0x1364  */
-    /* JADX WARN: Code duplicated, block: B:542:0x13b2  */
-    /* JADX WARN: Code duplicated, block: B:562:0x1437  */
-    /* JADX WARN: Code duplicated, block: B:565:0x143d A[Catch: all -> 0x1444, TRY_LEAVE, TryCatch #11 {all -> 0x1444, blocks: (B:549:0x13fa, B:560:0x1431, B:563:0x1439, B:565:0x143d, B:559:0x1427, B:573:0x14a4, B:583:0x14c3, B:585:0x14c9, B:594:0x1525, B:605:0x155c, B:608:0x1564, B:610:0x1568, B:604:0x1552, B:616:0x1586, B:618:0x15a7, B:620:0x15bf), top: B:809:0x13fa }] */
-    /* JADX WARN: Code duplicated, block: B:573:0x14a4 A[Catch: all -> 0x1444, TRY_ENTER, TRY_LEAVE, TryCatch #11 {all -> 0x1444, blocks: (B:549:0x13fa, B:560:0x1431, B:563:0x1439, B:565:0x143d, B:559:0x1427, B:573:0x14a4, B:583:0x14c3, B:585:0x14c9, B:594:0x1525, B:605:0x155c, B:608:0x1564, B:610:0x1568, B:604:0x1552, B:616:0x1586, B:618:0x15a7, B:620:0x15bf), top: B:809:0x13fa }] */
-    /* JADX WARN: Code duplicated, block: B:575:0x14b3  */
-    /* JADX WARN: Code duplicated, block: B:576:0x14b5  */
-    /* JADX WARN: Code duplicated, block: B:583:0x14c3 A[Catch: all -> 0x1444, TRY_ENTER, TryCatch #11 {all -> 0x1444, blocks: (B:549:0x13fa, B:560:0x1431, B:563:0x1439, B:565:0x143d, B:559:0x1427, B:573:0x14a4, B:583:0x14c3, B:585:0x14c9, B:594:0x1525, B:605:0x155c, B:608:0x1564, B:610:0x1568, B:604:0x1552, B:616:0x1586, B:618:0x15a7, B:620:0x15bf), top: B:809:0x13fa }] */
-    /* JADX WARN: Code duplicated, block: B:588:0x14d4  */
-    /* JADX WARN: Code duplicated, block: B:594:0x1525 A[Catch: all -> 0x1444, TRY_ENTER, TRY_LEAVE, TryCatch #11 {all -> 0x1444, blocks: (B:549:0x13fa, B:560:0x1431, B:563:0x1439, B:565:0x143d, B:559:0x1427, B:573:0x14a4, B:583:0x14c3, B:585:0x14c9, B:594:0x1525, B:605:0x155c, B:608:0x1564, B:610:0x1568, B:604:0x1552, B:616:0x1586, B:618:0x15a7, B:620:0x15bf), top: B:809:0x13fa }] */
-    /* JADX WARN: Code duplicated, block: B:607:0x1562  */
-    /* JADX WARN: Code duplicated, block: B:610:0x1568 A[Catch: all -> 0x1444, TRY_LEAVE, TryCatch #11 {all -> 0x1444, blocks: (B:549:0x13fa, B:560:0x1431, B:563:0x1439, B:565:0x143d, B:559:0x1427, B:573:0x14a4, B:583:0x14c3, B:585:0x14c9, B:594:0x1525, B:605:0x155c, B:608:0x1564, B:610:0x1568, B:604:0x1552, B:616:0x1586, B:618:0x15a7, B:620:0x15bf), top: B:809:0x13fa }] */
-    /* JADX WARN: Code duplicated, block: B:616:0x1586 A[Catch: all -> 0x1444, TRY_ENTER, TryCatch #11 {all -> 0x1444, blocks: (B:549:0x13fa, B:560:0x1431, B:563:0x1439, B:565:0x143d, B:559:0x1427, B:573:0x14a4, B:583:0x14c3, B:585:0x14c9, B:594:0x1525, B:605:0x155c, B:608:0x1564, B:610:0x1568, B:604:0x1552, B:616:0x1586, B:618:0x15a7, B:620:0x15bf), top: B:809:0x13fa }] */
-    /* JADX WARN: Code duplicated, block: B:618:0x15a7 A[Catch: all -> 0x1444, TryCatch #11 {all -> 0x1444, blocks: (B:549:0x13fa, B:560:0x1431, B:563:0x1439, B:565:0x143d, B:559:0x1427, B:573:0x14a4, B:583:0x14c3, B:585:0x14c9, B:594:0x1525, B:605:0x155c, B:608:0x1564, B:610:0x1568, B:604:0x1552, B:616:0x1586, B:618:0x15a7, B:620:0x15bf), top: B:809:0x13fa }] */
-    /* JADX WARN: Code duplicated, block: B:620:0x15bf A[Catch: all -> 0x1444, TRY_LEAVE, TryCatch #11 {all -> 0x1444, blocks: (B:549:0x13fa, B:560:0x1431, B:563:0x1439, B:565:0x143d, B:559:0x1427, B:573:0x14a4, B:583:0x14c3, B:585:0x14c9, B:594:0x1525, B:605:0x155c, B:608:0x1564, B:610:0x1568, B:604:0x1552, B:616:0x1586, B:618:0x15a7, B:620:0x15bf), top: B:809:0x13fa }] */
-    /* JADX WARN: Code duplicated, block: B:622:0x15d6  */
-    /* JADX WARN: Code duplicated, block: B:623:0x15d8  */
-    /* JADX WARN: Code duplicated, block: B:627:0x15df A[LOOP:10: B:617:0x15a5->B:627:0x15df, LOOP_END] */
-    /* JADX WARN: Code duplicated, block: B:632:0x15ed A[LOOP:9: B:614:0x1580->B:632:0x15ed, LOOP_END] */
-    /* JADX WARN: Code duplicated, block: B:637:0x1604 A[Catch: all -> 0x16aa, TRY_LEAVE, TryCatch #60 {all -> 0x16aa, blocks: (B:591:0x14d9, B:592:0x151f, B:613:0x1572, B:614:0x1580, B:635:0x15fc, B:637:0x1604), top: B:907:0x14d9 }] */
-    /* JADX WARN: Code duplicated, block: B:641:0x1640 A[Catch: all -> 0x1655, TryCatch #26 {all -> 0x1655, blocks: (B:639:0x162a, B:641:0x1640, B:643:0x1647), top: B:839:0x162a }] */
-    /* JADX WARN: Code duplicated, block: B:645:0x1650  */
-    /* JADX WARN: Code duplicated, block: B:649:0x16a0  */
-    /* JADX WARN: Code duplicated, block: B:652:0x16f5  */
-    /* JADX WARN: Code duplicated, block: B:657:0x1808  */
-    /* JADX WARN: Code duplicated, block: B:658:0x180d  */
-    /* JADX WARN: Code duplicated, block: B:661:0x1812  */
-    /* JADX WARN: Code duplicated, block: B:664:0x18ef  */
-    /* JADX WARN: Code duplicated, block: B:665:0x18f4  */
-    /* JADX WARN: Code duplicated, block: B:667:0x18f7  */
-    /* JADX WARN: Code duplicated, block: B:670:0x1905  */
-    /* JADX WARN: Code duplicated, block: B:671:0x190c  */
-    /* JADX WARN: Code duplicated, block: B:673:0x1910  */
-    /* JADX WARN: Code duplicated, block: B:674:0x1913  */
-    /* JADX WARN: Code duplicated, block: B:809:0x13fa A[EXC_TOP_SPLITTER, SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:847:0x0a4a A[EXC_TOP_SPLITTER, SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:907:0x14d9 A[EXC_TOP_SPLITTER, SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:917:0x1104 A[EXC_TOP_SPLITTER, SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:993:0x08cc A[EXC_TOP_SPLITTER, SYNTHETIC] */
     public final ResolvedWechatHooks resolveAllHooks(Application app, final ClassLoader cl) throws IOException {
-        String str = null;
-        String str2 = null;
-        String str3 = null;
-        Throwable th = null;
-        Method methodInstance = null;
-        String str4 = null;
-        Method method = null;
-        Method methodResolveAllHooks$lambda$123$findFirstMethod = null;
-        Method methodResolveAllHooks$lambda$123$findFirstMethod2 = null;
-        Method methodResolveAllHooks$lambda$123$findFirstMethod3 = null;
-        Method methodResolveAllHooks$lambda$123$findFirstMethod4 = null;
-        Method methodResolveAllHooks$lambda$123$findFirstMethod5 = null;
-        FindMethod findMethod = null;
-        MethodMatcher methodMatcher = null;
-        Class<?> declaringClass = null;
-        Method method2 = null;
-        Method method3 = null;
-        Method method4 = null;
-        Method methodInstance2 = null;
-        Method method5 = null;
-        Class<?> declaringClass2 = null;
-        Method method6 = null;
-        Method method7 = null;
-        Method method8 = null;
-        Method method9 = null;
-        Method methodInstance3 = null;
-        Method method10 = null;
-        Class cls = null;
-        Method method11 = null;
-        Method method12 = null;
-        Iterable<ClassData> iterableFindClass = null;
-        Collection arrayList = null;
-        int i = 0;
-        Iterator it = null;
-        Object obj = null;
-        Object uploadVoiceCls = null;
-        Method methodResolveAllHooks$lambda$123$findFirstMethod6 = null;
-        Method methodResolveAllHooks$lambda$123$findFirstMethod7 = null;
-        Class<?> declaringClass3 = null;
-        Constructor<?>[] declaredConstructors = null;
-        Constructor<?> constructor = null;
-        Class<?>[] parameterTypes = null;
-        Class<?> cls2 = null;
-        Class<?> cls3 = null;
-        Method method13 = null;
-        Method method14 = null;
-        int i2 = 0;
-        Iterator it2 = null;
-        Object next = null;
-        Method method15 = null;
-        Method method16 = null;
-        Method method17 = null;
-        int i3 = 0;
-        Iterator it3 = null;
-        int i4 = 0;
-        Object[] objArr = null;
-        int length = 0;
-        int i5 = 0;
-        boolean z = false;
-        int i6 = 0;
-        MethodData methodDataFirstOrNull = null;
-        Method method18 = null;
-        MethodData methodDataFirstOrNull2 = null;
-        Method method19 = null;
-        MethodData methodDataFirstOrNull3 = null;
-        Method method20 = null;
-        MethodData methodDataFirstOrNull4 = null;
-        Method method21 = null;
-        MethodData methodDataFirstOrNull5 = null;
-        Method method22 = null;
-        MethodData methodDataFirstOrNull6 = null;
-        Method method23 = null;
-        MethodData methodDataFirstOrNull7 = null;
-        MethodData methodDataFirstOrNull8 = null;
-        Method method24 = null;
-        Method method25 = null;
-        Object objM3559constructorimpl = null;
-        MethodData methodDataFirstOrNull9 = null;
-        Method method26 = null;
-        MethodData methodDataFirstOrNull10 = null;
-        Method method27 = null;
-        Iterable<ClassData> iterableFindClass2 = null;
-        Collection arrayList2 = null;
-        Iterator it4 = null;
-        Object next2 = null;
-        Class cls4 = null;
-        Class superclass = null;
-        Class cls5 = null;
-        Class cls6 = null;
-        Iterable<ClassData> iterableFindClass3 = null;
-        Collection arrayList3 = null;
-        Iterable iterable = null;
-        int i7 = 0;
-        Iterator it5 = null;
-        Object next3 = null;
-        Class<?> cls7 = null;
-        Method method28 = null;
-        Method methodInstance4 = null;
-        MethodData methodDataFirstOrNull11 = null;
-        Iterable iterable2 = null;
-        int i8 = 0;
-        Object[] objArr2 = null;
-        int length2 = 0;
-        int i9 = 0;
-        Iterator it6 = null;
-        boolean z2 = false;
-        Method method29 = null;
-        int i10 = 0;
-        int i11 = 0;
-        boolean z3 = false;
-        Iterable iterable3 = null;
-        Object objM3559constructorimpl2 = null;
-        Class cls8 = null;
-        Class cls9 = null;
-        String name = null;
-        Class cls10 = null;
-        String name2 = null;
-        Class cls11 = null;
-        String name3 = null;
-        String str5 = null;
-        boolean z4 = false;
-        Iterable iterable4 = null;
-        Object objM3559constructorimpl3 = null;
-        Class cls12 = null;
-        Object objM3559constructorimpl4 = null;
-        Object objM3559constructorimpl5 = null;
-        Object objM3559constructorimpl6 = null;
-        Object objM3559constructorimpl7 = null;
-        Object objM3559constructorimpl8 = null;
-        Object objM3559constructorimpl9 = null;
-        Object objM3559constructorimpl10 = null;
-        Object objM3559constructorimpl11 = null;
-        Object next4 = null;
-        int i12 = 0;
-        Iterator it7 = null;
-        Object[] objArr3 = null;
-        int length3 = 0;
-        int i13 = 0;
-        boolean z5 = false;
-        int i14 = 0;
-        int i15 = 0;
-        Iterable iterable5 = null;
-        Object objM3559constructorimpl12 = null;
-        Class cls13 = null;
-        Method[] declaredMethods = null;
-        Method method30 = null;
-        Class cls14 = null;
-        int i16 = 0;
-        int i17 = 0;
-        boolean z6 = false;
-        Object objM3559constructorimpl13 = null;
-        Iterable iterable6 = null;
-        MethodData methodData = null;
-        Object objM3559constructorimpl14 = null;
-        int i18 = 0;
-        ArrayList adQueryMethods = null;
         WechatDexCache cache = new WechatDexCache(app);
-        String str6 = "snsDelete";
         if (cache.isValid()) {
             Method insertM = cache.getMethod("insertMethod", cl);
             Method revokeM = cache.getMethod("revokeHandler", cl);
-            Class<?> cls15 = cache.getClass("sendMsgCls", cl);
+            Class<?> sendCls = cache.getClass("sendMsgCls", cl);
             if (insertM != null && revokeM != null) {
-                SenderHooks sender = buildSenderHooks(cls15, cache.getClass("queueCls", cl), cache.getMethod("queueGetter", cl));
+                SenderHooks sender = buildSenderHooks(sendCls, cache.getClass("queueCls", cl), cache.getMethod("queueGetter", cl));
                 logI("DexKit 缓存命中 [" + cache.getFingerprint() + "]");
-                return new ResolvedWechatHooks(insertM, revokeM, cache.getMethod("setRevokeContent", cl), cache.getMethod("snsFilterMethod", cl), cache.getMethod("snsExec", cl), cache.getMethod("snsDelete", cl), cache.getMethod("snsUpdate", cl), cache.getMethod("snsRawQuery", cl), cache.getMethod("insertAd", cl), cache.getMethods("adQueryMethods", cl), cache.getMethod("feedPageList", cl), cache.getMethod("sendPatMethod", cl), cache.getMethod("voiceTransformMethod", cl), cache.getMethod("voiceEnterMethod", cl), cache.getMethod("chatBindMethod", cl), cache.getMethod("snsCopyStateMethod", cl), cache.getMethod("emojiDecodeMethod", cl), cache.getMethod("silkSetSpeedMethod", cl), cache.getMethod("silkStartPlayMethod", cl), cache.getMethod("voiceForwardPrepMethod", cl), cache.getClass("uploadVoiceCls", cl), cache.getMethod("sendTypingMethod", cl), cache.getMethod("chatMenuCreateMethod", cl), cache.getMethod("chatMenuClickMethod", cl), cache.getMethod("appBrandSplashAdMethod", cl), cache.getMethod("bizAdOpenMethod", cl), cache.getMethod("bizAdRecOpenMethod", cl), cache.getMethod("bizAdOftenReadOpenMethod", cl), cache.getMethod("bizAdNotifyFrameSetMethod", cl), cache.getMethod("bizAdNotifyServerInfoMethod", cl), cache.getMethod("appBrandTryPreloadMethod", cl), cache.getMethod("appBrandPreloadNextMethod", cl), cache.getMethod("webViewPreloadMethod", cl), cache.getMethod("webViewPreloadEnableMethod", cl), cache.getMethod("finderTabPreloadEnableMethod", cl), cache.getMethod("matrixTracerStartMethod", cl), cache.getMethod("matrixPluginReportMethod", cl), cache.getMethod("matrixTrafficStartMethod", cl), sender);
+                return new ResolvedWechatHooks(
+                        insertM,
+                        revokeM,
+                        cache.getMethod("setRevokeContent", cl),
+                        cache.getMethod("snsFilterMethod", cl),
+                        cache.getMethod("snsExec", cl),
+                        cache.getMethod("snsDelete", cl),
+                        cache.getMethod("snsUpdate", cl),
+                        cache.getMethod("snsRawQuery", cl),
+                        cache.getMethod("insertAd", cl),
+                        cache.getMethods("adQueryMethods", cl),
+                        cache.getMethod("feedPageList", cl),
+                        cache.getMethod("sendPatMethod", cl),
+                        cache.getMethod("voiceTransformMethod", cl),
+                        cache.getMethod("voiceEnterMethod", cl),
+                        cache.getMethod("chatBindMethod", cl),
+                        cache.getMethod("snsCopyStateMethod", cl),
+                        cache.getMethod("emojiDecodeMethod", cl),
+                        cache.getMethod("silkSetSpeedMethod", cl),
+                        cache.getMethod("silkStartPlayMethod", cl),
+                        cache.getMethod("voiceForwardPrepMethod", cl),
+                        cache.getClass("uploadVoiceCls", cl),
+                        cache.getMethod("sendTypingMethod", cl),
+                        cache.getMethod("chatMenuCreateMethod", cl),
+                        cache.getMethod("chatMenuClickMethod", cl),
+                        cache.getMethod("appBrandSplashAdMethod", cl),
+                        cache.getMethod("bizAdOpenMethod", cl),
+                        cache.getMethod("bizAdRecOpenMethod", cl),
+                        cache.getMethod("bizAdOftenReadOpenMethod", cl),
+                        cache.getMethod("bizAdNotifyFrameSetMethod", cl),
+                        cache.getMethod("bizAdNotifyServerInfoMethod", cl),
+                        cache.getMethod("appBrandTryPreloadMethod", cl),
+                        cache.getMethod("appBrandPreloadNextMethod", cl),
+                        cache.getMethod("webViewPreloadMethod", cl),
+                        cache.getMethod("webViewPreloadEnableMethod", cl),
+                        cache.getMethod("finderTabPreloadEnableMethod", cl),
+                        cache.getMethod("matrixTracerStartMethod", cl),
+                        cache.getMethod("matrixPluginReportMethod", cl),
+                        cache.getMethod("matrixTrafficStartMethod", cl),
+                        sender);
             }
-            str = "adQueryMethods";
-            str2 = "insertAd";
-            str3 = "feedPageList";
-        } else {
-            str = "adQueryMethods";
-            str2 = "insertAd";
-            str3 = "feedPageList";
         }
-        String str7 = str3;
-        String str8 = str;
+
         logI("DexKit 缓存未命中，开始单次全量扫描 [" + cache.getFingerprint() + "]");
-        ArrayList adQueryMethods2 = new ArrayList();
-        Object queueCls = null;
+
+        Method insertMethod = null;
+        Method revokeHandler = null;
+        Method setRevokeContent = null;
+        Method snsFilterMethod = null;
+        Method snsExec = null;
+        Method snsDelete = null;
+        Method snsUpdate = null;
+        Method snsRawQuery = null;
+        Method insertAd = null;
+        List<Method> adQueryMethods = new ArrayList<>();
+        Method feedPageList = null;
+        Method sendPatMethod = null;
+        Method voiceTransformMethod = null;
+        Method voiceEnterMethod = null;
+        Method chatBindMethod = null;
+        Method snsCopyStateMethod = null;
+        Method emojiDecodeMethod = null;
+        Method silkSetSpeedMethod = null;
+        Method silkStartPlayMethod = null;
+        Method voiceForwardPrepMethod = null;
+        Class<?> uploadVoiceCls = null;
+        Method sendTypingMethod = null;
+        Method chatMenuCreateMethod = null;
+        Method chatMenuClickMethod = null;
+        Method appBrandSplashAdMethod = null;
+        Method bizAdOpenMethod = null;
+        Method bizAdRecOpenMethod = null;
+        Method bizAdOftenReadOpenMethod = null;
+        Method bizAdNotifyFrameSetMethod = null;
+        Method bizAdNotifyServerInfoMethod = null;
+        Method appBrandTryPreloadMethod = null;
+        Method appBrandPreloadNextMethod = null;
+        Method webViewPreloadMethod = null;
+        Method webViewPreloadEnableMethod = null;
+        Method finderTabPreloadEnableMethod = null;
+        Method matrixTracerStartMethod = null;
+        Method matrixPluginReportMethod = null;
+        Method matrixTrafficStartMethod = null;
+        Class<?> sendCls = null;
+        Class<?> queueCls = null;
+        Method queueGetter = null;
+
         System.loadLibrary("dexkit");
-        DexKitBridge dexKitBridgeCreate = DexKitBridge.Companion.create(cl, true);
+        DexKitBridge bridge = DexKitBridge.Companion.create(cl, true);
         try {
-            DexKitBridge dexKitBridge = dexKitBridgeCreate;
-            FindMethod findMethod2 = new FindMethod();
+            // 1. insertMethod
             try {
-                findMethod2.searchPackages("com.tencent.mm.storage");
-                MethodMatcher methodMatcher2 = new MethodMatcher();
-                String str9 = str2;
-                methodMatcher2.returnType(Long.TYPE);
-                methodMatcher2.usingStrings("check table name from id:%d table:%s getTableNameByLocalId:%s");
-                findMethod2.matcher(methodMatcher2);
-                Unit unit = Unit.INSTANCE;
-                MethodData methodDataFirstOrNull12 = dexKitBridge.findMethod(findMethod2).firstOrNull();
-                if (methodDataFirstOrNull12 == null || (methodInstance = methodDataFirstOrNull12.getMethodInstance(cl)) == null) {
-                    methodInstance = null;
-                } else {
-                    methodInstance.setAccessible(true);
-                    Unit unit2 = Unit.INSTANCE;
+                FindMethod fm = new FindMethod();
+                fm.searchPackages("com.tencent.mm.storage");
+                MethodMatcher mm = new MethodMatcher();
+                mm.returnType(Long.TYPE);
+                mm.usingStrings("check table name from id:%d table:%s getTableNameByLocalId:%s");
+                fm.matcher(mm);
+                insertMethod = firstNonCtorMethod(bridge, fm, cl);
+            } catch (Throwable t) {
+                logE("扫描 insertMethod 失败", t);
+            }
+
+            // 2. revokeHandler
+            try {
+                revokeHandler = resolveAllHooks$lambda$123$findFirstMethod(bridge, this, cl, "doRevokeMsg xmlSrvMsgId=%d talker=%s isGet=%s");
+            } catch (Throwable t) {
+                logE("扫描 revokeHandler 失败", t);
+            }
+
+            // 3. setRevokeContent
+            try {
+                setRevokeContent = resolveAllHooks$lambda$123$findFirstMethod(bridge, this, cl, "[setRevokeContent] msgId=%d, revokeContent=%s");
+            } catch (Throwable t) {
+                logE("扫描 setRevokeContent 失败", t);
+            }
+
+            // 4. snsFilterMethod
+            try {
+                String[] anchors = new String[]{
+                        "UPDATE SnsInfo SET sourceType = sourceType & -3",
+                        "updateFilterTimeLine",
+                        "sourceType = sourceType & -3",
+                        "SnsInfo SET sourceType"
+                };
+                for (String anchor : anchors) {
+                    Method m = resolveAllHooks$lambda$123$findFirstMethod(bridge, this, cl, anchor);
+                    if (m != null) {
+                        logI("朋友圈: 命中锚点[" + anchor + "] → " + m.getDeclaringClass().getName() + "." + m.getName());
+                        snsFilterMethod = m;
+                        break;
+                    }
                 }
-                Method method31 = methodInstance;
-                try {
-                    Method methodResolveAllHooks$lambda$123$findFirstMethod8 = resolveAllHooks$lambda$123$findFirstMethod(dexKitBridge, this, cl, "doRevokeMsg xmlSrvMsgId=%d talker=%s isGet=%s");
-                    try {
-                        Method methodResolveAllHooks$lambda$123$findFirstMethod9 = resolveAllHooks$lambda$123$findFirstMethod(dexKitBridge, this, cl, "[setRevokeContent] msgId=%d, revokeContent=%s");
-                        try {
-                            Iterator it8 = CollectionsKt.listOf(new String[]{"UPDATE SnsInfo SET sourceType = sourceType & -3", "updateFilterTimeLine", "sourceType = sourceType & -3", "SnsInfo SET sourceType"}).iterator();
-                            try {
-                                try {
-                                    try {
-                                        try {
-                                            try {
-                                                try {
-                                                    try {
-                                                        try {
-                                                            while (true) {
-                                                                if (!it8.hasNext()) {
-                                                                    str4 = str6;
-                                                                    method = null;
-                                                                    break;
-                                                                }
-                                                                try {
-                                                                    String str10 = (String) it8.next();
-                                                                    str4 = str6;
-                                                                    Method methodResolveAllHooks$lambda$123$findFirstMethod10 = resolveAllHooks$lambda$123$findFirstMethod(dexKitBridge, this, cl, str10);
-                                                                    if (methodResolveAllHooks$lambda$123$findFirstMethod10 != null) {
-                                                                        logI("朋友圈: 命中锚点[" + str10 + "] → " + methodResolveAllHooks$lambda$123$findFirstMethod10.getDeclaringClass().getName() + "." + methodResolveAllHooks$lambda$123$findFirstMethod10.getName());
-                                                                        method = methodResolveAllHooks$lambda$123$findFirstMethod10;
-                                                                        break;
-                                                                    }
-                                                                    str6 = str4;
-                                                                } catch (Throwable ignored) {}
-                                                                throw th;
-                                                            }
-                                                            try {
-                                                                methodMatcher.usingStrings("select *,rowid from AdSnsInfo  where createTime > ");
-                                                                findMethod.matcher(methodMatcher);
-                                                                Unit unit3 = Unit.INSTANCE;
-                                                                Iterable<MethodData> iterableFindMethod = dexKitBridge.findMethod(findMethod);
-                                                                int i19 = 0;
-                                                                for (MethodData methodData2 : iterableFindMethod) {
-                                                                    try {
-                                                                        try {
-                                                                            Result.Companion companion = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                            WechatHook wechatHook = WechatHook.this;
-                                                                            iterable6 = iterableFindMethod;
-                                                                            methodData = methodData2;
-                                                                            try {
-                                                                                objM3559constructorimpl14 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(methodData.getMethodInstance(cl));
-                                                                            } catch (Throwable th3) {
-                                                                                th = th3;
-                                                                                Result.Companion companion2 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                objM3559constructorimpl14 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(ResultKt.createFailure(th));
-                                                                            }
-                                                                        } catch (Throwable th4) {
-                                                                            th = th4;
-                                                                            iterable6 = iterableFindMethod;
-                                                                            methodData = methodData2;
-                                                                        }
-                                                                        if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl14)) {
-                                                                            objM3559constructorimpl14 = null;
-                                                                        }
-                                                                        Method method32 = (Method) objM3559constructorimpl14;
-                                                                        if (method32 != null) {
-                                                                            i18 = i19;
-                                                                            if (!Cursor.class.isAssignableFrom(method32.getReturnType())) {
-                                                                                method32 = null;
-                                                                            }
-                                                                            if (method32 != null) {
-                                                                                method32.setAccessible(true);
-                                                                                adQueryMethods = adQueryMethods2;
-                                                                                try {
-                                                                                    adQueryMethods.add(method32);
-                                                                                    Unit unit4 = Unit.INSTANCE;
-                                                                                    Unit unit5 = Unit.INSTANCE;
-                                                                                } catch (Throwable ignored) {}
-                                                                            } else {
-                                                                                adQueryMethods = adQueryMethods2;
-                                                                            }
-                                                                        } else {
-                                                                            i18 = i19;
-                                                                            adQueryMethods = adQueryMethods2;
-                                                                        }
-                                                                        adQueryMethods2 = adQueryMethods;
-                                                                        iterableFindMethod = iterable6;
-                                                                        i19 = i18;
-                                                                    } catch (Throwable ignored) {}
-                                                                }
-                                                                ArrayList adQueryMethods3 = adQueryMethods2;
-                                                                try {
-                                                                    Method methodResolveAllHooks$lambda$123$findFirstMethod11 = resolveAllHooks$lambda$123$findFirstMethod(dexKitBridge, this, cl, "getPageList", "com.tencent.mm.plugin.sns.ui.improve.repository.SnsImproveStorage");
-                                                                    try {
-                                                                        Method methodResolveAllHooks$lambda$123$findFirstMethod12 = resolveAllHooks$lambda$123$findFirstMethod(dexKitBridge, this, cl, "scene %d, sendPatMsg to %s, pattedUser %s");
-                                                                        try {
-                                                                            Method methodResolveAllHooks$lambda$123$findFirstMethod13 = resolveAllHooks$lambda$123$findFirstMethod(dexKitBridge, this, cl, "go VoiceTransTextAct  msg is revoke");
-                                                                            if (methodResolveAllHooks$lambda$123$findFirstMethod13 != null) {
-                                                                                try {
-                                                                                    declaringClass = methodResolveAllHooks$lambda$123$findFirstMethod13.getDeclaringClass();
-                                                                                } catch (Throwable ignored) {}
-                                                                            } else {
-                                                                                declaringClass = null;
-                                                                            }
-                                                                            Class<?> cls16 = declaringClass;
-                                                                            if (cls16 != null) {
-                                                                                try {
-                                                                                    FindMethod findMethod3 = new FindMethod();
-                                                                                    method2 = methodResolveAllHooks$lambda$123$findFirstMethod13;
-                                                                                    try {
-                                                                                        MethodMatcher methodMatcher3 = new MethodMatcher();
-                                                                                        method3 = methodResolveAllHooks$lambda$123$findFirstMethod12;
-                                                                                        try {
-                                                                                            String name4 = cls16.getName();
-                                                                                            method4 = methodResolveAllHooks$lambda$123$findFirstMethod11;
-                                                                                            try {
-                                                                                                Intrinsics.checkNotNullExpressionValue(name4, "getName(...)");
-                                                                                                com.qq.xposedtest.KtShim.DexKit.declaredClass$default(methodMatcher3, name4, null, false, 6, null);
-                                                                                                methodMatcher3.paramCount(0);
-                                                                                                com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher3, "void", null, false, 6, null);
-                                                                                                MethodMatcher methodMatcher4 = new MethodMatcher();
-                                                                                                com.qq.xposedtest.KtShim.DexKit.declaredClass$default(methodMatcher4, "com.tencent.mm.repairer.config.chatting.RepairerConfigVoiceSessionAutoTrans", null, false, 6, null);
-                                                                                                methodMatcher3.addInvoke(methodMatcher4);
-                                                                                                findMethod3.matcher(methodMatcher3);
-                                                                                                Unit unit6 = Unit.INSTANCE;
-                                                                                                MethodData methodDataFirstOrNull13 = dexKitBridge.findMethod(findMethod3).firstOrNull();
-                                                                                                if (methodDataFirstOrNull13 == null || (methodInstance2 = methodDataFirstOrNull13.getMethodInstance(cl)) == null) {
-                                                                                                    methodInstance2 = null;
-                                                                                                } else {
-                                                                                                    methodInstance2.setAccessible(true);
-                                                                                                    Unit unit7 = Unit.INSTANCE;
-                                                                                                }
-                                                                                                method5 = methodInstance2;
-                                                                                            } catch (Throwable ignored) {}
-                                                                                        } catch (Throwable ignored) {}
-                                                                                    } catch (Throwable ignored) {}
-                                                                                } catch (Throwable ignored) {}
-                                                                            } else {
-                                                                                method4 = methodResolveAllHooks$lambda$123$findFirstMethod11;
-                                                                                method2 = methodResolveAllHooks$lambda$123$findFirstMethod13;
-                                                                                method3 = methodResolveAllHooks$lambda$123$findFirstMethod12;
-                                                                                method5 = null;
-                                                                            }
-                                                                            try {
-                                                                                Method methodResolveAllHooks$lambda$123$findFirstMethod14 = resolveAllHooks$lambda$123$findFirstMethod(dexKitBridge, this, cl, "MicroMsg.ChattingDataAdapterV3", "_onBindViewHolder[");
-                                                                                try {
-                                                                                    Method methodResolveAllHooks$lambda$123$findFirstMethod15 = resolveAllHooks$lambda$123$findFirstMethod(dexKitBridge, this, cl, "com.tencent.mm.plugin.sns.statesave.SnsCopyStateSave");
-                                                                                    try {
-                                                                                        Method methodResolveAllHooks$lambda$123$findFirstMethod16 = resolveAllHooks$lambda$123$findFirstMethod(dexKitBridge, this, cl, "decode emoji file failed. path is no exist :%s ");
-                                                                                        try {
-                                                                                            Method methodResolveAllHooks$lambda$123$findFirstMethod17 = resolveAllHooks$lambda$123$findFirstMethod(dexKitBridge, this, cl, "setPlaySpeed() called with: speed = [");
-                                                                                            if (methodResolveAllHooks$lambda$123$findFirstMethod17 != null) {
-                                                                                                try {
-                                                                                                    declaringClass2 = methodResolveAllHooks$lambda$123$findFirstMethod17.getDeclaringClass();
-                                                                                                } catch (Throwable ignored) {}
-                                                                                            } else {
-                                                                                                declaringClass2 = null;
-                                                                                            }
-                                                                                            Class<?> cls17 = declaringClass2;
-                                                                                            if (cls17 != null) {
-                                                                                                try {
-                                                                                                    FindMethod findMethod4 = new FindMethod();
-                                                                                                    method6 = methodResolveAllHooks$lambda$123$findFirstMethod17;
-                                                                                                    try {
-                                                                                                        MethodMatcher methodMatcher5 = new MethodMatcher();
-                                                                                                        method7 = methodResolveAllHooks$lambda$123$findFirstMethod14;
-                                                                                                        try {
-                                                                                                            String name5 = cls17.getName();
-                                                                                                            method8 = method5;
-                                                                                                            try {
-                                                                                                                Intrinsics.checkNotNullExpressionValue(name5, "getName(...)");
-                                                                                                                com.qq.xposedtest.KtShim.DexKit.declaredClass$default(methodMatcher5, name5, null, false, 6, null);
-                                                                                                                methodMatcher5.paramCount(4);
-                                                                                                                com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher5, "boolean", null, false, 6, null);
-                                                                                                                method9 = method;
-                                                                                                                try {
-                                                                                                                    methodMatcher5.usingStrings("startPlay error status:");
-                                                                                                                    findMethod4.matcher(methodMatcher5);
-                                                                                                                    Unit unit8 = Unit.INSTANCE;
-                                                                                                                    MethodData methodDataFirstOrNull14 = dexKitBridge.findMethod(findMethod4).firstOrNull();
-                                                                                                                    if (methodDataFirstOrNull14 == null || (methodInstance3 = methodDataFirstOrNull14.getMethodInstance(cl)) == null) {
-                                                                                                                        methodInstance3 = null;
-                                                                                                                    } else {
-                                                                                                                        methodInstance3.setAccessible(true);
-                                                                                                                        Unit unit9 = Unit.INSTANCE;
-                                                                                                                    }
-                                                                                                                    method10 = methodInstance3;
-                                                                                                                } catch (Throwable ignored) {}
-                                                                                                            } catch (Throwable ignored) {}
-                                                                                                        } catch (Throwable ignored) {}
-                                                                                                    } catch (Throwable ignored) {}
-                                                                                                } catch (Throwable ignored) {}
-                                                                                            } else {
-                                                                                                method9 = method;
-                                                                                                method8 = method5;
-                                                                                                method7 = methodResolveAllHooks$lambda$123$findFirstMethod14;
-                                                                                                method6 = methodResolveAllHooks$lambda$123$findFirstMethod17;
-                                                                                                method10 = null;
-                                                                                            }
-                                                                                            try {
-                                                                                                FindClass findClass = new FindClass();
-                                                                                                ClassMatcher classMatcher = new ClassMatcher();
-                                                                                                Method method33 = method10;
-                                                                                                try {
-                                                                                                    classMatcher.usingStrings("startRecord insert voicestg success");
-                                                                                                    findClass.matcher(classMatcher);
-                                                                                                    Unit unit10 = Unit.INSTANCE;
-                                                                                                    ClassData classDataFirstOrNull = dexKitBridge.findClass(findClass).firstOrNull();
-                                                                                                    try {
-                                                                                                        if (classDataFirstOrNull != null) {
-                                                                                                            try {
-                                                                                                                Result.Companion companion3 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                WechatHook wechatHook2 = WechatHook.this;
-                                                                                                                objM3559constructorimpl13 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(classDataFirstOrNull.getInstance(cl));
-                                                                                                            } catch (Throwable th18) {
-                                                                                                                Result.Companion companion4 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                objM3559constructorimpl13 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(ResultKt.createFailure(th18));
-                                                                                                            }
-                                                                                                            if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl13)) {
-                                                                                                                objM3559constructorimpl13 = null;
-                                                                                                            }
-                                                                                                            cls = (Class) objM3559constructorimpl13;
-                                                                                                        } else {
-                                                                                                            cls = null;
-                                                                                                        }
-                                                                                                        Class cls18 = cls;
-                                                                                                        try {
-                                                                                                            try {
-                                                                                                                try {
-                                                                                                                    if (cls18 != null && (declaredMethods = cls18.getDeclaredMethods()) != null) {
-                                                                                                                        int i20 = 0;
-                                                                                                                        int length4 = declaredMethods.length;
-                                                                                                                        int i21 = 0;
-                                                                                                                        while (true) {
-                                                                                                                            if (i21 >= length4) {
-                                                                                                                                method30 = null;
-                                                                                                                                break;
-                                                                                                                            }
-                                                                                                                            method30 = declaredMethods[i21];
-                                                                                                                            if (Modifier.isStatic(method30.getModifiers())) {
-                                                                                                                                cls14 = cls18;
-                                                                                                                                i16 = i20;
-                                                                                                                                if (Intrinsics.areEqual(method30.getReturnType(), String.class)) {
-                                                                                                                                    i17 = length4;
-                                                                                                                                    z6 = Arrays.equals(method30.getParameterTypes(), new Class[]{String.class, String.class, Integer.TYPE});
-                                                                                                                                    if (z6) {
-                                                                                                                                        break;
-                                                                                                                                    }
-                                                                                                                                    i21++;
-                                                                                                                                    cls18 = cls14;
-                                                                                                                                    i20 = i16;
-                                                                                                                                    length4 = i17;
-                                                                                                                                } else {
-                                                                                                                                    i17 = length4;
-                                                                                                                                }
-                                                                                                                            } else {
-                                                                                                                                cls14 = cls18;
-                                                                                                                                i16 = i20;
-                                                                                                                                i17 = length4;
-                                                                                                                            }
-                                                                                                                            if (z6) {
-                                                                                                                                break;
-                                                                                                                            }
-                                                                                                                            i21++;
-                                                                                                                            cls18 = cls14;
-                                                                                                                            i20 = i16;
-                                                                                                                            length4 = i17;
-                                                                                                                        }
-                                                                                                                        if (method30 != null) {
-                                                                                                                            method30.setAccessible(true);
-                                                                                                                            Unit unit11 = Unit.INSTANCE;
-                                                                                                                            method11 = method30;
-                                                                                                                        }
-                                                                                                                        method12 = method11;
-                                                                                                                        FindClass findClass2 = new FindClass();
-                                                                                                                        ClassMatcher classMatcher2 = new ClassMatcher();
-                                                                                                                        classMatcher2.usingEqStrings("MicroMsg.NetSceneUploadVoice");
-                                                                                                                        findClass2.matcher(classMatcher2);
-                                                                                                                        Unit unit12 = Unit.INSTANCE;
-                                                                                                                        iterableFindClass = dexKitBridge.findClass(findClass2);
-                                                                                                                        arrayList = new ArrayList();
-                                                                                                                        for (ClassData classData : iterableFindClass) {
-                                                                                                                            try {
-                                                                                                                                try {
-                                                                                                                                    Result.Companion companion5 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                                    WechatHook wechatHook3 = WechatHook.this;
-                                                                                                                                    iterable5 = iterableFindClass;
-                                                                                                                                    try {
-                                                                                                                                        objM3559constructorimpl12 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(classData.getInstance(cl));
-                                                                                                                                    } catch (Throwable th19) {
-                                                                                                                                        th = th19;
-                                                                                                                                        Result.Companion companion6 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                                        objM3559constructorimpl12 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(ResultKt.createFailure(th));
-                                                                                                                                    }
-                                                                                                                                } catch (Throwable th20) {
-                                                                                                                                    th = th20;
-                                                                                                                                    iterable5 = iterableFindClass;
-                                                                                                                                }
-                                                                                                                                if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl12)) {
-                                                                                                                                    objM3559constructorimpl12 = null;
-                                                                                                                                }
-                                                                                                                                cls13 = (Class) objM3559constructorimpl12;
-                                                                                                                                if (cls13 != null) {
-                                                                                                                                    arrayList.add(cls13);
-                                                                                                                                }
-                                                                                                                                iterableFindClass = iterable5;
-                                                                                                                            } catch (Throwable ignored) {}
-                                                                                                                        }
-                                                                                                                        i = 0;
-                                                                                                                        it = ((List) arrayList).iterator();
-                                                                                                                        while (true) {
-                                                                                                                            if (it.hasNext()) {
-                                                                                                                                obj = null;
-                                                                                                                                break;
-                                                                                                                            }
-                                                                                                                            next4 = it.next();
-                                                                                                                            i12 = i;
-                                                                                                                            Object[] declaredConstructors2 = ((Class) next4).getDeclaredConstructors();
-                                                                                                                            it7 = it;
-                                                                                                                            Intrinsics.checkNotNullExpressionValue(declaredConstructors2, "getDeclaredConstructors(...)");
-                                                                                                                            objArr3 = declaredConstructors2;
-                                                                                                                            length3 = objArr3.length;
-                                                                                                                            i13 = 0;
-                                                                                                                            while (true) {
-                                                                                                                                if (i13 < length3) {
-                                                                                                                                    obj = next4;
-                                                                                                                                    z5 = false;
-                                                                                                                                    break;
-                                                                                                                                }
-                                                                                                                                i14 = i13;
-                                                                                                                                i15 = length3;
-                                                                                                                                obj = next4;
-                                                                                                                                if (Arrays.equals(((Constructor) objArr3[i13]).getParameterTypes(), new Class[]{String.class, Integer.TYPE})) {
-                                                                                                                                    z5 = true;
-                                                                                                                                    break;
-                                                                                                                                }
-                                                                                                                                i13 = i14 + 1;
-                                                                                                                                length3 = i15;
-                                                                                                                                next4 = obj;
-                                                                                                                            }
-                                                                                                                            if (z5) {
-                                                                                                                                break;
-                                                                                                                            }
-                                                                                                                            i = i12;
-                                                                                                                            it = it7;
-                                                                                                                        }
-                                                                                                                        uploadVoiceCls = obj;
-                                                                                                                        methodResolveAllHooks$lambda$123$findFirstMethod6 = resolveAllHooks$lambda$123$findFirstMethod(dexKitBridge, this, cl, "sendTyping lastChatStatus:%s , chatStatus:%s");
-                                                                                                                        methodResolveAllHooks$lambda$123$findFirstMethod7 = resolveAllHooks$lambda$123$findFirstMethod(dexKitBridge, this, cl, "context item select failed, null dataTag");
-                                                                                                                        if (methodResolveAllHooks$lambda$123$findFirstMethod7 != null) {
-                                                                                                                            cls2 = null;
-                                                                                                                            cls3 = cls2;
-                                                                                                                            if (cls3 != null) {
-                                                                                                                                FindMethod findMethod5 = new FindMethod();
-                                                                                                                                method13 = methodResolveAllHooks$lambda$123$findFirstMethod6;
-                                                                                                                                method14 = methodResolveAllHooks$lambda$123$findFirstMethod7;
-                                                                                                                                findMethod5.searchPackages("com.tencent.mm.ui.chatting.viewitems");
-                                                                                                                                MethodMatcher methodMatcher6 = new MethodMatcher();
-                                                                                                                                com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher6, "void", null, false, 6, null);
-                                                                                                                                methodMatcher6.paramTypes(null, "android.view.View", "android.view.ContextMenu$ContextMenuInfo");
-                                                                                                                                findMethod5.matcher(methodMatcher6);
-                                                                                                                                Unit unit13 = Unit.INSTANCE;
-                                                                                                                                i2 = 0;
-                                                                                                                                it2 = SequencesKt.mapNotNull(SequencesKt.filter(CollectionsKt.asSequence(dexKitBridge.findMethod(findMethod5)), new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda4
-                                                                                                                                    @Override // kotlin.jvm.functions.Function1
-                                                                                                                                    public final Object invoke(Object obj2) {
-                                                                                                                                        return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$44((MethodData) obj2));
-                                                                                                                                    }
-                                                                                                                                }), new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda7
-                                                                                                                                    @Override // kotlin.jvm.functions.Function1
-                                                                                                                                    public final Object invoke(Object obj2) {
-                                                                                                                                        return WechatHook.resolveAllHooks$lambda$123$lambda$46(WechatHook.this, cl, (MethodData) obj2);
-                                                                                                                                    }
-                                                                                                                                }).iterator();
-                                                                                                                                while (true) {
-                                                                                                                                    if (it2.hasNext()) {
-                                                                                                                                        next = null;
-                                                                                                                                        break;
-                                                                                                                                    }
-                                                                                                                                    next = it2.next();
-                                                                                                                                    method17 = (Method) next;
-                                                                                                                                    if (Modifier.isAbstract(method17.getModifiers())) {
-                                                                                                                                        i3 = i2;
-                                                                                                                                        it3 = it2;
-                                                                                                                                    } else {
-                                                                                                                                        i3 = i2;
-                                                                                                                                        Object[] declaredFields = method17.getDeclaringClass().getDeclaredFields();
-                                                                                                                                        it3 = it2;
-                                                                                                                                        Intrinsics.checkNotNullExpressionValue(declaredFields, "getDeclaredFields(...)");
-                                                                                                                                        objArr = declaredFields;
-                                                                                                                                        length = objArr.length;
-                                                                                                                                        i5 = 0;
-                                                                                                                                        while (true) {
-                                                                                                                                            if (i5 < length) {
-                                                                                                                                                z = false;
-                                                                                                                                                break;
-                                                                                                                                            }
-                                                                                                                                            i6 = i5;
-                                                                                                                                            if (Intrinsics.areEqual(((Field) objArr[i5]).getType(), cls3)) {
-                                                                                                                                                z = true;
-                                                                                                                                                break;
-                                                                                                                                            }
-                                                                                                                                            i5 = i6 + 1;
-                                                                                                                                        }
-                                                                                                                                        if (z) {
-                                                                                                                                        }
-                                                                                                                                        if (i4 != 0) {
-                                                                                                                                            break;
-                                                                                                                                        }
-                                                                                                                                        it2 = it3;
-                                                                                                                                        i2 = i3;
-                                                                                                                                    }
-                                                                                                                                    if (i4 != 0) {
-                                                                                                                                        break;
-                                                                                                                                    }
-                                                                                                                                    it2 = it3;
-                                                                                                                                    i2 = i3;
-                                                                                                                                }
-                                                                                                                                method15 = (Method) next;
-                                                                                                                                if (method15 != null) {
-                                                                                                                                    method15.setAccessible(true);
-                                                                                                                                    Unit unit14 = Unit.INSTANCE;
-                                                                                                                                } else {
-                                                                                                                                    method15 = null;
-                                                                                                                                }
-                                                                                                                                method16 = method15;
-                                                                                                                            } else {
-                                                                                                                                method13 = methodResolveAllHooks$lambda$123$findFirstMethod6;
-                                                                                                                                method14 = methodResolveAllHooks$lambda$123$findFirstMethod7;
-                                                                                                                                method16 = null;
-                                                                                                                            }
-                                                                                                                            Method methodResolveAllHooks$lambda$123$findFirstMethod18 = resolveAllHooks$lambda$123$findFirstMethod(dexKitBridge, this, cl, "showSplashAd, appId:%s, show:%s, errCode:%s");
-                                                                                                                            FindMethod findMethod6 = new FindMethod();
-                                                                                                                            MethodMatcher methodMatcher7 = new MethodMatcher();
-                                                                                                                            com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher7, "boolean", null, false, 6, null);
-                                                                                                                            methodMatcher7.paramCount(0);
-                                                                                                                            Method method34 = method16;
-                                                                                                                            methodMatcher7.usingStrings("MagicAdBrandServiceFeatureService", "openAdBrandServiceCard ");
-                                                                                                                            findMethod6.matcher(methodMatcher7);
-                                                                                                                            Unit unit15 = Unit.INSTANCE;
-                                                                                                                            methodDataFirstOrNull = dexKitBridge.findMethod(findMethod6).firstOrNull(new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda8
-                                                                                                                                @Override // kotlin.jvm.functions.Function1
-                                                                                                                                public final Object invoke(Object obj2) {
-                                                                                                                                    return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$52((MethodData) obj2));
-                                                                                                                                }
-                                                                                                                            });
-                                                                                                                            if (methodDataFirstOrNull != null) {
-                                                                                                                                Result.Companion companion7 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                                WechatHook wechatHook4 = WechatHook.this;
-                                                                                                                                Method methodInstance5 = methodDataFirstOrNull.getMethodInstance(cl);
-                                                                                                                                methodInstance5.setAccessible(true);
-                                                                                                                                objM3559constructorimpl11 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(methodInstance5);
-                                                                                                                                if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl11)) {
-                                                                                                                                    objM3559constructorimpl11 = null;
-                                                                                                                                }
-                                                                                                                                method18 = (Method) objM3559constructorimpl11;
-                                                                                                                            } else {
-                                                                                                                                method18 = null;
-                                                                                                                            }
-                                                                                                                            Method method35 = method18;
-                                                                                                                            Method methodResolveAllHooks$lambda$123$findFirstMethod19 = resolveAllHooks$lambda$123$findFirstMethod(dexKitBridge, this, cl, "MicroMsg.BizFlutterDynamicCardHelper", "openAdRecBrandServiceCard,");
-                                                                                                                            Method methodResolveAllHooks$lambda$123$findFirstMethod20 = resolveAllHooks$lambda$123$findFirstMethod(dexKitBridge, this, cl, "MicroMsg.BizFlutterDynamicCardHelper", "openAdBrandServiceOftenReadCard,");
-                                                                                                                            Method methodResolveAllHooks$lambda$123$findFirstMethod21 = resolveAllHooks$lambda$123$findFirstMethod(dexKitBridge, this, cl, "MagicAdBrandServiceFeatureService", "notifyFrameSetInfo frameSetName:");
-                                                                                                                            Method methodResolveAllHooks$lambda$123$findFirstMethod22 = resolveAllHooks$lambda$123$findFirstMethod(dexKitBridge, this, cl, "MagicAdBrandServiceFeatureService", "notifyAdServerInfoEvent feedsType:");
-                                                                                                                            FindMethod findMethod7 = new FindMethod();
-                                                                                                                            MethodMatcher methodMatcher8 = new MethodMatcher();
-                                                                                                                            com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher8, "void", null, false, 6, null);
-                                                                                                                            methodMatcher8.usingStrings("MicroMsg.AppBrandProcessesManager", "tryPreloadNextTaskProcess serviceType[%s] scene[%s] hit interval limit");
-                                                                                                                            findMethod7.matcher(methodMatcher8);
-                                                                                                                            Unit unit16 = Unit.INSTANCE;
-                                                                                                                            methodDataFirstOrNull2 = dexKitBridge.findMethod(findMethod7).firstOrNull(new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda9
-                                                                                                                                @Override // kotlin.jvm.functions.Function1
-                                                                                                                                public final Object invoke(Object obj2) {
-                                                                                                                                    return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$58((MethodData) obj2));
-                                                                                                                                }
-                                                                                                                            });
-                                                                                                                            if (methodDataFirstOrNull2 != null) {
-                                                                                                                                Result.Companion companion8 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                                WechatHook wechatHook5 = this;
-                                                                                                                                Method methodInstance6 = methodDataFirstOrNull2.getMethodInstance(cl);
-                                                                                                                                methodInstance6.setAccessible(true);
-                                                                                                                                objM3559constructorimpl10 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(methodInstance6);
-                                                                                                                                if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl10)) {
-                                                                                                                                    objM3559constructorimpl10 = null;
-                                                                                                                                }
-                                                                                                                                method19 = (Method) objM3559constructorimpl10;
-                                                                                                                            } else {
-                                                                                                                                method19 = null;
-                                                                                                                            }
-                                                                                                                            Method method36 = method19;
-                                                                                                                            FindMethod findMethod8 = new FindMethod();
-                                                                                                                            MethodMatcher methodMatcher9 = new MethodMatcher();
-                                                                                                                            com.qq.xposedtest.KtShim.DexKit.declaredClass$default(methodMatcher9, "com.tencent.mm.plugin.appbrand.task.ipc.AppBrandRuntimePreloadNextInvoke", null, false, 6, null);
-                                                                                                                            com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher9, "void", null, false, 6, null);
-                                                                                                                            methodMatcher9.usingStrings("MicroMsg.AppBrandRuntimePreloadNextInvoke");
-                                                                                                                            findMethod8.matcher(methodMatcher9);
-                                                                                                                            Unit unit17 = Unit.INSTANCE;
-                                                                                                                            methodDataFirstOrNull3 = dexKitBridge.findMethod(findMethod8).firstOrNull(new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda10
-                                                                                                                                @Override // kotlin.jvm.functions.Function1
-                                                                                                                                public final Object invoke(Object obj2) {
-                                                                                                                                    return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$64((MethodData) obj2));
-                                                                                                                                }
-                                                                                                                            });
-                                                                                                                            if (methodDataFirstOrNull3 != null) {
-                                                                                                                                Result.Companion companion9 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                                WechatHook wechatHook6 = this;
-                                                                                                                                Method methodInstance7 = methodDataFirstOrNull3.getMethodInstance(cl);
-                                                                                                                                methodInstance7.setAccessible(true);
-                                                                                                                                objM3559constructorimpl9 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(methodInstance7);
-                                                                                                                                if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl9)) {
-                                                                                                                                    objM3559constructorimpl9 = null;
-                                                                                                                                }
-                                                                                                                                method20 = (Method) objM3559constructorimpl9;
-                                                                                                                            } else {
-                                                                                                                                method20 = null;
-                                                                                                                            }
-                                                                                                                            Method method37 = method20;
-                                                                                                                            FindMethod findMethod9 = new FindMethod();
-                                                                                                                            MethodMatcher methodMatcher10 = new MethodMatcher();
-                                                                                                                            com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher10, "void", null, false, 6, null);
-                                                                                                                            methodMatcher10.usingStrings("try preloadWebView sWebViewInstance");
-                                                                                                                            findMethod9.matcher(methodMatcher10);
-                                                                                                                            Unit unit18 = Unit.INSTANCE;
-                                                                                                                            methodDataFirstOrNull4 = dexKitBridge.findMethod(findMethod9).firstOrNull(new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda11
-                                                                                                                                @Override // kotlin.jvm.functions.Function1
-                                                                                                                                public final Object invoke(Object obj2) {
-                                                                                                                                    return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$70((MethodData) obj2));
-                                                                                                                                }
-                                                                                                                            });
-                                                                                                                            if (methodDataFirstOrNull4 != null) {
-                                                                                                                                Result.Companion companion10 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                                WechatHook wechatHook7 = this;
-                                                                                                                                Method methodInstance8 = methodDataFirstOrNull4.getMethodInstance(cl);
-                                                                                                                                methodInstance8.setAccessible(true);
-                                                                                                                                objM3559constructorimpl8 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(methodInstance8);
-                                                                                                                                if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl8)) {
-                                                                                                                                    objM3559constructorimpl8 = null;
-                                                                                                                                }
-                                                                                                                                method21 = (Method) objM3559constructorimpl8;
-                                                                                                                            } else {
-                                                                                                                                method21 = null;
-                                                                                                                            }
-                                                                                                                            Method method38 = method21;
-                                                                                                                            FindMethod findMethod10 = new FindMethod();
-                                                                                                                            MethodMatcher methodMatcher11 = new MethodMatcher();
-                                                                                                                            com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher11, "boolean", null, false, 6, null);
-                                                                                                                            methodMatcher11.usingStrings("called preloadWebViewEnable:%s");
-                                                                                                                            findMethod10.matcher(methodMatcher11);
-                                                                                                                            Unit unit19 = Unit.INSTANCE;
-                                                                                                                            methodDataFirstOrNull5 = dexKitBridge.findMethod(findMethod10).firstOrNull(new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda12
-                                                                                                                                @Override // kotlin.jvm.functions.Function1
-                                                                                                                                public final Object invoke(Object obj2) {
-                                                                                                                                    return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$76((MethodData) obj2));
-                                                                                                                                }
-                                                                                                                            });
-                                                                                                                            if (methodDataFirstOrNull5 != null) {
-                                                                                                                                Result.Companion companion11 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                                WechatHook wechatHook8 = this;
-                                                                                                                                Method methodInstance9 = methodDataFirstOrNull5.getMethodInstance(cl);
-                                                                                                                                methodInstance9.setAccessible(true);
-                                                                                                                                objM3559constructorimpl7 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(methodInstance9);
-                                                                                                                                if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl7)) {
-                                                                                                                                    objM3559constructorimpl7 = null;
-                                                                                                                                }
-                                                                                                                                method22 = (Method) objM3559constructorimpl7;
-                                                                                                                            } else {
-                                                                                                                                method22 = null;
-                                                                                                                            }
-                                                                                                                            Method method39 = method22;
-                                                                                                                            FindMethod findMethod11 = new FindMethod();
-                                                                                                                            MethodMatcher methodMatcher12 = new MethodMatcher();
-                                                                                                                            com.qq.xposedtest.KtShim.DexKit.declaredClass$default(methodMatcher12, "com.tencent.mm.plugin.finder.preload.tabPreload.FinderStreamTabPreloadCore", null, false, 6, null);
-                                                                                                                            com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher12, "boolean", null, false, 6, null);
-                                                                                                                            methodMatcher12.usingStrings("isEnablePreloadStreamRefresh false then return");
-                                                                                                                            findMethod11.matcher(methodMatcher12);
-                                                                                                                            Unit unit20 = Unit.INSTANCE;
-                                                                                                                            methodDataFirstOrNull6 = dexKitBridge.findMethod(findMethod11).firstOrNull(new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda1
-                                                                                                                                @Override // kotlin.jvm.functions.Function1
-                                                                                                                                public final Object invoke(Object obj2) {
-                                                                                                                                    return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$82((MethodData) obj2));
-                                                                                                                                }
-                                                                                                                            });
-                                                                                                                            if (methodDataFirstOrNull6 != null) {
-                                                                                                                                Result.Companion companion12 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                                WechatHook wechatHook9 = this;
-                                                                                                                                Method methodInstance10 = methodDataFirstOrNull6.getMethodInstance(cl);
-                                                                                                                                methodInstance10.setAccessible(true);
-                                                                                                                                objM3559constructorimpl6 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(methodInstance10);
-                                                                                                                                if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl6)) {
-                                                                                                                                    objM3559constructorimpl6 = null;
-                                                                                                                                }
-                                                                                                                                method23 = (Method) objM3559constructorimpl6;
-                                                                                                                            } else {
-                                                                                                                                method23 = null;
-                                                                                                                            }
-                                                                                                                            Method method40 = method23;
-                                                                                                                            FindMethod findMethod12 = new FindMethod();
-                                                                                                                            MethodMatcher methodMatcher13 = new MethodMatcher();
-                                                                                                                            com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher13, "void", null, false, 6, null);
-                                                                                                                            methodMatcher13.paramCount(0);
-                                                                                                                            methodMatcher13.usingStrings("Matrix.Tracer", "[onAlive] %s");
-                                                                                                                            findMethod12.matcher(methodMatcher13);
-                                                                                                                            Unit unit21 = Unit.INSTANCE;
-                                                                                                                            methodDataFirstOrNull7 = dexKitBridge.findMethod(findMethod12).firstOrNull(new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda2
-                                                                                                                                @Override // kotlin.jvm.functions.Function1
-                                                                                                                                public final Object invoke(Object obj2) {
-                                                                                                                                    return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$88((MethodData) obj2));
-                                                                                                                                }
-                                                                                                                            });
-                                                                                                                            if (methodDataFirstOrNull7 != null) {
-                                                                                                                                FindMethod findMethod13 = new FindMethod();
-                                                                                                                                MethodMatcher methodMatcher14 = new MethodMatcher();
-                                                                                                                                com.qq.xposedtest.KtShim.DexKit.declaredClass$default(methodMatcher14, methodDataFirstOrNull7.getClassName(), null, false, 6, null);
-                                                                                                                                com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher14, "void", null, false, 6, null);
-                                                                                                                                methodMatcher14.paramCount(0);
-                                                                                                                                MethodMatcher methodMatcher15 = new MethodMatcher();
-                                                                                                                                com.qq.xposedtest.KtShim.DexKit.declaredClass$default(methodMatcher15, methodDataFirstOrNull7.getClassName(), null, false, 6, null);
-                                                                                                                                com.qq.xposedtest.KtShim.DexKit.name$default(methodMatcher15, methodDataFirstOrNull7.getName(), null, false, 6, null);
-                                                                                                                                methodMatcher14.addInvoke(methodMatcher15);
-                                                                                                                                findMethod13.matcher(methodMatcher14);
-                                                                                                                                Unit unit22 = Unit.INSTANCE;
-                                                                                                                                methodDataFirstOrNull8 = dexKitBridge.findMethod(findMethod13).firstOrNull(new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda3
-                                                                                                                                    @Override // kotlin.jvm.functions.Function1
-                                                                                                                                    public final Object invoke(Object obj2) {
-                                                                                                                                        return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$92((MethodData) obj2));
-                                                                                                                                    }
-                                                                                                                                });
-                                                                                                                                if (methodDataFirstOrNull8 != null) {
-                                                                                                                                    Result.Companion companion13 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                                    WechatHook wechatHook10 = this;
-                                                                                                                                    Method methodInstance11 = methodDataFirstOrNull8.getMethodInstance(cl);
-                                                                                                                                    methodInstance11.setAccessible(true);
-                                                                                                                                    objM3559constructorimpl = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(methodInstance11);
-                                                                                                                                    if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl)) {
-                                                                                                                                        objM3559constructorimpl = null;
-                                                                                                                                    }
-                                                                                                                                    method24 = (Method) objM3559constructorimpl;
-                                                                                                                                } else {
-                                                                                                                                    method24 = null;
-                                                                                                                                }
-                                                                                                                                method25 = method24;
-                                                                                                                            } else {
-                                                                                                                                method25 = null;
-                                                                                                                            }
-                                                                                                                            FindMethod findMethod14 = new FindMethod();
-                                                                                                                            MethodMatcher methodMatcher16 = new MethodMatcher();
-                                                                                                                            com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher16, "void", null, false, 6, null);
-                                                                                                                            methodMatcher16.paramCount(1);
-                                                                                                                            Method method41 = method25;
-                                                                                                                            methodMatcher16.usingStrings("Matrix.Plugin", "json error");
-                                                                                                                            findMethod14.matcher(methodMatcher16);
-                                                                                                                            Unit unit23 = Unit.INSTANCE;
-                                                                                                                            methodDataFirstOrNull9 = dexKitBridge.findMethod(findMethod14).firstOrNull(new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda5
-                                                                                                                                @Override // kotlin.jvm.functions.Function1
-                                                                                                                                public final Object invoke(Object obj2) {
-                                                                                                                                    return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$98((MethodData) obj2));
-                                                                                                                                }
-                                                                                                                            });
-                                                                                                                            if (methodDataFirstOrNull9 != null) {
-                                                                                                                                Result.Companion companion14 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                                WechatHook wechatHook11 = this;
-                                                                                                                                Method methodInstance12 = methodDataFirstOrNull9.getMethodInstance(cl);
-                                                                                                                                methodInstance12.setAccessible(true);
-                                                                                                                                objM3559constructorimpl5 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(methodInstance12);
-                                                                                                                                if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl5)) {
-                                                                                                                                    objM3559constructorimpl5 = null;
-                                                                                                                                }
-                                                                                                                                method26 = (Method) objM3559constructorimpl5;
-                                                                                                                            } else {
-                                                                                                                                method26 = null;
-                                                                                                                            }
-                                                                                                                            Method method42 = method26;
-                                                                                                                            FindMethod findMethod15 = new FindMethod();
-                                                                                                                            MethodMatcher methodMatcher17 = new MethodMatcher();
-                                                                                                                            com.qq.xposedtest.KtShim.DexKit.declaredClass$default(methodMatcher17, "com.tencent.matrix.traffic.TrafficPlugin", null, false, 6, null);
-                                                                                                                            com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher17, "void", null, false, 6, null);
-                                                                                                                            methodMatcher17.paramCount(0);
-                                                                                                                            methodMatcher17.usingStrings("TrafficPlugin", "start");
-                                                                                                                            findMethod15.matcher(methodMatcher17);
-                                                                                                                            Unit unit24 = Unit.INSTANCE;
-                                                                                                                            methodDataFirstOrNull10 = dexKitBridge.findMethod(findMethod15).firstOrNull(new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda6
-                                                                                                                                @Override // kotlin.jvm.functions.Function1
-                                                                                                                                public final Object invoke(Object obj2) {
-                                                                                                                                    return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$104((MethodData) obj2));
-                                                                                                                                }
-                                                                                                                            });
-                                                                                                                            if (methodDataFirstOrNull10 != null) {
-                                                                                                                                Result.Companion companion15 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                                WechatHook wechatHook12 = this;
-                                                                                                                                Method methodInstance13 = methodDataFirstOrNull10.getMethodInstance(cl);
-                                                                                                                                methodInstance13.setAccessible(true);
-                                                                                                                                objM3559constructorimpl4 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(methodInstance13);
-                                                                                                                                if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl4)) {
-                                                                                                                                    objM3559constructorimpl4 = null;
-                                                                                                                                }
-                                                                                                                                method27 = (Method) objM3559constructorimpl4;
-                                                                                                                            } else {
-                                                                                                                                method27 = null;
-                                                                                                                            }
-                                                                                                                            Method method43 = method27;
-                                                                                                                            FindClass findClass3 = new FindClass();
-                                                                                                                            ClassMatcher classMatcher3 = new ClassMatcher();
-                                                                                                                            classMatcher3.usingEqStrings("MicroMsg.NetSceneSendMsg");
-                                                                                                                            findClass3.matcher(classMatcher3);
-                                                                                                                            Unit unit25 = Unit.INSTANCE;
-                                                                                                                            iterableFindClass2 = dexKitBridge.findClass(findClass3);
-                                                                                                                            arrayList2 = new ArrayList();
-                                                                                                                            for (ClassData classData2 : iterableFindClass2) {
-                                                                                                                                Result.Companion companion16 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                                WechatHook wechatHook13 = this;
-                                                                                                                                iterable4 = iterableFindClass2;
-                                                                                                                                objM3559constructorimpl3 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(classData2.getInstance(cl));
-                                                                                                                                if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl3)) {
-                                                                                                                                    objM3559constructorimpl3 = null;
-                                                                                                                                }
-                                                                                                                                cls12 = (Class) objM3559constructorimpl3;
-                                                                                                                                if (cls12 != null) {
-                                                                                                                                    arrayList2.add(cls12);
-                                                                                                                                }
-                                                                                                                                iterableFindClass2 = iterable4;
-                                                                                                                            }
-                                                                                                                            it4 = ((List) arrayList2).iterator();
-                                                                                                                            do {
-                                                                                                                                if (it4.hasNext()) {
-                                                                                                                                    next2 = null;
-                                                                                                                                    break;
-                                                                                                                                }
-                                                                                                                                next2 = it4.next();
-                                                                                                                                if (findSendMsgCtor((Class) next2) != null) {
-                                                                                                                                    z4 = true;
-                                                                                                                                } else {
-                                                                                                                                    z4 = false;
-                                                                                                                                }
-                                                                                                                            } while (!z4);
-                                                                                                                            Object sendCls = next2;
-                                                                                                                            cls4 = (Class) sendCls;
-                                                                                                                            if (cls4 != null) {
-                                                                                                                                superclass = null;
-                                                                                                                            } else {
-                                                                                                                                superclass = null;
-                                                                                                                            }
-                                                                                                                            cls5 = superclass;
-                                                                                                                            if (cls5 != null) {
-                                                                                                                                cls6 = Integer.TYPE;
-                                                                                                                                FindClass findClass4 = new FindClass();
-                                                                                                                                ClassMatcher classMatcher4 = new ClassMatcher();
-                                                                                                                                classMatcher4.usingEqStrings("MicroMsg.NetSceneQueue");
-                                                                                                                                findClass4.matcher(classMatcher4);
-                                                                                                                                Unit unit26 = Unit.INSTANCE;
-                                                                                                                                iterableFindClass3 = dexKitBridge.findClass(findClass4);
-                                                                                                                                arrayList3 = new ArrayList();
-                                                                                                                                for (ClassData classData3 : iterableFindClass3) {
-                                                                                                                                    Result.Companion companion17 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                                    WechatHook wechatHook14 = this;
-                                                                                                                                    iterable3 = iterableFindClass3;
-                                                                                                                                    objM3559constructorimpl2 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(classData3.getInstance(cl));
-                                                                                                                                    if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl2)) {
-                                                                                                                                        objM3559constructorimpl2 = null;
-                                                                                                                                    }
-                                                                                                                                    cls8 = (Class) objM3559constructorimpl2;
-                                                                                                                                    if (cls8 != null) {
-                                                                                                                                        arrayList3.add(cls8);
-                                                                                                                                    }
-                                                                                                                                    iterableFindClass3 = iterable3;
-                                                                                                                                }
-                                                                                                                                iterable = (List) arrayList3;
-                                                                                                                                i7 = 0;
-                                                                                                                                it5 = iterable.iterator();
-                                                                                                                                while (true) {
-                                                                                                                                    if (it5.hasNext()) {
-                                                                                                                                        next3 = null;
-                                                                                                                                        break;
-                                                                                                                                    }
-                                                                                                                                    next3 = it5.next();
-                                                                                                                                    iterable2 = iterable;
-                                                                                                                                    Object[] declaredMethods2 = ((Class) next3).getDeclaredMethods();
-                                                                                                                                    i8 = i7;
-                                                                                                                                    Intrinsics.checkNotNullExpressionValue(declaredMethods2, "getDeclaredMethods(...)");
-                                                                                                                                    objArr2 = declaredMethods2;
-                                                                                                                                    length2 = objArr2.length;
-                                                                                                                                    i9 = 0;
-                                                                                                                                    while (true) {
-                                                                                                                                        if (i9 < length2) {
-                                                                                                                                            it6 = it5;
-                                                                                                                                            z2 = false;
-                                                                                                                                            break;
-                                                                                                                                        }
-                                                                                                                                        method29 = (Method) objArr2[i9];
-                                                                                                                                        i10 = i9;
-                                                                                                                                        i11 = length2;
-                                                                                                                                        if (Intrinsics.areEqual(method29.getReturnType(), Boolean.TYPE)) {
-                                                                                                                                            it6 = it5;
-                                                                                                                                            if (Arrays.equals(method29.getParameterTypes(), new Class[]{cls5, cls6})) {
-                                                                                                                                            }
-                                                                                                                                            if (z3) {
-                                                                                                                                                z2 = true;
-                                                                                                                                                break;
-                                                                                                                                            }
-                                                                                                                                            i9 = i10 + 1;
-                                                                                                                                            length2 = i11;
-                                                                                                                                            it5 = it6;
-                                                                                                                                        } else {
-                                                                                                                                            it6 = it5;
-                                                                                                                                        }
-                                                                                                                                        if (z3) {
-                                                                                                                                            z2 = true;
-                                                                                                                                            break;
-                                                                                                                                        }
-                                                                                                                                        i9 = i10 + 1;
-                                                                                                                                        length2 = i11;
-                                                                                                                                        it5 = it6;
-                                                                                                                                    }
-                                                                                                                                    if (z2) {
-                                                                                                                                        break;
-                                                                                                                                    }
-                                                                                                                                    iterable = iterable2;
-                                                                                                                                    i7 = i8;
-                                                                                                                                    it5 = it6;
-                                                                                                                                }
-                                                                                                                                queueCls = next3;
-                                                                                                                                cls7 = (Class) queueCls;
-                                                                                                                                if (cls7 != null) {
-                                                                                                                                    FindMethod findMethod16 = new FindMethod();
-                                                                                                                                    MethodMatcher methodMatcher18 = new MethodMatcher();
-                                                                                                                                    methodMatcher18.returnType(cls7);
-                                                                                                                                    methodMatcher18.paramCount(0);
-                                                                                                                                    method28 = methodResolveAllHooks$lambda$123$findFirstMethod9;
-                                                                                                                                    com.qq.xposedtest.KtShim.DexKit.modifiers$default(methodMatcher18, 8, null, 2, null);
-                                                                                                                                    findMethod16.matcher(methodMatcher18);
-                                                                                                                                    Unit unit27 = Unit.INSTANCE;
-                                                                                                                                    methodDataFirstOrNull11 = dexKitBridge.findMethod(findMethod16).firstOrNull();
-                                                                                                                                    if (methodDataFirstOrNull11 != null) {
-                                                                                                                                        methodInstance4 = null;
-                                                                                                                                    } else {
-                                                                                                                                        methodInstance4 = null;
-                                                                                                                                    }
-                                                                                                                                } else {
-                                                                                                                                    method28 = methodResolveAllHooks$lambda$123$findFirstMethod9;
-                                                                                                                                    methodInstance4 = null;
-                                                                                                                                }
-                                                                                                                            } else {
-                                                                                                                                method28 = methodResolveAllHooks$lambda$123$findFirstMethod9;
-                                                                                                                                methodInstance4 = null;
-                                                                                                                            }
-                                                                                                                            Unit unit28 = Unit.INSTANCE;
-                                                                                                                            CloseableKt.closeFinally(dexKitBridgeCreate, null);
-                                                                                                                            SenderHooks sender2 = buildSenderHooks((Class) sendCls, (Class) queueCls, methodInstance4);
-                                                                                                                            Method method44 = method9;
-                                                                                                                            Method method45 = method4;
-                                                                                                                            Method method46 = method3;
-                                                                                                                            SharedPreferences.Editor editorPutString = cache.edit().putString("insertMethod", cache.encodeMethod(method31)).putString("revokeHandler", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod8)).putString("setRevokeContent", cache.encodeMethod(method28)).putString("snsFilterMethod", cache.encodeMethod(method44)).putString("snsExec", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod)).putString(str4, cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod2)).putString("snsUpdate", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod3)).putString("snsRawQuery", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod4)).putString(str9, cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod5)).putString(str8, cache.encodeMethods(adQueryMethods3)).putString(str7, cache.encodeMethod(method45)).putString("sendPatMethod", cache.encodeMethod(method46)).putString("voiceTransformMethod", cache.encodeMethod(method2)).putString("voiceEnterMethod", cache.encodeMethod(method8)).putString("chatBindMethod", cache.encodeMethod(method7)).putString("snsCopyStateMethod", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod15)).putString("emojiDecodeMethod", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod16)).putString("silkSetSpeedMethod", cache.encodeMethod(method6)).putString("silkStartPlayMethod", cache.encodeMethod(method33)).putString("voiceForwardPrepMethod", cache.encodeMethod(method12));
-                                                                                                                            cls9 = (Class) uploadVoiceCls;
-                                                                                                                            if (cls9 != null) {
-                                                                                                                                name = cls9.getName();
-                                                                                                                            } else {
-                                                                                                                                name = null;
-                                                                                                                            }
-                                                                                                                            if (name == null) {
-                                                                                                                                name = "";
-                                                                                                                            }
-                                                                                                                            SharedPreferences.Editor editorPutString2 = editorPutString.putString("uploadVoiceCls", name).putString("sendTypingMethod", cache.encodeMethod(method13)).putString("chatMenuCreateMethod", cache.encodeMethod(method34)).putString("chatMenuClickMethod", cache.encodeMethod(method14)).putString("appBrandSplashAdMethod", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod18)).putString("bizAdOpenMethod", cache.encodeMethod(method35)).putString("bizAdRecOpenMethod", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod19)).putString("bizAdOftenReadOpenMethod", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod20)).putString("bizAdNotifyFrameSetMethod", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod21)).putString("bizAdNotifyServerInfoMethod", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod22)).putString("appBrandTryPreloadMethod", cache.encodeMethod(method36)).putString("appBrandPreloadNextMethod", cache.encodeMethod(method37)).putString("webViewPreloadMethod", cache.encodeMethod(method38)).putString("webViewPreloadEnableMethod", cache.encodeMethod(method39)).putString("finderTabPreloadEnableMethod", cache.encodeMethod(method40)).putString("matrixTracerStartMethod", cache.encodeMethod(method41)).putString("matrixPluginReportMethod", cache.encodeMethod(method42)).putString("matrixTrafficStartMethod", cache.encodeMethod(method43));
-                                                                                                                            cls10 = (Class) sendCls;
-                                                                                                                            if (cls10 != null) {
-                                                                                                                                name2 = cls10.getName();
-                                                                                                                            } else {
-                                                                                                                                name2 = null;
-                                                                                                                            }
-                                                                                                                            if (name2 == null) {
-                                                                                                                                name2 = "";
-                                                                                                                            }
-                                                                                                                            SharedPreferences.Editor editorPutString3 = editorPutString2.putString("sendMsgCls", name2);
-                                                                                                                            cls11 = (Class) queueCls;
-                                                                                                                            if (cls11 != null) {
-                                                                                                                                name3 = cls11.getName();
-                                                                                                                            } else {
-                                                                                                                                name3 = null;
-                                                                                                                            }
-                                                                                                                            if (name3 == null) {
-                                                                                                                                str5 = "";
-                                                                                                                            } else {
-                                                                                                                                str5 = name3;
-                                                                                                                            }
-                                                                                                                            editorPutString3.putString("queueCls", str5).putString("queueGetter", cache.encodeMethod(methodInstance4)).apply();
-                                                                                                                            return new ResolvedWechatHooks(method31, methodResolveAllHooks$lambda$123$findFirstMethod8, method28, method44, methodResolveAllHooks$lambda$123$findFirstMethod, methodResolveAllHooks$lambda$123$findFirstMethod2, methodResolveAllHooks$lambda$123$findFirstMethod3, methodResolveAllHooks$lambda$123$findFirstMethod4, methodResolveAllHooks$lambda$123$findFirstMethod5, adQueryMethods3, method45, method46, method2, method8, method7, methodResolveAllHooks$lambda$123$findFirstMethod15, methodResolveAllHooks$lambda$123$findFirstMethod16, method6, method33, method12, (Class) uploadVoiceCls, method13, method34, method14, methodResolveAllHooks$lambda$123$findFirstMethod18, method35, methodResolveAllHooks$lambda$123$findFirstMethod19, methodResolveAllHooks$lambda$123$findFirstMethod20, methodResolveAllHooks$lambda$123$findFirstMethod21, methodResolveAllHooks$lambda$123$findFirstMethod22, method36, method37, method38, method39, method40, method41, method42, method43, sender2);
-                                                                                                                        }
-                                                                                                                        try {
-                                                                                                                            declaringClass3 = methodResolveAllHooks$lambda$123$findFirstMethod7.getDeclaringClass();
-                                                                                                                            if (declaringClass3 != null || (declaredConstructors = declaringClass3.getDeclaredConstructors()) == null) {
-                                                                                                                                cls2 = null;
-                                                                                                                            } else {
-                                                                                                                                int length5 = declaredConstructors.length;
-                                                                                                                                int i22 = 0;
-                                                                                                                                while (true) {
-                                                                                                                                    if (i22 >= length5) {
-                                                                                                                                        constructor = null;
-                                                                                                                                        break;
-                                                                                                                                    }
-                                                                                                                                    constructor = declaredConstructors[i22];
-                                                                                                                                    int i23 = i22;
-                                                                                                                                    int i24 = length5;
-                                                                                                                                    if (constructor.getParameterCount() == 1) {
-                                                                                                                                        break;
-                                                                                                                                    }
-                                                                                                                                    i22 = i23 + 1;
-                                                                                                                                    length5 = i24;
-                                                                                                                                }
-                                                                                                                                if (constructor == null || (parameterTypes = constructor.getParameterTypes()) == null) {
-                                                                                                                                    cls2 = null;
-                                                                                                                                } else {
-                                                                                                                                    cls2 = parameterTypes[0];
-                                                                                                                                }
-                                                                                                                            }
-                                                                                                                            cls3 = cls2;
-                                                                                                                            if (cls3 != null) {
-                                                                                                                                try {
-                                                                                                                                    FindMethod findMethod17 = new FindMethod();
-                                                                                                                                    method13 = methodResolveAllHooks$lambda$123$findFirstMethod6;
-                                                                                                                                    method14 = methodResolveAllHooks$lambda$123$findFirstMethod7;
-                                                                                                                                    try {
-                                                                                                                                        findMethod17.searchPackages("com.tencent.mm.ui.chatting.viewitems");
-                                                                                                                                        MethodMatcher methodMatcher19 = new MethodMatcher();
-                                                                                                                                        com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher19, "void", null, false, 6, null);
-                                                                                                                                        methodMatcher19.paramTypes(null, "android.view.View", "android.view.ContextMenu$ContextMenuInfo");
-                                                                                                                                        findMethod17.matcher(methodMatcher19);
-                                                                                                                                        Unit unit110 = Unit.INSTANCE;
-                                                                                                                                        i2 = 0;
-                                                                                                                                        it2 = SequencesKt.mapNotNull(SequencesKt.filter(CollectionsKt.asSequence(dexKitBridge.findMethod(findMethod17)), new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda4
-                                                                                                                                            @Override // kotlin.jvm.functions.Function1
-                                                                                                                                            public final Object invoke(Object obj2) {
-                                                                                                                                                return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$44((MethodData) obj2));
-                                                                                                                                            }
-                                                                                                                                        }), new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda7
-                                                                                                                                            @Override // kotlin.jvm.functions.Function1
-                                                                                                                                            public final Object invoke(Object obj2) {
-                                                                                                                                                return WechatHook.resolveAllHooks$lambda$123$lambda$46(WechatHook.this, cl, (MethodData) obj2);
-                                                                                                                                            }
-                                                                                                                                        }).iterator();
-                                                                                                                                        while (true) {
-                                                                                                                                            if (it2.hasNext()) {
-                                                                                                                                                next = null;
-                                                                                                                                                break;
-                                                                                                                                            }
-                                                                                                                                            next = it2.next();
-                                                                                                                                            method17 = (Method) next;
-                                                                                                                                            if (Modifier.isAbstract(method17.getModifiers())) {
-                                                                                                                                                i3 = i2;
-                                                                                                                                                Object[] declaredFields2 = method17.getDeclaringClass().getDeclaredFields();
-                                                                                                                                                it3 = it2;
-                                                                                                                                                Intrinsics.checkNotNullExpressionValue(declaredFields2, "getDeclaredFields(...)");
-                                                                                                                                                objArr = declaredFields2;
-                                                                                                                                                length = objArr.length;
-                                                                                                                                                i5 = 0;
-                                                                                                                                                while (true) {
-                                                                                                                                                    if (i5 < length) {
-                                                                                                                                                        z = false;
-                                                                                                                                                        break;
-                                                                                                                                                    }
-                                                                                                                                                    i6 = i5;
-                                                                                                                                                    if (Intrinsics.areEqual(((Field) objArr[i5]).getType(), cls3)) {
-                                                                                                                                                        z = true;
-                                                                                                                                                        break;
-                                                                                                                                                    }
-                                                                                                                                                    i5 = i6 + 1;
-                                                                                                                                                }
-                                                                                                                                                i4 = z ? 1 : 0;
-                                                                                                                                                if (i4 != 0) {
-                                                                                                                                                    break;
-                                                                                                                                                }
-                                                                                                                                                it2 = it3;
-                                                                                                                                                i2 = i3;
-                                                                                                                                            } else {
-                                                                                                                                                i3 = i2;
-                                                                                                                                                it3 = it2;
-                                                                                                                                            }
-                                                                                                                                            if (i4 != 0) {
-                                                                                                                                                break;
-                                                                                                                                            }
-                                                                                                                                            it2 = it3;
-                                                                                                                                            i2 = i3;
-                                                                                                                                        }
-                                                                                                                                        method15 = (Method) next;
-                                                                                                                                        if (method15 != null) {
-                                                                                                                                            method15.setAccessible(true);
-                                                                                                                                            Unit unit111 = Unit.INSTANCE;
-                                                                                                                                        } else {
-                                                                                                                                            method15 = null;
-                                                                                                                                        }
-                                                                                                                                        method16 = method15;
-                                                                                                                                    } catch (Throwable ignored) {}
-                                                                                                                                } catch (Throwable ignored) {}
-                                                                                                                            } else {
-                                                                                                                                method13 = methodResolveAllHooks$lambda$123$findFirstMethod6;
-                                                                                                                                method14 = methodResolveAllHooks$lambda$123$findFirstMethod7;
-                                                                                                                                method16 = null;
-                                                                                                                            }
-                                                                                                                            try {
-                                                                                                                                Method methodResolveAllHooks$lambda$123$findFirstMethod110 = resolveAllHooks$lambda$123$findFirstMethod(dexKitBridge, this, cl, "showSplashAd, appId:%s, show:%s, errCode:%s");
-                                                                                                                                try {
-                                                                                                                                    FindMethod findMethod18 = new FindMethod();
-                                                                                                                                    MethodMatcher methodMatcher20 = new MethodMatcher();
-                                                                                                                                    com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher20, "boolean", null, false, 6, null);
-                                                                                                                                    try {
-                                                                                                                                        methodMatcher20.paramCount(0);
-                                                                                                                                        Method method310 = method16;
-                                                                                                                                        try {
-                                                                                                                                            methodMatcher20.usingStrings("MagicAdBrandServiceFeatureService", "openAdBrandServiceCard ");
-                                                                                                                                            findMethod18.matcher(methodMatcher20);
-                                                                                                                                            Unit unit112 = Unit.INSTANCE;
-                                                                                                                                            methodDataFirstOrNull = dexKitBridge.findMethod(findMethod18).firstOrNull(new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda8
-                                                                                                                                                @Override // kotlin.jvm.functions.Function1
-                                                                                                                                                public final Object invoke(Object obj2) {
-                                                                                                                                                    return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$52((MethodData) obj2));
-                                                                                                                                                }
-                                                                                                                                            });
-                                                                                                                                            if (methodDataFirstOrNull != null) {
-                                                                                                                                                try {
-                                                                                                                                                    Result.Companion companion18 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                                                    WechatHook wechatHook15 = this;
-                                                                                                                                                    Method methodInstance14 = methodDataFirstOrNull.getMethodInstance(cl);
-                                                                                                                                                    try {
-                                                                                                                                                        methodInstance14.setAccessible(true);
-                                                                                                                                                        objM3559constructorimpl11 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(methodInstance14);
-                                                                                                                                                    } catch (Throwable th24) {
-                                                                                                                                                        th = th24;
-                                                                                                                                                        try {
-                                                                                                                                                            Result.Companion companion19 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                                                            objM3559constructorimpl11 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(ResultKt.createFailure(th));
-                                                                                                                                                        } catch (Throwable ignored) {}
-                                                                                                                                                    }
-                                                                                                                                                } catch (Throwable ignored) {}
-                                                                                                                                                if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl11)) {
-                                                                                                                                                    objM3559constructorimpl11 = null;
-                                                                                                                                                }
-                                                                                                                                                method18 = (Method) objM3559constructorimpl11;
-                                                                                                                                            } else {
-                                                                                                                                                method18 = null;
-                                                                                                                                            }
-                                                                                                                                            Method method311 = method18;
-                                                                                                                                            try {
-                                                                                                                                                Method methodResolveAllHooks$lambda$123$findFirstMethod111 = resolveAllHooks$lambda$123$findFirstMethod(dexKitBridge, this, cl, "MicroMsg.BizFlutterDynamicCardHelper", "openAdRecBrandServiceCard,");
-                                                                                                                                                try {
-                                                                                                                                                    Method methodResolveAllHooks$lambda$123$findFirstMethod23 = resolveAllHooks$lambda$123$findFirstMethod(dexKitBridge, this, cl, "MicroMsg.BizFlutterDynamicCardHelper", "openAdBrandServiceOftenReadCard,");
-                                                                                                                                                    try {
-                                                                                                                                                        Method methodResolveAllHooks$lambda$123$findFirstMethod24 = resolveAllHooks$lambda$123$findFirstMethod(dexKitBridge, this, cl, "MagicAdBrandServiceFeatureService", "notifyFrameSetInfo frameSetName:");
-                                                                                                                                                        try {
-                                                                                                                                                            Method methodResolveAllHooks$lambda$123$findFirstMethod25 = resolveAllHooks$lambda$123$findFirstMethod(dexKitBridge, this, cl, "MagicAdBrandServiceFeatureService", "notifyAdServerInfoEvent feedsType:");
-                                                                                                                                                            try {
-                                                                                                                                                                FindMethod findMethod19 = new FindMethod();
-                                                                                                                                                                try {
-                                                                                                                                                                    MethodMatcher methodMatcher21 = new MethodMatcher();
-                                                                                                                                                                    com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher21, "void", null, false, 6, null);
-                                                                                                                                                                    try {
-                                                                                                                                                                        methodMatcher21.usingStrings("MicroMsg.AppBrandProcessesManager", "tryPreloadNextTaskProcess serviceType[%s] scene[%s] hit interval limit");
-                                                                                                                                                                        findMethod19.matcher(methodMatcher21);
-                                                                                                                                                                        Unit unit113 = Unit.INSTANCE;
-                                                                                                                                                                        methodDataFirstOrNull2 = dexKitBridge.findMethod(findMethod19).firstOrNull(new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda9
-                                                                                                                                                                            @Override // kotlin.jvm.functions.Function1
-                                                                                                                                                                            public final Object invoke(Object obj2) {
-                                                                                                                                                                                return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$58((MethodData) obj2));
-                                                                                                                                                                            }
-                                                                                                                                                                        });
-                                                                                                                                                                        if (methodDataFirstOrNull2 != null) {
-                                                                                                                                                                            try {
-                                                                                                                                                                                Result.Companion companion20 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                                                                                WechatHook wechatHook16 = this;
-                                                                                                                                                                                Method methodInstance15 = methodDataFirstOrNull2.getMethodInstance(cl);
-                                                                                                                                                                                try {
-                                                                                                                                                                                    methodInstance15.setAccessible(true);
-                                                                                                                                                                                    objM3559constructorimpl10 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(methodInstance15);
-                                                                                                                                                                                } catch (Throwable th27) {
-                                                                                                                                                                                    th = th27;
-                                                                                                                                                                                    try {
-                                                                                                                                                                                        Result.Companion companion21 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                                                                                        objM3559constructorimpl10 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(ResultKt.createFailure(th));
-                                                                                                                                                                                    } catch (Throwable ignored) {}
-                                                                                                                                                                                }
-                                                                                                                                                                            } catch (Throwable ignored) {}
-                                                                                                                                                                            if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl10)) {
-                                                                                                                                                                                objM3559constructorimpl10 = null;
-                                                                                                                                                                            }
-                                                                                                                                                                            method19 = (Method) objM3559constructorimpl10;
-                                                                                                                                                                        } else {
-                                                                                                                                                                            method19 = null;
-                                                                                                                                                                        }
-                                                                                                                                                                        Method method312 = method19;
-                                                                                                                                                                        try {
-                                                                                                                                                                            FindMethod findMethod20 = new FindMethod();
-                                                                                                                                                                            MethodMatcher methodMatcher22 = new MethodMatcher();
-                                                                                                                                                                            com.qq.xposedtest.KtShim.DexKit.declaredClass$default(methodMatcher22, "com.tencent.mm.plugin.appbrand.task.ipc.AppBrandRuntimePreloadNextInvoke", null, false, 6, null);
-                                                                                                                                                                            com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher22, "void", null, false, 6, null);
-                                                                                                                                                                            try {
-                                                                                                                                                                                methodMatcher22.usingStrings("MicroMsg.AppBrandRuntimePreloadNextInvoke");
-                                                                                                                                                                                findMethod20.matcher(methodMatcher22);
-                                                                                                                                                                                Unit unit114 = Unit.INSTANCE;
-                                                                                                                                                                                methodDataFirstOrNull3 = dexKitBridge.findMethod(findMethod20).firstOrNull(new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda10
-                                                                                                                                                                                    @Override // kotlin.jvm.functions.Function1
-                                                                                                                                                                                    public final Object invoke(Object obj2) {
-                                                                                                                                                                                        return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$64((MethodData) obj2));
-                                                                                                                                                                                    }
-                                                                                                                                                                                });
-                                                                                                                                                                                if (methodDataFirstOrNull3 != null) {
-                                                                                                                                                                                    try {
-                                                                                                                                                                                        Result.Companion companion22 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                                                                                        WechatHook wechatHook17 = this;
-                                                                                                                                                                                        Method methodInstance16 = methodDataFirstOrNull3.getMethodInstance(cl);
-                                                                                                                                                                                        try {
-                                                                                                                                                                                            methodInstance16.setAccessible(true);
-                                                                                                                                                                                            objM3559constructorimpl9 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(methodInstance16);
-                                                                                                                                                                                        } catch (Throwable th30) {
-                                                                                                                                                                                            th = th30;
-                                                                                                                                                                                            try {
-                                                                                                                                                                                                Result.Companion companion23 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                                                                                                objM3559constructorimpl9 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(ResultKt.createFailure(th));
-                                                                                                                                                                                            } catch (Throwable ignored) {}
-                                                                                                                                                                                        }
-                                                                                                                                                                                    } catch (Throwable ignored) {}
-                                                                                                                                                                                    if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl9)) {
-                                                                                                                                                                                        objM3559constructorimpl9 = null;
-                                                                                                                                                                                    }
-                                                                                                                                                                                    method20 = (Method) objM3559constructorimpl9;
-                                                                                                                                                                                } else {
-                                                                                                                                                                                    method20 = null;
-                                                                                                                                                                                }
-                                                                                                                                                                                Method method313 = method20;
-                                                                                                                                                                                try {
-                                                                                                                                                                                    FindMethod findMethod21 = new FindMethod();
-                                                                                                                                                                                    MethodMatcher methodMatcher110 = new MethodMatcher();
-                                                                                                                                                                                    com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher110, "void", null, false, 6, null);
-                                                                                                                                                                                    try {
-                                                                                                                                                                                        methodMatcher110.usingStrings("try preloadWebView sWebViewInstance");
-                                                                                                                                                                                        findMethod21.matcher(methodMatcher110);
-                                                                                                                                                                                        Unit unit115 = Unit.INSTANCE;
-                                                                                                                                                                                        methodDataFirstOrNull4 = dexKitBridge.findMethod(findMethod21).firstOrNull(new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda11
-                                                                                                                                                                                            @Override // kotlin.jvm.functions.Function1
-                                                                                                                                                                                            public final Object invoke(Object obj2) {
-                                                                                                                                                                                                return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$70((MethodData) obj2));
-                                                                                                                                                                                            }
-                                                                                                                                                                                        });
-                                                                                                                                                                                        if (methodDataFirstOrNull4 != null) {
-                                                                                                                                                                                            try {
-                                                                                                                                                                                                Result.Companion companion110 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                                                                                                WechatHook wechatHook18 = this;
-                                                                                                                                                                                                Method methodInstance17 = methodDataFirstOrNull4.getMethodInstance(cl);
-                                                                                                                                                                                                try {
-                                                                                                                                                                                                    methodInstance17.setAccessible(true);
-                                                                                                                                                                                                    objM3559constructorimpl8 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(methodInstance17);
-                                                                                                                                                                                                } catch (Throwable th33) {
-                                                                                                                                                                                                    th = th33;
-                                                                                                                                                                                                    try {
-                                                                                                                                                                                                        Result.Companion companion24 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                                                                                                        objM3559constructorimpl8 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(ResultKt.createFailure(th));
-                                                                                                                                                                                                    } catch (Throwable ignored) {}
-                                                                                                                                                                                                }
-                                                                                                                                                                                            } catch (Throwable ignored) {}
-                                                                                                                                                                                            if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl8)) {
-                                                                                                                                                                                                objM3559constructorimpl8 = null;
-                                                                                                                                                                                            }
-                                                                                                                                                                                            method21 = (Method) objM3559constructorimpl8;
-                                                                                                                                                                                        } else {
-                                                                                                                                                                                            method21 = null;
-                                                                                                                                                                                        }
-                                                                                                                                                                                        Method method314 = method21;
-                                                                                                                                                                                        try {
-                                                                                                                                                                                            FindMethod findMethod110 = new FindMethod();
-                                                                                                                                                                                            MethodMatcher methodMatcher111 = new MethodMatcher();
-                                                                                                                                                                                            com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher111, "boolean", null, false, 6, null);
-                                                                                                                                                                                            try {
-                                                                                                                                                                                                methodMatcher111.usingStrings("called preloadWebViewEnable:%s");
-                                                                                                                                                                                                findMethod110.matcher(methodMatcher111);
-                                                                                                                                                                                                Unit unit116 = Unit.INSTANCE;
-                                                                                                                                                                                                methodDataFirstOrNull5 = dexKitBridge.findMethod(findMethod110).firstOrNull(new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda12
-                                                                                                                                                                                                    @Override // kotlin.jvm.functions.Function1
-                                                                                                                                                                                                    public final Object invoke(Object obj2) {
-                                                                                                                                                                                                        return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$76((MethodData) obj2));
-                                                                                                                                                                                                    }
-                                                                                                                                                                                                });
-                                                                                                                                                                                                if (methodDataFirstOrNull5 != null) {
-                                                                                                                                                                                                    try {
-                                                                                                                                                                                                        Result.Companion companion111 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                                                                                                        WechatHook wechatHook19 = this;
-                                                                                                                                                                                                        Method methodInstance18 = methodDataFirstOrNull5.getMethodInstance(cl);
-                                                                                                                                                                                                        try {
-                                                                                                                                                                                                            methodInstance18.setAccessible(true);
-                                                                                                                                                                                                            objM3559constructorimpl7 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(methodInstance18);
-                                                                                                                                                                                                        } catch (Throwable th36) {
-                                                                                                                                                                                                            th = th36;
-                                                                                                                                                                                                            try {
-                                                                                                                                                                                                                Result.Companion companion25 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                                                                                                                objM3559constructorimpl7 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(ResultKt.createFailure(th));
-                                                                                                                                                                                                            } catch (Throwable ignored) {}
-                                                                                                                                                                                                        }
-                                                                                                                                                                                                    } catch (Throwable ignored) {}
-                                                                                                                                                                                                    if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl7)) {
-                                                                                                                                                                                                        objM3559constructorimpl7 = null;
-                                                                                                                                                                                                    }
-                                                                                                                                                                                                    method22 = (Method) objM3559constructorimpl7;
-                                                                                                                                                                                                } else {
-                                                                                                                                                                                                    method22 = null;
-                                                                                                                                                                                                }
-                                                                                                                                                                                                Method method315 = method22;
-                                                                                                                                                                                                try {
-                                                                                                                                                                                                    FindMethod findMethod111 = new FindMethod();
-                                                                                                                                                                                                    MethodMatcher methodMatcher112 = new MethodMatcher();
-                                                                                                                                                                                                    com.qq.xposedtest.KtShim.DexKit.declaredClass$default(methodMatcher112, "com.tencent.mm.plugin.finder.preload.tabPreload.FinderStreamTabPreloadCore", null, false, 6, null);
-                                                                                                                                                                                                    com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher112, "boolean", null, false, 6, null);
-                                                                                                                                                                                                    try {
-                                                                                                                                                                                                        methodMatcher112.usingStrings("isEnablePreloadStreamRefresh false then return");
-                                                                                                                                                                                                        findMethod111.matcher(methodMatcher112);
-                                                                                                                                                                                                        Unit unit29 = Unit.INSTANCE;
-                                                                                                                                                                                                        methodDataFirstOrNull6 = dexKitBridge.findMethod(findMethod111).firstOrNull(new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda1
-                                                                                                                                                                                                            @Override // kotlin.jvm.functions.Function1
-                                                                                                                                                                                                            public final Object invoke(Object obj2) {
-                                                                                                                                                                                                                return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$82((MethodData) obj2));
-                                                                                                                                                                                                            }
-                                                                                                                                                                                                        });
-                                                                                                                                                                                                        if (methodDataFirstOrNull6 != null) {
-                                                                                                                                                                                                            try {
-                                                                                                                                                                                                                Result.Companion companion112 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                                                                                                                WechatHook wechatHook20 = this;
-                                                                                                                                                                                                                Method methodInstance19 = methodDataFirstOrNull6.getMethodInstance(cl);
-                                                                                                                                                                                                                try {
-                                                                                                                                                                                                                    methodInstance19.setAccessible(true);
-                                                                                                                                                                                                                    objM3559constructorimpl6 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(methodInstance19);
-                                                                                                                                                                                                                } catch (Throwable th39) {
-                                                                                                                                                                                                                    th = th39;
-                                                                                                                                                                                                                    try {
-                                                                                                                                                                                                                        Result.Companion companion26 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                                                                                                                        objM3559constructorimpl6 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(ResultKt.createFailure(th));
-                                                                                                                                                                                                                    } catch (Throwable ignored) {}
-                                                                                                                                                                                                                }
-                                                                                                                                                                                                            } catch (Throwable ignored) {}
-                                                                                                                                                                                                            if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl6)) {
-                                                                                                                                                                                                                objM3559constructorimpl6 = null;
-                                                                                                                                                                                                            }
-                                                                                                                                                                                                            method23 = (Method) objM3559constructorimpl6;
-                                                                                                                                                                                                        } else {
-                                                                                                                                                                                                            method23 = null;
-                                                                                                                                                                                                        }
-                                                                                                                                                                                                        Method method47 = method23;
-                                                                                                                                                                                                        try {
-                                                                                                                                                                                                            FindMethod findMethod112 = new FindMethod();
-                                                                                                                                                                                                            MethodMatcher methodMatcher113 = new MethodMatcher();
-                                                                                                                                                                                                            com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher113, "void", null, false, 6, null);
-                                                                                                                                                                                                            methodMatcher113.paramCount(0);
-                                                                                                                                                                                                            try {
-                                                                                                                                                                                                                methodMatcher113.usingStrings("Matrix.Tracer", "[onAlive] %s");
-                                                                                                                                                                                                                findMethod112.matcher(methodMatcher113);
-                                                                                                                                                                                                                Unit unit210 = Unit.INSTANCE;
-                                                                                                                                                                                                                methodDataFirstOrNull7 = dexKitBridge.findMethod(findMethod112).firstOrNull(new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda2
-                                                                                                                                                                                                                    @Override // kotlin.jvm.functions.Function1
-                                                                                                                                                                                                                    public final Object invoke(Object obj2) {
-                                                                                                                                                                                                                        return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$88((MethodData) obj2));
-                                                                                                                                                                                                                    }
-                                                                                                                                                                                                                });
-                                                                                                                                                                                                                if (methodDataFirstOrNull7 != null) {
-                                                                                                                                                                                                                    try {
-                                                                                                                                                                                                                        FindMethod findMethod113 = new FindMethod();
-                                                                                                                                                                                                                        MethodMatcher methodMatcher114 = new MethodMatcher();
-                                                                                                                                                                                                                        com.qq.xposedtest.KtShim.DexKit.declaredClass$default(methodMatcher114, methodDataFirstOrNull7.getClassName(), null, false, 6, null);
-                                                                                                                                                                                                                        com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher114, "void", null, false, 6, null);
-                                                                                                                                                                                                                        methodMatcher114.paramCount(0);
-                                                                                                                                                                                                                        MethodMatcher methodMatcher115 = new MethodMatcher();
-                                                                                                                                                                                                                        com.qq.xposedtest.KtShim.DexKit.declaredClass$default(methodMatcher115, methodDataFirstOrNull7.getClassName(), null, false, 6, null);
-                                                                                                                                                                                                                        com.qq.xposedtest.KtShim.DexKit.name$default(methodMatcher115, methodDataFirstOrNull7.getName(), null, false, 6, null);
-                                                                                                                                                                                                                        methodMatcher114.addInvoke(methodMatcher115);
-                                                                                                                                                                                                                        findMethod113.matcher(methodMatcher114);
-                                                                                                                                                                                                                        Unit unit211 = Unit.INSTANCE;
-                                                                                                                                                                                                                        methodDataFirstOrNull8 = dexKitBridge.findMethod(findMethod113).firstOrNull(new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda3
-                                                                                                                                                                                                                            @Override // kotlin.jvm.functions.Function1
-                                                                                                                                                                                                                            public final Object invoke(Object obj2) {
-                                                                                                                                                                                                                                return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$92((MethodData) obj2));
-                                                                                                                                                                                                                            }
-                                                                                                                                                                                                                        });
-                                                                                                                                                                                                                        if (methodDataFirstOrNull8 != null) {
-                                                                                                                                                                                                                            try {
-                                                                                                                                                                                                                                Result.Companion companion113 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                                                                                                                                WechatHook wechatHook110 = this;
-                                                                                                                                                                                                                                Method methodInstance110 = methodDataFirstOrNull8.getMethodInstance(cl);
-                                                                                                                                                                                                                                try {
-                                                                                                                                                                                                                                    methodInstance110.setAccessible(true);
-                                                                                                                                                                                                                                    objM3559constructorimpl = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(methodInstance110);
-                                                                                                                                                                                                                                } catch (Throwable th42) {
-                                                                                                                                                                                                                                    th = th42;
-                                                                                                                                                                                                                                    Result.Companion companion27 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                                                                                                                                    objM3559constructorimpl = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(ResultKt.createFailure(th));
-                                                                                                                                                                                                                                }
-                                                                                                                                                                                                                            } catch (Throwable ignored) {}
-                                                                                                                                                                                                                            if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl)) {
-                                                                                                                                                                                                                                objM3559constructorimpl = null;
-                                                                                                                                                                                                                            }
-                                                                                                                                                                                                                            method24 = (Method) objM3559constructorimpl;
-                                                                                                                                                                                                                        } else {
-                                                                                                                                                                                                                            method24 = null;
-                                                                                                                                                                                                                        }
-                                                                                                                                                                                                                        method25 = method24;
-                                                                                                                                                                                                                    } catch (Throwable ignored) {}
-                                                                                                                                                                                                                } else {
-                                                                                                                                                                                                                    method25 = null;
-                                                                                                                                                                                                                }
-                                                                                                                                                                                                                try {
-                                                                                                                                                                                                                    FindMethod findMethod114 = new FindMethod();
-                                                                                                                                                                                                                    MethodMatcher methodMatcher116 = new MethodMatcher();
-                                                                                                                                                                                                                    com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher116, "void", null, false, 6, null);
-                                                                                                                                                                                                                    methodMatcher116.paramCount(1);
-                                                                                                                                                                                                                    Method method48 = method25;
-                                                                                                                                                                                                                    try {
-                                                                                                                                                                                                                        methodMatcher116.usingStrings("Matrix.Plugin", "json error");
-                                                                                                                                                                                                                        findMethod114.matcher(methodMatcher116);
-                                                                                                                                                                                                                        Unit unit212 = Unit.INSTANCE;
-                                                                                                                                                                                                                        methodDataFirstOrNull9 = dexKitBridge.findMethod(findMethod114).firstOrNull(new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda5
-                                                                                                                                                                                                                            @Override // kotlin.jvm.functions.Function1
-                                                                                                                                                                                                                            public final Object invoke(Object obj2) {
-                                                                                                                                                                                                                                return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$98((MethodData) obj2));
-                                                                                                                                                                                                                            }
-                                                                                                                                                                                                                        });
-                                                                                                                                                                                                                        if (methodDataFirstOrNull9 != null) {
-                                                                                                                                                                                                                            try {
-                                                                                                                                                                                                                                Result.Companion companion114 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                                                                                                                                WechatHook wechatHook111 = this;
-                                                                                                                                                                                                                                Method methodInstance111 = methodDataFirstOrNull9.getMethodInstance(cl);
-                                                                                                                                                                                                                                try {
-                                                                                                                                                                                                                                    methodInstance111.setAccessible(true);
-                                                                                                                                                                                                                                    objM3559constructorimpl5 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(methodInstance111);
-                                                                                                                                                                                                                                } catch (Throwable th45) {
-                                                                                                                                                                                                                                    th = th45;
-                                                                                                                                                                                                                                    try {
-                                                                                                                                                                                                                                        Result.Companion companion28 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                                                                                                                                        objM3559constructorimpl5 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(ResultKt.createFailure(th));
-                                                                                                                                                                                                                                    } catch (Throwable ignored) {}
-                                                                                                                                                                                                                                }
-                                                                                                                                                                                                                            } catch (Throwable ignored) {}
-                                                                                                                                                                                                                            if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl5)) {
-                                                                                                                                                                                                                                objM3559constructorimpl5 = null;
-                                                                                                                                                                                                                            }
-                                                                                                                                                                                                                            method26 = (Method) objM3559constructorimpl5;
-                                                                                                                                                                                                                        } else {
-                                                                                                                                                                                                                            method26 = null;
-                                                                                                                                                                                                                        }
-                                                                                                                                                                                                                        Method method49 = method26;
-                                                                                                                                                                                                                        try {
-                                                                                                                                                                                                                            FindMethod findMethod115 = new FindMethod();
-                                                                                                                                                                                                                            MethodMatcher methodMatcher117 = new MethodMatcher();
-                                                                                                                                                                                                                            com.qq.xposedtest.KtShim.DexKit.declaredClass$default(methodMatcher117, "com.tencent.matrix.traffic.TrafficPlugin", null, false, 6, null);
-                                                                                                                                                                                                                            com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher117, "void", null, false, 6, null);
-                                                                                                                                                                                                                            methodMatcher117.paramCount(0);
-                                                                                                                                                                                                                            try {
-                                                                                                                                                                                                                                methodMatcher117.usingStrings("TrafficPlugin", "start");
-                                                                                                                                                                                                                                findMethod115.matcher(methodMatcher117);
-                                                                                                                                                                                                                                Unit unit213 = Unit.INSTANCE;
-                                                                                                                                                                                                                                methodDataFirstOrNull10 = dexKitBridge.findMethod(findMethod115).firstOrNull(new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda6
-                                                                                                                                                                                                                                    @Override // kotlin.jvm.functions.Function1
-                                                                                                                                                                                                                                    public final Object invoke(Object obj2) {
-                                                                                                                                                                                                                                        return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$104((MethodData) obj2));
-                                                                                                                                                                                                                                    }
-                                                                                                                                                                                                                                });
-                                                                                                                                                                                                                                if (methodDataFirstOrNull10 != null) {
-                                                                                                                                                                                                                                    try {
-                                                                                                                                                                                                                                        Result.Companion companion115 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                                                                                                                                        WechatHook wechatHook112 = this;
-                                                                                                                                                                                                                                        Method methodInstance112 = methodDataFirstOrNull10.getMethodInstance(cl);
-                                                                                                                                                                                                                                        try {
-                                                                                                                                                                                                                                            methodInstance112.setAccessible(true);
-                                                                                                                                                                                                                                            objM3559constructorimpl4 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(methodInstance112);
-                                                                                                                                                                                                                                        } catch (Throwable th48) {
-                                                                                                                                                                                                                                            th = th48;
-                                                                                                                                                                                                                                            try {
-                                                                                                                                                                                                                                                Result.Companion companion29 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                                                                                                                                                objM3559constructorimpl4 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(ResultKt.createFailure(th));
-                                                                                                                                                                                                                                            } catch (Throwable ignored) {}
-                                                                                                                                                                                                                                        }
-                                                                                                                                                                                                                                    } catch (Throwable ignored) {}
-                                                                                                                                                                                                                                    if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl4)) {
-                                                                                                                                                                                                                                        objM3559constructorimpl4 = null;
-                                                                                                                                                                                                                                    }
-                                                                                                                                                                                                                                    method27 = (Method) objM3559constructorimpl4;
-                                                                                                                                                                                                                                } else {
-                                                                                                                                                                                                                                    method27 = null;
-                                                                                                                                                                                                                                }
-                                                                                                                                                                                                                                Method method410 = method27;
-                                                                                                                                                                                                                                try {
-                                                                                                                                                                                                                                    FindClass findClass5 = new FindClass();
-                                                                                                                                                                                                                                    ClassMatcher classMatcher5 = new ClassMatcher();
-                                                                                                                                                                                                                                    try {
-                                                                                                                                                                                                                                        classMatcher5.usingEqStrings("MicroMsg.NetSceneSendMsg");
-                                                                                                                                                                                                                                        findClass5.matcher(classMatcher5);
-                                                                                                                                                                                                                                        Unit unit214 = Unit.INSTANCE;
-                                                                                                                                                                                                                                        iterableFindClass2 = dexKitBridge.findClass(findClass5);
-                                                                                                                                                                                                                                        arrayList2 = new ArrayList();
-                                                                                                                                                                                                                                        for (ClassData classData2 : iterableFindClass2) {
-                                                                                                                                                                                                                                            try {
-                                                                                                                                                                                                                                                try {
-                                                                                                                                                                                                                                                    Result.Companion companion116 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                                                                                                                                                    WechatHook wechatHook113 = this;
-                                                                                                                                                                                                                                                    iterable4 = iterableFindClass2;
-                                                                                                                                                                                                                                                    try {
-                                                                                                                                                                                                                                                        objM3559constructorimpl3 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(classData2.getInstance(cl));
-                                                                                                                                                                                                                                                    } catch (Throwable th51) {
-                                                                                                                                                                                                                                                        th = th51;
-                                                                                                                                                                                                                                                        Result.Companion companion30 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                                                                                                                                                        objM3559constructorimpl3 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(ResultKt.createFailure(th));
-                                                                                                                                                                                                                                                    }
-                                                                                                                                                                                                                                                } catch (Throwable th52) {
-                                                                                                                                                                                                                                                    th = th52;
-                                                                                                                                                                                                                                                    iterable4 = iterableFindClass2;
-                                                                                                                                                                                                                                                }
-                                                                                                                                                                                                                                                if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl3)) {
-                                                                                                                                                                                                                                                    objM3559constructorimpl3 = null;
-                                                                                                                                                                                                                                                }
-                                                                                                                                                                                                                                                cls12 = (Class) objM3559constructorimpl3;
-                                                                                                                                                                                                                                                if (cls12 != null) {
-                                                                                                                                                                                                                                                    arrayList2.add(cls12);
-                                                                                                                                                                                                                                                }
-                                                                                                                                                                                                                                                iterableFindClass2 = iterable4;
-                                                                                                                                                                                                                                            } catch (Throwable ignored) {}
-                                                                                                                                                                                                                                        }
-                                                                                                                                                                                                                                        it4 = ((List) arrayList2).iterator();
-                                                                                                                                                                                                                                        do {
-                                                                                                                                                                                                                                            if (it4.hasNext()) {
-                                                                                                                                                                                                                                                next2 = null;
-                                                                                                                                                                                                                                                break;
-                                                                                                                                                                                                                                            }
-                                                                                                                                                                                                                                            next2 = it4.next();
-                                                                                                                                                                                                                                            if (findSendMsgCtor((Class) next2) != null) {
-                                                                                                                                                                                                                                                z4 = true;
-                                                                                                                                                                                                                                            } else {
-                                                                                                                                                                                                                                                z4 = false;
-                                                                                                                                                                                                                                            }
-                                                                                                                                                                                                                                        } while (!z4);
-                                                                                                                                                                                                                                        Object sendCls2 = next2;
-                                                                                                                                                                                                                                        cls4 = (Class) sendCls2;
-                                                                                                                                                                                                                                        if (cls4 != null || (superclass = cls4.getSuperclass()) == null || Intrinsics.areEqual(superclass, Object.class)) {
-                                                                                                                                                                                                                                            superclass = null;
-                                                                                                                                                                                                                                        }
-                                                                                                                                                                                                                                        cls5 = superclass;
-                                                                                                                                                                                                                                        if (cls5 != null) {
-                                                                                                                                                                                                                                            try {
-                                                                                                                                                                                                                                                cls6 = Integer.TYPE;
-                                                                                                                                                                                                                                                FindClass findClass6 = new FindClass();
-                                                                                                                                                                                                                                                ClassMatcher classMatcher6 = new ClassMatcher();
-                                                                                                                                                                                                                                                classMatcher6.usingEqStrings("MicroMsg.NetSceneQueue");
-                                                                                                                                                                                                                                                findClass6.matcher(classMatcher6);
-                                                                                                                                                                                                                                                Unit unit215 = Unit.INSTANCE;
-                                                                                                                                                                                                                                                iterableFindClass3 = dexKitBridge.findClass(findClass6);
-                                                                                                                                                                                                                                                arrayList3 = new ArrayList();
-                                                                                                                                                                                                                                                for (ClassData classData3 : iterableFindClass3) {
-                                                                                                                                                                                                                                                    try {
-                                                                                                                                                                                                                                                        Result.Companion companion117 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                                                                                                                                                        WechatHook wechatHook114 = this;
-                                                                                                                                                                                                                                                        iterable3 = iterableFindClass3;
-                                                                                                                                                                                                                                                        try {
-                                                                                                                                                                                                                                                            objM3559constructorimpl2 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(classData3.getInstance(cl));
-                                                                                                                                                                                                                                                        } catch (Throwable th54) {
-                                                                                                                                                                                                                                                            th = th54;
-                                                                                                                                                                                                                                                            Result.Companion companion31 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                                                                                                                                                            objM3559constructorimpl2 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(ResultKt.createFailure(th));
-                                                                                                                                                                                                                                                        }
-                                                                                                                                                                                                                                                    } catch (Throwable th55) {
-                                                                                                                                                                                                                                                        th = th55;
-                                                                                                                                                                                                                                                        iterable3 = iterableFindClass3;
-                                                                                                                                                                                                                                                    }
-                                                                                                                                                                                                                                                    if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl2)) {
-                                                                                                                                                                                                                                                        objM3559constructorimpl2 = null;
-                                                                                                                                                                                                                                                    }
-                                                                                                                                                                                                                                                    cls8 = (Class) objM3559constructorimpl2;
-                                                                                                                                                                                                                                                    if (cls8 != null) {
-                                                                                                                                                                                                                                                        arrayList3.add(cls8);
-                                                                                                                                                                                                                                                    }
-                                                                                                                                                                                                                                                    iterableFindClass3 = iterable3;
-                                                                                                                                                                                                                                                }
-                                                                                                                                                                                                                                                iterable = (List) arrayList3;
-                                                                                                                                                                                                                                                i7 = 0;
-                                                                                                                                                                                                                                                it5 = iterable.iterator();
-                                                                                                                                                                                                                                                while (true) {
-                                                                                                                                                                                                                                                    if (it5.hasNext()) {
-                                                                                                                                                                                                                                                        next3 = null;
-                                                                                                                                                                                                                                                        break;
-                                                                                                                                                                                                                                                    }
-                                                                                                                                                                                                                                                    next3 = it5.next();
-                                                                                                                                                                                                                                                    iterable2 = iterable;
-                                                                                                                                                                                                                                                    Object[] declaredMethods3 = ((Class) next3).getDeclaredMethods();
-                                                                                                                                                                                                                                                    i8 = i7;
-                                                                                                                                                                                                                                                    Intrinsics.checkNotNullExpressionValue(declaredMethods3, "getDeclaredMethods(...)");
-                                                                                                                                                                                                                                                    objArr2 = declaredMethods3;
-                                                                                                                                                                                                                                                    length2 = objArr2.length;
-                                                                                                                                                                                                                                                    i9 = 0;
-                                                                                                                                                                                                                                                    while (true) {
-                                                                                                                                                                                                                                                        if (i9 < length2) {
-                                                                                                                                                                                                                                                            it6 = it5;
-                                                                                                                                                                                                                                                            z2 = false;
-                                                                                                                                                                                                                                                            break;
-                                                                                                                                                                                                                                                        }
-                                                                                                                                                                                                                                                        method29 = (Method) objArr2[i9];
-                                                                                                                                                                                                                                                        i10 = i9;
-                                                                                                                                                                                                                                                        i11 = length2;
-                                                                                                                                                                                                                                                        if (Intrinsics.areEqual(method29.getReturnType(), Boolean.TYPE)) {
-                                                                                                                                                                                                                                                            it6 = it5;
-                                                                                                                                                                                                                                                            z3 = Arrays.equals(method29.getParameterTypes(), new Class[]{cls5, cls6});
-                                                                                                                                                                                                                                                            if (z3) {
-                                                                                                                                                                                                                                                                z2 = true;
-                                                                                                                                                                                                                                                                break;
-                                                                                                                                                                                                                                                            }
-                                                                                                                                                                                                                                                            i9 = i10 + 1;
-                                                                                                                                                                                                                                                            length2 = i11;
-                                                                                                                                                                                                                                                            it5 = it6;
-                                                                                                                                                                                                                                                        } else {
-                                                                                                                                                                                                                                                            it6 = it5;
-                                                                                                                                                                                                                                                        }
-                                                                                                                                                                                                                                                        if (z3) {
-                                                                                                                                                                                                                                                            z2 = true;
-                                                                                                                                                                                                                                                            break;
-                                                                                                                                                                                                                                                        }
-                                                                                                                                                                                                                                                        i9 = i10 + 1;
-                                                                                                                                                                                                                                                        length2 = i11;
-                                                                                                                                                                                                                                                        it5 = it6;
-                                                                                                                                                                                                                                                    }
-                                                                                                                                                                                                                                                    if (z2) {
-                                                                                                                                                                                                                                                        break;
-                                                                                                                                                                                                                                                    }
-                                                                                                                                                                                                                                                    iterable = iterable2;
-                                                                                                                                                                                                                                                    i7 = i8;
-                                                                                                                                                                                                                                                    it5 = it6;
-                                                                                                                                                                                                                                                }
-                                                                                                                                                                                                                                                queueCls = next3;
-                                                                                                                                                                                                                                                cls7 = (Class) queueCls;
-                                                                                                                                                                                                                                                if (cls7 != null) {
-                                                                                                                                                                                                                                                    FindMethod findMethod116 = new FindMethod();
-                                                                                                                                                                                                                                                    MethodMatcher methodMatcher118 = new MethodMatcher();
-                                                                                                                                                                                                                                                    methodMatcher118.returnType(cls7);
-                                                                                                                                                                                                                                                    methodMatcher118.paramCount(0);
-                                                                                                                                                                                                                                                    method28 = methodResolveAllHooks$lambda$123$findFirstMethod9;
-                                                                                                                                                                                                                                                    try {
-                                                                                                                                                                                                                                                        com.qq.xposedtest.KtShim.DexKit.modifiers$default(methodMatcher118, 8, null, 2, null);
-                                                                                                                                                                                                                                                        findMethod116.matcher(methodMatcher118);
-                                                                                                                                                                                                                                                        Unit unit216 = Unit.INSTANCE;
-                                                                                                                                                                                                                                                        methodDataFirstOrNull11 = dexKitBridge.findMethod(findMethod116).firstOrNull();
-                                                                                                                                                                                                                                                        if (methodDataFirstOrNull11 != null || (methodInstance4 = methodDataFirstOrNull11.getMethodInstance(cl)) == null) {
-                                                                                                                                                                                                                                                            methodInstance4 = null;
-                                                                                                                                                                                                                                                        } else {
-                                                                                                                                                                                                                                                            methodInstance4.setAccessible(true);
-                                                                                                                                                                                                                                                            Unit unit30 = Unit.INSTANCE;
-                                                                                                                                                                                                                                                        }
-                                                                                                                                                                                                                                                    } catch (Throwable ignored) {}
-                                                                                                                                                                                                                                                } else {
-                                                                                                                                                                                                                                                    method28 = methodResolveAllHooks$lambda$123$findFirstMethod9;
-                                                                                                                                                                                                                                                    methodInstance4 = null;
-                                                                                                                                                                                                                                                }
-                                                                                                                                                                                                                                            } catch (Throwable ignored) {}
-                                                                                                                                                                                                                                        } else {
-                                                                                                                                                                                                                                            method28 = methodResolveAllHooks$lambda$123$findFirstMethod9;
-                                                                                                                                                                                                                                            methodInstance4 = null;
-                                                                                                                                                                                                                                        }
-                                                                                                                                                                                                                                        try {
-                                                                                                                                                                                                                                            Unit unit217 = Unit.INSTANCE;
-                                                                                                                                                                                                                                            CloseableKt.closeFinally(dexKitBridgeCreate, null);
-                                                                                                                                                                                                                                            SenderHooks sender3 = buildSenderHooks((Class) sendCls2, (Class) queueCls, methodInstance4);
-                                                                                                                                                                                                                                            Method method411 = method9;
-                                                                                                                                                                                                                                            Method method412 = method4;
-                                                                                                                                                                                                                                            Method method413 = method3;
-                                                                                                                                                                                                                                            SharedPreferences.Editor editorPutString4 = cache.edit().putString("insertMethod", cache.encodeMethod(method31)).putString("revokeHandler", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod8)).putString("setRevokeContent", cache.encodeMethod(method28)).putString("snsFilterMethod", cache.encodeMethod(method411)).putString("snsExec", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod)).putString(str4, cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod2)).putString("snsUpdate", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod3)).putString("snsRawQuery", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod4)).putString(str9, cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod5)).putString(str8, cache.encodeMethods(adQueryMethods3)).putString(str7, cache.encodeMethod(method412)).putString("sendPatMethod", cache.encodeMethod(method413)).putString("voiceTransformMethod", cache.encodeMethod(method2)).putString("voiceEnterMethod", cache.encodeMethod(method8)).putString("chatBindMethod", cache.encodeMethod(method7)).putString("snsCopyStateMethod", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod15)).putString("emojiDecodeMethod", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod16)).putString("silkSetSpeedMethod", cache.encodeMethod(method6)).putString("silkStartPlayMethod", cache.encodeMethod(method33)).putString("voiceForwardPrepMethod", cache.encodeMethod(method12));
-                                                                                                                                                                                                                                            cls9 = (Class) uploadVoiceCls;
-                                                                                                                                                                                                                                            if (cls9 != null) {
-                                                                                                                                                                                                                                                name = cls9.getName();
-                                                                                                                                                                                                                                            } else {
-                                                                                                                                                                                                                                                name = null;
-                                                                                                                                                                                                                                            }
-                                                                                                                                                                                                                                            if (name == null) {
-                                                                                                                                                                                                                                                name = "";
-                                                                                                                                                                                                                                            }
-                                                                                                                                                                                                                                            SharedPreferences.Editor editorPutString5 = editorPutString4.putString("uploadVoiceCls", name).putString("sendTypingMethod", cache.encodeMethod(method13)).putString("chatMenuCreateMethod", cache.encodeMethod(method310)).putString("chatMenuClickMethod", cache.encodeMethod(method14)).putString("appBrandSplashAdMethod", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod110)).putString("bizAdOpenMethod", cache.encodeMethod(method311)).putString("bizAdRecOpenMethod", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod111)).putString("bizAdOftenReadOpenMethod", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod23)).putString("bizAdNotifyFrameSetMethod", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod24)).putString("bizAdNotifyServerInfoMethod", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod25)).putString("appBrandTryPreloadMethod", cache.encodeMethod(method312)).putString("appBrandPreloadNextMethod", cache.encodeMethod(method313)).putString("webViewPreloadMethod", cache.encodeMethod(method314)).putString("webViewPreloadEnableMethod", cache.encodeMethod(method315)).putString("finderTabPreloadEnableMethod", cache.encodeMethod(method47)).putString("matrixTracerStartMethod", cache.encodeMethod(method48)).putString("matrixPluginReportMethod", cache.encodeMethod(method49)).putString("matrixTrafficStartMethod", cache.encodeMethod(method410));
-                                                                                                                                                                                                                                            cls10 = (Class) sendCls2;
-                                                                                                                                                                                                                                            if (cls10 != null) {
-                                                                                                                                                                                                                                                name2 = cls10.getName();
-                                                                                                                                                                                                                                            } else {
-                                                                                                                                                                                                                                                name2 = null;
-                                                                                                                                                                                                                                            }
-                                                                                                                                                                                                                                            if (name2 == null) {
-                                                                                                                                                                                                                                                name2 = "";
-                                                                                                                                                                                                                                            }
-                                                                                                                                                                                                                                            SharedPreferences.Editor editorPutString6 = editorPutString5.putString("sendMsgCls", name2);
-                                                                                                                                                                                                                                            cls11 = (Class) queueCls;
-                                                                                                                                                                                                                                            if (cls11 != null) {
-                                                                                                                                                                                                                                                name3 = cls11.getName();
-                                                                                                                                                                                                                                            } else {
-                                                                                                                                                                                                                                                name3 = null;
-                                                                                                                                                                                                                                            }
-                                                                                                                                                                                                                                            if (name3 == null) {
-                                                                                                                                                                                                                                                str5 = "";
-                                                                                                                                                                                                                                            } else {
-                                                                                                                                                                                                                                                str5 = name3;
-                                                                                                                                                                                                                                            }
-                                                                                                                                                                                                                                            editorPutString6.putString("queueCls", str5).putString("queueGetter", cache.encodeMethod(methodInstance4)).apply();
-                                                                                                                                                                                                                                            return new ResolvedWechatHooks(method31, methodResolveAllHooks$lambda$123$findFirstMethod8, method28, method411, methodResolveAllHooks$lambda$123$findFirstMethod, methodResolveAllHooks$lambda$123$findFirstMethod2, methodResolveAllHooks$lambda$123$findFirstMethod3, methodResolveAllHooks$lambda$123$findFirstMethod4, methodResolveAllHooks$lambda$123$findFirstMethod5, adQueryMethods3, method412, method413, method2, method8, method7, methodResolveAllHooks$lambda$123$findFirstMethod15, methodResolveAllHooks$lambda$123$findFirstMethod16, method6, method33, method12, (Class) uploadVoiceCls, method13, method310, method14, methodResolveAllHooks$lambda$123$findFirstMethod110, method311, methodResolveAllHooks$lambda$123$findFirstMethod111, methodResolveAllHooks$lambda$123$findFirstMethod23, methodResolveAllHooks$lambda$123$findFirstMethod24, methodResolveAllHooks$lambda$123$findFirstMethod25, method312, method313, method314, method315, method47, method48, method49, method410, sender3);
-                                                                                                                                                                                                                                        } catch (Throwable ignored) {}
-                                                                                                                                                                                                                                    } catch (Throwable ignored) {}
-                                                                                                                                                                                                                                } catch (Throwable ignored) {}
-                                                                                                                                                                                                                            } catch (Throwable ignored) {}
-                                                                                                                                                                                                                        } catch (Throwable ignored) {}
-                                                                                                                                                                                                                    } catch (Throwable ignored) {}
-                                                                                                                                                                                                                } catch (Throwable ignored) {}
-                                                                                                                                                                                                            } catch (Throwable ignored) {}
-                                                                                                                                                                                                        } catch (Throwable ignored) {}
-                                                                                                                                                                                                    } catch (Throwable ignored) {}
-                                                                                                                                                                                                } catch (Throwable ignored) {}
-                                                                                                                                                                                            } catch (Throwable ignored) {}
-                                                                                                                                                                                        } catch (Throwable ignored) {}
-                                                                                                                                                                                    } catch (Throwable ignored) {}
-                                                                                                                                                                                } catch (Throwable ignored) {}
-                                                                                                                                                                            } catch (Throwable ignored) {}
-                                                                                                                                                                        } catch (Throwable ignored) {}
-                                                                                                                                                                    } catch (Throwable ignored) {}
-                                                                                                                                                                } catch (Throwable ignored) {}
-                                                                                                                                                            } catch (Throwable ignored) {}
-                                                                                                                                                        } catch (Throwable ignored) {}
-                                                                                                                                                    } catch (Throwable ignored) {}
-                                                                                                                                                } catch (Throwable ignored) {}
-                                                                                                                                            } catch (Throwable ignored) {}
-                                                                                                                                        } catch (Throwable ignored) {}
-                                                                                                                                    } catch (Throwable ignored) {}
-                                                                                                                                } catch (Throwable ignored) {}
-                                                                                                                            } catch (Throwable ignored) {}
-                                                                                                                        } catch (Throwable ignored) {}
-                                                                                                                        throw th;
-                                                                                                                    }
-                                                                                                                    methodResolveAllHooks$lambda$123$findFirstMethod7 = resolveAllHooks$lambda$123$findFirstMethod(dexKitBridge, this, cl, "context item select failed, null dataTag");
-                                                                                                                    if (methodResolveAllHooks$lambda$123$findFirstMethod7 != null) {
-                                                                                                                        cls2 = null;
-                                                                                                                        cls3 = cls2;
-                                                                                                                        if (cls3 != null) {
-                                                                                                                            FindMethod findMethod117 = new FindMethod();
-                                                                                                                            method13 = methodResolveAllHooks$lambda$123$findFirstMethod6;
-                                                                                                                            method14 = methodResolveAllHooks$lambda$123$findFirstMethod7;
-                                                                                                                            findMethod117.searchPackages("com.tencent.mm.ui.chatting.viewitems");
-                                                                                                                            MethodMatcher methodMatcher119 = new MethodMatcher();
-                                                                                                                            com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher119, "void", null, false, 6, null);
-                                                                                                                            methodMatcher119.paramTypes(null, "android.view.View", "android.view.ContextMenu$ContextMenuInfo");
-                                                                                                                            findMethod117.matcher(methodMatcher119);
-                                                                                                                            Unit unit117 = Unit.INSTANCE;
-                                                                                                                            i2 = 0;
-                                                                                                                            it2 = SequencesKt.mapNotNull(SequencesKt.filter(CollectionsKt.asSequence(dexKitBridge.findMethod(findMethod117)), new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda4
-                                                                                                                                @Override // kotlin.jvm.functions.Function1
-                                                                                                                                public final Object invoke(Object obj2) {
-                                                                                                                                    return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$44((MethodData) obj2));
-                                                                                                                                }
-                                                                                                                            }), new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda7
-                                                                                                                                @Override // kotlin.jvm.functions.Function1
-                                                                                                                                public final Object invoke(Object obj2) {
-                                                                                                                                    return WechatHook.resolveAllHooks$lambda$123$lambda$46(WechatHook.this, cl, (MethodData) obj2);
-                                                                                                                                }
-                                                                                                                            }).iterator();
-                                                                                                                            while (true) {
-                                                                                                                                if (it2.hasNext()) {
-                                                                                                                                    next = null;
-                                                                                                                                    break;
-                                                                                                                                }
-                                                                                                                                next = it2.next();
-                                                                                                                                method17 = (Method) next;
-                                                                                                                                if (Modifier.isAbstract(method17.getModifiers())) {
-                                                                                                                                    i3 = i2;
-                                                                                                                                    Object[] declaredFields3 = method17.getDeclaringClass().getDeclaredFields();
-                                                                                                                                    it3 = it2;
-                                                                                                                                    Intrinsics.checkNotNullExpressionValue(declaredFields3, "getDeclaredFields(...)");
-                                                                                                                                    objArr = declaredFields3;
-                                                                                                                                    length = objArr.length;
-                                                                                                                                    i5 = 0;
-                                                                                                                                    while (true) {
-                                                                                                                                        if (i5 < length) {
-                                                                                                                                            z = false;
-                                                                                                                                            break;
-                                                                                                                                        }
-                                                                                                                                        i6 = i5;
-                                                                                                                                        if (Intrinsics.areEqual(((Field) objArr[i5]).getType(), cls3)) {
-                                                                                                                                            z = true;
-                                                                                                                                            break;
-                                                                                                                                        }
-                                                                                                                                        i5 = i6 + 1;
-                                                                                                                                    }
-                                                                                                                                    if (z) {
-                                                                                                                                    }
-                                                                                                                                    if (i4 != 0) {
-                                                                                                                                        break;
-                                                                                                                                    }
-                                                                                                                                    it2 = it3;
-                                                                                                                                    i2 = i3;
-                                                                                                                                } else {
-                                                                                                                                    i3 = i2;
-                                                                                                                                    it3 = it2;
-                                                                                                                                }
-                                                                                                                                if (i4 != 0) {
-                                                                                                                                    break;
-                                                                                                                                }
-                                                                                                                                it2 = it3;
-                                                                                                                                i2 = i3;
-                                                                                                                            }
-                                                                                                                            method15 = (Method) next;
-                                                                                                                            if (method15 != null) {
-                                                                                                                                method15.setAccessible(true);
-                                                                                                                                Unit unit118 = Unit.INSTANCE;
-                                                                                                                            } else {
-                                                                                                                                method15 = null;
-                                                                                                                            }
-                                                                                                                            method16 = method15;
-                                                                                                                        } else {
-                                                                                                                            method13 = methodResolveAllHooks$lambda$123$findFirstMethod6;
-                                                                                                                            method14 = methodResolveAllHooks$lambda$123$findFirstMethod7;
-                                                                                                                            method16 = null;
-                                                                                                                        }
-                                                                                                                        Method methodResolveAllHooks$lambda$123$findFirstMethod112 = resolveAllHooks$lambda$123$findFirstMethod(dexKitBridge, this, cl, "showSplashAd, appId:%s, show:%s, errCode:%s");
-                                                                                                                        FindMethod findMethod118 = new FindMethod();
-                                                                                                                        MethodMatcher methodMatcher23 = new MethodMatcher();
-                                                                                                                        com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher23, "boolean", null, false, 6, null);
-                                                                                                                        methodMatcher23.paramCount(0);
-                                                                                                                        Method method316 = method16;
-                                                                                                                        methodMatcher23.usingStrings("MagicAdBrandServiceFeatureService", "openAdBrandServiceCard ");
-                                                                                                                        findMethod118.matcher(methodMatcher23);
-                                                                                                                        Unit unit119 = Unit.INSTANCE;
-                                                                                                                        methodDataFirstOrNull = dexKitBridge.findMethod(findMethod118).firstOrNull(new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda8
-                                                                                                                            @Override // kotlin.jvm.functions.Function1
-                                                                                                                            public final Object invoke(Object obj2) {
-                                                                                                                                return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$52((MethodData) obj2));
-                                                                                                                            }
-                                                                                                                        });
-                                                                                                                        if (methodDataFirstOrNull != null) {
-                                                                                                                            Result.Companion companion118 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                            WechatHook wechatHook115 = this;
-                                                                                                                            Method methodInstance113 = methodDataFirstOrNull.getMethodInstance(cl);
-                                                                                                                            methodInstance113.setAccessible(true);
-                                                                                                                            objM3559constructorimpl11 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(methodInstance113);
-                                                                                                                            if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl11)) {
-                                                                                                                                objM3559constructorimpl11 = null;
-                                                                                                                            }
-                                                                                                                            method18 = (Method) objM3559constructorimpl11;
-                                                                                                                        } else {
-                                                                                                                            method18 = null;
-                                                                                                                        }
-                                                                                                                        Method method317 = method18;
-                                                                                                                        Method methodResolveAllHooks$lambda$123$findFirstMethod113 = resolveAllHooks$lambda$123$findFirstMethod(dexKitBridge, this, cl, "MicroMsg.BizFlutterDynamicCardHelper", "openAdRecBrandServiceCard,");
-                                                                                                                        Method methodResolveAllHooks$lambda$123$findFirstMethod26 = resolveAllHooks$lambda$123$findFirstMethod(dexKitBridge, this, cl, "MicroMsg.BizFlutterDynamicCardHelper", "openAdBrandServiceOftenReadCard,");
-                                                                                                                        Method methodResolveAllHooks$lambda$123$findFirstMethod27 = resolveAllHooks$lambda$123$findFirstMethod(dexKitBridge, this, cl, "MagicAdBrandServiceFeatureService", "notifyFrameSetInfo frameSetName:");
-                                                                                                                        Method methodResolveAllHooks$lambda$123$findFirstMethod28 = resolveAllHooks$lambda$123$findFirstMethod(dexKitBridge, this, cl, "MagicAdBrandServiceFeatureService", "notifyAdServerInfoEvent feedsType:");
-                                                                                                                        FindMethod findMethod119 = new FindMethod();
-                                                                                                                        MethodMatcher methodMatcher24 = new MethodMatcher();
-                                                                                                                        com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher24, "void", null, false, 6, null);
-                                                                                                                        methodMatcher24.usingStrings("MicroMsg.AppBrandProcessesManager", "tryPreloadNextTaskProcess serviceType[%s] scene[%s] hit interval limit");
-                                                                                                                        findMethod119.matcher(methodMatcher24);
-                                                                                                                        Unit unit1110 = Unit.INSTANCE;
-                                                                                                                        methodDataFirstOrNull2 = dexKitBridge.findMethod(findMethod119).firstOrNull(new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda9
-                                                                                                                            @Override // kotlin.jvm.functions.Function1
-                                                                                                                            public final Object invoke(Object obj2) {
-                                                                                                                                return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$58((MethodData) obj2));
-                                                                                                                            }
-                                                                                                                        });
-                                                                                                                        if (methodDataFirstOrNull2 != null) {
-                                                                                                                            Result.Companion companion210 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                            WechatHook wechatHook116 = this;
-                                                                                                                            Method methodInstance114 = methodDataFirstOrNull2.getMethodInstance(cl);
-                                                                                                                            methodInstance114.setAccessible(true);
-                                                                                                                            objM3559constructorimpl10 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(methodInstance114);
-                                                                                                                            if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl10)) {
-                                                                                                                                objM3559constructorimpl10 = null;
-                                                                                                                            }
-                                                                                                                            method19 = (Method) objM3559constructorimpl10;
-                                                                                                                        } else {
-                                                                                                                            method19 = null;
-                                                                                                                        }
-                                                                                                                        Method method318 = method19;
-                                                                                                                        FindMethod findMethod22 = new FindMethod();
-                                                                                                                        MethodMatcher methodMatcher25 = new MethodMatcher();
-                                                                                                                        com.qq.xposedtest.KtShim.DexKit.declaredClass$default(methodMatcher25, "com.tencent.mm.plugin.appbrand.task.ipc.AppBrandRuntimePreloadNextInvoke", null, false, 6, null);
-                                                                                                                        com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher25, "void", null, false, 6, null);
-                                                                                                                        methodMatcher25.usingStrings("MicroMsg.AppBrandRuntimePreloadNextInvoke");
-                                                                                                                        findMethod22.matcher(methodMatcher25);
-                                                                                                                        Unit unit1111 = Unit.INSTANCE;
-                                                                                                                        methodDataFirstOrNull3 = dexKitBridge.findMethod(findMethod22).firstOrNull(new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda10
-                                                                                                                            @Override // kotlin.jvm.functions.Function1
-                                                                                                                            public final Object invoke(Object obj2) {
-                                                                                                                                return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$64((MethodData) obj2));
-                                                                                                                            }
-                                                                                                                        });
-                                                                                                                        if (methodDataFirstOrNull3 != null) {
-                                                                                                                            Result.Companion companion211 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                            WechatHook wechatHook117 = this;
-                                                                                                                            Method methodInstance115 = methodDataFirstOrNull3.getMethodInstance(cl);
-                                                                                                                            methodInstance115.setAccessible(true);
-                                                                                                                            objM3559constructorimpl9 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(methodInstance115);
-                                                                                                                            if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl9)) {
-                                                                                                                                objM3559constructorimpl9 = null;
-                                                                                                                            }
-                                                                                                                            method20 = (Method) objM3559constructorimpl9;
-                                                                                                                        } else {
-                                                                                                                            method20 = null;
-                                                                                                                        }
-                                                                                                                        Method method319 = method20;
-                                                                                                                        FindMethod findMethod23 = new FindMethod();
-                                                                                                                        MethodMatcher methodMatcher1110 = new MethodMatcher();
-                                                                                                                        com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher1110, "void", null, false, 6, null);
-                                                                                                                        methodMatcher1110.usingStrings("try preloadWebView sWebViewInstance");
-                                                                                                                        findMethod23.matcher(methodMatcher1110);
-                                                                                                                        Unit unit1112 = Unit.INSTANCE;
-                                                                                                                        methodDataFirstOrNull4 = dexKitBridge.findMethod(findMethod23).firstOrNull(new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda11
-                                                                                                                            @Override // kotlin.jvm.functions.Function1
-                                                                                                                            public final Object invoke(Object obj2) {
-                                                                                                                                return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$70((MethodData) obj2));
-                                                                                                                            }
-                                                                                                                        });
-                                                                                                                        if (methodDataFirstOrNull4 != null) {
-                                                                                                                            Result.Companion companion119 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                            WechatHook wechatHook118 = this;
-                                                                                                                            Method methodInstance116 = methodDataFirstOrNull4.getMethodInstance(cl);
-                                                                                                                            methodInstance116.setAccessible(true);
-                                                                                                                            objM3559constructorimpl8 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(methodInstance116);
-                                                                                                                            if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl8)) {
-                                                                                                                                objM3559constructorimpl8 = null;
-                                                                                                                            }
-                                                                                                                            method21 = (Method) objM3559constructorimpl8;
-                                                                                                                        } else {
-                                                                                                                            method21 = null;
-                                                                                                                        }
-                                                                                                                        Method method3110 = method21;
-                                                                                                                        FindMethod findMethod1110 = new FindMethod();
-                                                                                                                        MethodMatcher methodMatcher1111 = new MethodMatcher();
-                                                                                                                        com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher1111, "boolean", null, false, 6, null);
-                                                                                                                        methodMatcher1111.usingStrings("called preloadWebViewEnable:%s");
-                                                                                                                        findMethod1110.matcher(methodMatcher1111);
-                                                                                                                        Unit unit1113 = Unit.INSTANCE;
-                                                                                                                        methodDataFirstOrNull5 = dexKitBridge.findMethod(findMethod1110).firstOrNull(new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda12
-                                                                                                                            @Override // kotlin.jvm.functions.Function1
-                                                                                                                            public final Object invoke(Object obj2) {
-                                                                                                                                return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$76((MethodData) obj2));
-                                                                                                                            }
-                                                                                                                        });
-                                                                                                                        if (methodDataFirstOrNull5 != null) {
-                                                                                                                            Result.Companion companion1110 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                            WechatHook wechatHook119 = this;
-                                                                                                                            Method methodInstance117 = methodDataFirstOrNull5.getMethodInstance(cl);
-                                                                                                                            methodInstance117.setAccessible(true);
-                                                                                                                            objM3559constructorimpl7 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(methodInstance117);
-                                                                                                                            if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl7)) {
-                                                                                                                                objM3559constructorimpl7 = null;
-                                                                                                                            }
-                                                                                                                            method22 = (Method) objM3559constructorimpl7;
-                                                                                                                        } else {
-                                                                                                                            method22 = null;
-                                                                                                                        }
-                                                                                                                        Method method3111 = method22;
-                                                                                                                        FindMethod findMethod1111 = new FindMethod();
-                                                                                                                        MethodMatcher methodMatcher1112 = new MethodMatcher();
-                                                                                                                        com.qq.xposedtest.KtShim.DexKit.declaredClass$default(methodMatcher1112, "com.tencent.mm.plugin.finder.preload.tabPreload.FinderStreamTabPreloadCore", null, false, 6, null);
-                                                                                                                        com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher1112, "boolean", null, false, 6, null);
-                                                                                                                        methodMatcher1112.usingStrings("isEnablePreloadStreamRefresh false then return");
-                                                                                                                        findMethod1111.matcher(methodMatcher1112);
-                                                                                                                        Unit unit218 = Unit.INSTANCE;
-                                                                                                                        methodDataFirstOrNull6 = dexKitBridge.findMethod(findMethod1111).firstOrNull(new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda1
-                                                                                                                            @Override // kotlin.jvm.functions.Function1
-                                                                                                                            public final Object invoke(Object obj2) {
-                                                                                                                                return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$82((MethodData) obj2));
-                                                                                                                            }
-                                                                                                                        });
-                                                                                                                        if (methodDataFirstOrNull6 != null) {
-                                                                                                                            Result.Companion companion1111 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                            WechatHook wechatHook21 = this;
-                                                                                                                            Method methodInstance118 = methodDataFirstOrNull6.getMethodInstance(cl);
-                                                                                                                            methodInstance118.setAccessible(true);
-                                                                                                                            objM3559constructorimpl6 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(methodInstance118);
-                                                                                                                            if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl6)) {
-                                                                                                                                objM3559constructorimpl6 = null;
-                                                                                                                            }
-                                                                                                                            method23 = (Method) objM3559constructorimpl6;
-                                                                                                                        } else {
-                                                                                                                            method23 = null;
-                                                                                                                        }
-                                                                                                                        Method method414 = method23;
-                                                                                                                        FindMethod findMethod1112 = new FindMethod();
-                                                                                                                        MethodMatcher methodMatcher1113 = new MethodMatcher();
-                                                                                                                        com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher1113, "void", null, false, 6, null);
-                                                                                                                        methodMatcher1113.paramCount(0);
-                                                                                                                        methodMatcher1113.usingStrings("Matrix.Tracer", "[onAlive] %s");
-                                                                                                                        findMethod1112.matcher(methodMatcher1113);
-                                                                                                                        Unit unit219 = Unit.INSTANCE;
-                                                                                                                        methodDataFirstOrNull7 = dexKitBridge.findMethod(findMethod1112).firstOrNull(new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda2
-                                                                                                                            @Override // kotlin.jvm.functions.Function1
-                                                                                                                            public final Object invoke(Object obj2) {
-                                                                                                                                return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$88((MethodData) obj2));
-                                                                                                                            }
-                                                                                                                        });
-                                                                                                                        if (methodDataFirstOrNull7 != null) {
-                                                                                                                            FindMethod findMethod1113 = new FindMethod();
-                                                                                                                            MethodMatcher methodMatcher1114 = new MethodMatcher();
-                                                                                                                            com.qq.xposedtest.KtShim.DexKit.declaredClass$default(methodMatcher1114, methodDataFirstOrNull7.getClassName(), null, false, 6, null);
-                                                                                                                            com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher1114, "void", null, false, 6, null);
-                                                                                                                            methodMatcher1114.paramCount(0);
-                                                                                                                            MethodMatcher methodMatcher1115 = new MethodMatcher();
-                                                                                                                            com.qq.xposedtest.KtShim.DexKit.declaredClass$default(methodMatcher1115, methodDataFirstOrNull7.getClassName(), null, false, 6, null);
-                                                                                                                            com.qq.xposedtest.KtShim.DexKit.name$default(methodMatcher1115, methodDataFirstOrNull7.getName(), null, false, 6, null);
-                                                                                                                            methodMatcher1114.addInvoke(methodMatcher1115);
-                                                                                                                            findMethod1113.matcher(methodMatcher1114);
-                                                                                                                            Unit unit2110 = Unit.INSTANCE;
-                                                                                                                            methodDataFirstOrNull8 = dexKitBridge.findMethod(findMethod1113).firstOrNull(new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda3
-                                                                                                                                @Override // kotlin.jvm.functions.Function1
-                                                                                                                                public final Object invoke(Object obj2) {
-                                                                                                                                    return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$92((MethodData) obj2));
-                                                                                                                                }
-                                                                                                                            });
-                                                                                                                            if (methodDataFirstOrNull8 != null) {
-                                                                                                                                Result.Companion companion1112 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                                WechatHook wechatHook1110 = this;
-                                                                                                                                Method methodInstance119 = methodDataFirstOrNull8.getMethodInstance(cl);
-                                                                                                                                methodInstance119.setAccessible(true);
-                                                                                                                                objM3559constructorimpl = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(methodInstance119);
-                                                                                                                                if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl)) {
-                                                                                                                                    objM3559constructorimpl = null;
-                                                                                                                                }
-                                                                                                                                method24 = (Method) objM3559constructorimpl;
-                                                                                                                            } else {
-                                                                                                                                method24 = null;
-                                                                                                                            }
-                                                                                                                            method25 = method24;
-                                                                                                                        } else {
-                                                                                                                            method25 = null;
-                                                                                                                        }
-                                                                                                                        FindMethod findMethod1114 = new FindMethod();
-                                                                                                                        MethodMatcher methodMatcher1116 = new MethodMatcher();
-                                                                                                                        com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher1116, "void", null, false, 6, null);
-                                                                                                                        methodMatcher1116.paramCount(1);
-                                                                                                                        Method method415 = method25;
-                                                                                                                        methodMatcher1116.usingStrings("Matrix.Plugin", "json error");
-                                                                                                                        findMethod1114.matcher(methodMatcher1116);
-                                                                                                                        Unit unit2111 = Unit.INSTANCE;
-                                                                                                                        methodDataFirstOrNull9 = dexKitBridge.findMethod(findMethod1114).firstOrNull(new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda5
-                                                                                                                            @Override // kotlin.jvm.functions.Function1
-                                                                                                                            public final Object invoke(Object obj2) {
-                                                                                                                                return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$98((MethodData) obj2));
-                                                                                                                            }
-                                                                                                                        });
-                                                                                                                        if (methodDataFirstOrNull9 != null) {
-                                                                                                                            Result.Companion companion1113 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                            WechatHook wechatHook1111 = this;
-                                                                                                                            Method methodInstance1110 = methodDataFirstOrNull9.getMethodInstance(cl);
-                                                                                                                            methodInstance1110.setAccessible(true);
-                                                                                                                            objM3559constructorimpl5 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(methodInstance1110);
-                                                                                                                            if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl5)) {
-                                                                                                                                objM3559constructorimpl5 = null;
-                                                                                                                            }
-                                                                                                                            method26 = (Method) objM3559constructorimpl5;
-                                                                                                                        } else {
-                                                                                                                            method26 = null;
-                                                                                                                        }
-                                                                                                                        Method method416 = method26;
-                                                                                                                        FindMethod findMethod1115 = new FindMethod();
-                                                                                                                        MethodMatcher methodMatcher1117 = new MethodMatcher();
-                                                                                                                        com.qq.xposedtest.KtShim.DexKit.declaredClass$default(methodMatcher1117, "com.tencent.matrix.traffic.TrafficPlugin", null, false, 6, null);
-                                                                                                                        com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher1117, "void", null, false, 6, null);
-                                                                                                                        methodMatcher1117.paramCount(0);
-                                                                                                                        methodMatcher1117.usingStrings("TrafficPlugin", "start");
-                                                                                                                        findMethod1115.matcher(methodMatcher1117);
-                                                                                                                        Unit unit2112 = Unit.INSTANCE;
-                                                                                                                        methodDataFirstOrNull10 = dexKitBridge.findMethod(findMethod1115).firstOrNull(new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda6
-                                                                                                                            @Override // kotlin.jvm.functions.Function1
-                                                                                                                            public final Object invoke(Object obj2) {
-                                                                                                                                return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$104((MethodData) obj2));
-                                                                                                                            }
-                                                                                                                        });
-                                                                                                                        if (methodDataFirstOrNull10 != null) {
-                                                                                                                            Result.Companion companion1114 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                            WechatHook wechatHook1112 = this;
-                                                                                                                            Method methodInstance1111 = methodDataFirstOrNull10.getMethodInstance(cl);
-                                                                                                                            methodInstance1111.setAccessible(true);
-                                                                                                                            objM3559constructorimpl4 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(methodInstance1111);
-                                                                                                                            if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl4)) {
-                                                                                                                                objM3559constructorimpl4 = null;
-                                                                                                                            }
-                                                                                                                            method27 = (Method) objM3559constructorimpl4;
-                                                                                                                        } else {
-                                                                                                                            method27 = null;
-                                                                                                                        }
-                                                                                                                        Method method417 = method27;
-                                                                                                                        FindClass findClass7 = new FindClass();
-                                                                                                                        ClassMatcher classMatcher7 = new ClassMatcher();
-                                                                                                                        classMatcher7.usingEqStrings("MicroMsg.NetSceneSendMsg");
-                                                                                                                        findClass7.matcher(classMatcher7);
-                                                                                                                        Unit unit2113 = Unit.INSTANCE;
-                                                                                                                        iterableFindClass2 = dexKitBridge.findClass(findClass7);
-                                                                                                                        arrayList2 = new ArrayList();
-                                                                                                                        for (ClassData classData2 : iterableFindClass2) {
-                                                                                                                            Result.Companion companion1115 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                            WechatHook wechatHook1113 = this;
-                                                                                                                            iterable4 = iterableFindClass2;
-                                                                                                                            objM3559constructorimpl3 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(classData2.getInstance(cl));
-                                                                                                                            if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl3)) {
-                                                                                                                                objM3559constructorimpl3 = null;
-                                                                                                                            }
-                                                                                                                            cls12 = (Class) objM3559constructorimpl3;
-                                                                                                                            if (cls12 != null) {
-                                                                                                                                arrayList2.add(cls12);
-                                                                                                                            }
-                                                                                                                            iterableFindClass2 = iterable4;
-                                                                                                                        }
-                                                                                                                        it4 = ((List) arrayList2).iterator();
-                                                                                                                        do {
-                                                                                                                            if (it4.hasNext()) {
-                                                                                                                                next2 = null;
-                                                                                                                                break;
-                                                                                                                            }
-                                                                                                                            next2 = it4.next();
-                                                                                                                            if (findSendMsgCtor((Class) next2) != null) {
-                                                                                                                                z4 = true;
-                                                                                                                            } else {
-                                                                                                                                z4 = false;
-                                                                                                                            }
-                                                                                                                        } while (!z4);
-                                                                                                                        Object sendCls3 = next2;
-                                                                                                                        cls4 = (Class) sendCls3;
-                                                                                                                        if (cls4 != null) {
-                                                                                                                            superclass = null;
-                                                                                                                        } else {
-                                                                                                                            superclass = null;
-                                                                                                                        }
-                                                                                                                        cls5 = superclass;
-                                                                                                                        if (cls5 != null) {
-                                                                                                                            cls6 = Integer.TYPE;
-                                                                                                                            FindClass findClass8 = new FindClass();
-                                                                                                                            ClassMatcher classMatcher8 = new ClassMatcher();
-                                                                                                                            classMatcher8.usingEqStrings("MicroMsg.NetSceneQueue");
-                                                                                                                            findClass8.matcher(classMatcher8);
-                                                                                                                            Unit unit2114 = Unit.INSTANCE;
-                                                                                                                            iterableFindClass3 = dexKitBridge.findClass(findClass8);
-                                                                                                                            arrayList3 = new ArrayList();
-                                                                                                                            for (ClassData classData3 : iterableFindClass3) {
-                                                                                                                                Result.Companion companion1116 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                                WechatHook wechatHook1114 = this;
-                                                                                                                                iterable3 = iterableFindClass3;
-                                                                                                                                objM3559constructorimpl2 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(classData3.getInstance(cl));
-                                                                                                                                if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl2)) {
-                                                                                                                                    objM3559constructorimpl2 = null;
-                                                                                                                                }
-                                                                                                                                cls8 = (Class) objM3559constructorimpl2;
-                                                                                                                                if (cls8 != null) {
-                                                                                                                                    arrayList3.add(cls8);
-                                                                                                                                }
-                                                                                                                                iterableFindClass3 = iterable3;
-                                                                                                                            }
-                                                                                                                            iterable = (List) arrayList3;
-                                                                                                                            i7 = 0;
-                                                                                                                            it5 = iterable.iterator();
-                                                                                                                            while (true) {
-                                                                                                                                if (it5.hasNext()) {
-                                                                                                                                    next3 = null;
-                                                                                                                                    break;
-                                                                                                                                }
-                                                                                                                                next3 = it5.next();
-                                                                                                                                iterable2 = iterable;
-                                                                                                                                Object[] declaredMethods4 = ((Class) next3).getDeclaredMethods();
-                                                                                                                                i8 = i7;
-                                                                                                                                Intrinsics.checkNotNullExpressionValue(declaredMethods4, "getDeclaredMethods(...)");
-                                                                                                                                objArr2 = declaredMethods4;
-                                                                                                                                length2 = objArr2.length;
-                                                                                                                                i9 = 0;
-                                                                                                                                while (true) {
-                                                                                                                                    if (i9 < length2) {
-                                                                                                                                        it6 = it5;
-                                                                                                                                        z2 = false;
-                                                                                                                                        break;
-                                                                                                                                    }
-                                                                                                                                    method29 = (Method) objArr2[i9];
-                                                                                                                                    i10 = i9;
-                                                                                                                                    i11 = length2;
-                                                                                                                                    if (Intrinsics.areEqual(method29.getReturnType(), Boolean.TYPE)) {
-                                                                                                                                        it6 = it5;
-                                                                                                                                        if (Arrays.equals(method29.getParameterTypes(), new Class[]{cls5, cls6})) {
-                                                                                                                                        }
-                                                                                                                                        if (z3) {
-                                                                                                                                            z2 = true;
-                                                                                                                                            break;
-                                                                                                                                        }
-                                                                                                                                        i9 = i10 + 1;
-                                                                                                                                        length2 = i11;
-                                                                                                                                        it5 = it6;
-                                                                                                                                    } else {
-                                                                                                                                        it6 = it5;
-                                                                                                                                    }
-                                                                                                                                    if (z3) {
-                                                                                                                                        z2 = true;
-                                                                                                                                        break;
-                                                                                                                                    }
-                                                                                                                                    i9 = i10 + 1;
-                                                                                                                                    length2 = i11;
-                                                                                                                                    it5 = it6;
-                                                                                                                                }
-                                                                                                                                if (z2) {
-                                                                                                                                    break;
-                                                                                                                                }
-                                                                                                                                iterable = iterable2;
-                                                                                                                                i7 = i8;
-                                                                                                                                it5 = it6;
-                                                                                                                            }
-                                                                                                                            queueCls = next3;
-                                                                                                                            cls7 = (Class) queueCls;
-                                                                                                                            if (cls7 != null) {
-                                                                                                                                FindMethod findMethod1116 = new FindMethod();
-                                                                                                                                MethodMatcher methodMatcher1118 = new MethodMatcher();
-                                                                                                                                methodMatcher1118.returnType(cls7);
-                                                                                                                                methodMatcher1118.paramCount(0);
-                                                                                                                                method28 = methodResolveAllHooks$lambda$123$findFirstMethod9;
-                                                                                                                                com.qq.xposedtest.KtShim.DexKit.modifiers$default(methodMatcher1118, 8, null, 2, null);
-                                                                                                                                findMethod1116.matcher(methodMatcher1118);
-                                                                                                                                Unit unit2115 = Unit.INSTANCE;
-                                                                                                                                methodDataFirstOrNull11 = dexKitBridge.findMethod(findMethod1116).firstOrNull();
-                                                                                                                                if (methodDataFirstOrNull11 != null) {
-                                                                                                                                    methodInstance4 = null;
-                                                                                                                                } else {
-                                                                                                                                    methodInstance4 = null;
-                                                                                                                                }
-                                                                                                                            } else {
-                                                                                                                                method28 = methodResolveAllHooks$lambda$123$findFirstMethod9;
-                                                                                                                                methodInstance4 = null;
-                                                                                                                            }
-                                                                                                                        } else {
-                                                                                                                            method28 = methodResolveAllHooks$lambda$123$findFirstMethod9;
-                                                                                                                            methodInstance4 = null;
-                                                                                                                        }
-                                                                                                                        Unit unit2116 = Unit.INSTANCE;
-                                                                                                                        CloseableKt.closeFinally(dexKitBridgeCreate, null);
-                                                                                                                        SenderHooks sender4 = buildSenderHooks((Class) sendCls3, (Class) queueCls, methodInstance4);
-                                                                                                                        Method method418 = method9;
-                                                                                                                        Method method419 = method4;
-                                                                                                                        Method method4110 = method3;
-                                                                                                                        SharedPreferences.Editor editorPutString7 = cache.edit().putString("insertMethod", cache.encodeMethod(method31)).putString("revokeHandler", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod8)).putString("setRevokeContent", cache.encodeMethod(method28)).putString("snsFilterMethod", cache.encodeMethod(method418)).putString("snsExec", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod)).putString(str4, cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod2)).putString("snsUpdate", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod3)).putString("snsRawQuery", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod4)).putString(str9, cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod5)).putString(str8, cache.encodeMethods(adQueryMethods3)).putString(str7, cache.encodeMethod(method419)).putString("sendPatMethod", cache.encodeMethod(method4110)).putString("voiceTransformMethod", cache.encodeMethod(method2)).putString("voiceEnterMethod", cache.encodeMethod(method8)).putString("chatBindMethod", cache.encodeMethod(method7)).putString("snsCopyStateMethod", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod15)).putString("emojiDecodeMethod", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod16)).putString("silkSetSpeedMethod", cache.encodeMethod(method6)).putString("silkStartPlayMethod", cache.encodeMethod(method33)).putString("voiceForwardPrepMethod", cache.encodeMethod(method12));
-                                                                                                                        cls9 = (Class) uploadVoiceCls;
-                                                                                                                        if (cls9 != null) {
-                                                                                                                            name = cls9.getName();
-                                                                                                                        } else {
-                                                                                                                            name = null;
-                                                                                                                        }
-                                                                                                                        if (name == null) {
-                                                                                                                            name = "";
-                                                                                                                        }
-                                                                                                                        SharedPreferences.Editor editorPutString8 = editorPutString7.putString("uploadVoiceCls", name).putString("sendTypingMethod", cache.encodeMethod(method13)).putString("chatMenuCreateMethod", cache.encodeMethod(method316)).putString("chatMenuClickMethod", cache.encodeMethod(method14)).putString("appBrandSplashAdMethod", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod112)).putString("bizAdOpenMethod", cache.encodeMethod(method317)).putString("bizAdRecOpenMethod", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod113)).putString("bizAdOftenReadOpenMethod", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod26)).putString("bizAdNotifyFrameSetMethod", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod27)).putString("bizAdNotifyServerInfoMethod", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod28)).putString("appBrandTryPreloadMethod", cache.encodeMethod(method318)).putString("appBrandPreloadNextMethod", cache.encodeMethod(method319)).putString("webViewPreloadMethod", cache.encodeMethod(method3110)).putString("webViewPreloadEnableMethod", cache.encodeMethod(method3111)).putString("finderTabPreloadEnableMethod", cache.encodeMethod(method414)).putString("matrixTracerStartMethod", cache.encodeMethod(method415)).putString("matrixPluginReportMethod", cache.encodeMethod(method416)).putString("matrixTrafficStartMethod", cache.encodeMethod(method417));
-                                                                                                                        cls10 = (Class) sendCls3;
-                                                                                                                        if (cls10 != null) {
-                                                                                                                            name2 = cls10.getName();
-                                                                                                                        } else {
-                                                                                                                            name2 = null;
-                                                                                                                        }
-                                                                                                                        if (name2 == null) {
-                                                                                                                            name2 = "";
-                                                                                                                        }
-                                                                                                                        SharedPreferences.Editor editorPutString9 = editorPutString8.putString("sendMsgCls", name2);
-                                                                                                                        cls11 = (Class) queueCls;
-                                                                                                                        if (cls11 != null) {
-                                                                                                                            name3 = cls11.getName();
-                                                                                                                        } else {
-                                                                                                                            name3 = null;
-                                                                                                                        }
-                                                                                                                        if (name3 == null) {
-                                                                                                                            str5 = "";
-                                                                                                                        } else {
-                                                                                                                            str5 = name3;
-                                                                                                                        }
-                                                                                                                        editorPutString9.putString("queueCls", str5).putString("queueGetter", cache.encodeMethod(methodInstance4)).apply();
-                                                                                                                        return new ResolvedWechatHooks(method31, methodResolveAllHooks$lambda$123$findFirstMethod8, method28, method418, methodResolveAllHooks$lambda$123$findFirstMethod, methodResolveAllHooks$lambda$123$findFirstMethod2, methodResolveAllHooks$lambda$123$findFirstMethod3, methodResolveAllHooks$lambda$123$findFirstMethod4, methodResolveAllHooks$lambda$123$findFirstMethod5, adQueryMethods3, method419, method4110, method2, method8, method7, methodResolveAllHooks$lambda$123$findFirstMethod15, methodResolveAllHooks$lambda$123$findFirstMethod16, method6, method33, method12, (Class) uploadVoiceCls, method13, method316, method14, methodResolveAllHooks$lambda$123$findFirstMethod112, method317, methodResolveAllHooks$lambda$123$findFirstMethod113, methodResolveAllHooks$lambda$123$findFirstMethod26, methodResolveAllHooks$lambda$123$findFirstMethod27, methodResolveAllHooks$lambda$123$findFirstMethod28, method318, method319, method3110, method3111, method414, method415, method416, method417, sender4);
-                                                                                                                    }
-                                                                                                                    declaringClass3 = methodResolveAllHooks$lambda$123$findFirstMethod7.getDeclaringClass();
-                                                                                                                    if (declaringClass3 != null) {
-                                                                                                                        cls2 = null;
-                                                                                                                    } else {
-                                                                                                                        cls2 = null;
-                                                                                                                    }
-                                                                                                                    cls3 = cls2;
-                                                                                                                    if (cls3 != null) {
-                                                                                                                        FindMethod findMethod1117 = new FindMethod();
-                                                                                                                        method13 = methodResolveAllHooks$lambda$123$findFirstMethod6;
-                                                                                                                        method14 = methodResolveAllHooks$lambda$123$findFirstMethod7;
-                                                                                                                        findMethod1117.searchPackages("com.tencent.mm.ui.chatting.viewitems");
-                                                                                                                        MethodMatcher methodMatcher1119 = new MethodMatcher();
-                                                                                                                        com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher1119, "void", null, false, 6, null);
-                                                                                                                        methodMatcher1119.paramTypes(null, "android.view.View", "android.view.ContextMenu$ContextMenuInfo");
-                                                                                                                        findMethod1117.matcher(methodMatcher1119);
-                                                                                                                        Unit unit1114 = Unit.INSTANCE;
-                                                                                                                        i2 = 0;
-                                                                                                                        it2 = SequencesKt.mapNotNull(SequencesKt.filter(CollectionsKt.asSequence(dexKitBridge.findMethod(findMethod1117)), new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda4
-                                                                                                                            @Override // kotlin.jvm.functions.Function1
-                                                                                                                            public final Object invoke(Object obj2) {
-                                                                                                                                return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$44((MethodData) obj2));
-                                                                                                                            }
-                                                                                                                        }), new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda7
-                                                                                                                            @Override // kotlin.jvm.functions.Function1
-                                                                                                                            public final Object invoke(Object obj2) {
-                                                                                                                                return WechatHook.resolveAllHooks$lambda$123$lambda$46(WechatHook.this, cl, (MethodData) obj2);
-                                                                                                                            }
-                                                                                                                        }).iterator();
-                                                                                                                        while (true) {
-                                                                                                                            if (it2.hasNext()) {
-                                                                                                                                next = null;
-                                                                                                                                break;
-                                                                                                                            }
-                                                                                                                            next = it2.next();
-                                                                                                                            method17 = (Method) next;
-                                                                                                                            if (Modifier.isAbstract(method17.getModifiers())) {
-                                                                                                                                i3 = i2;
-                                                                                                                                Object[] declaredFields4 = method17.getDeclaringClass().getDeclaredFields();
-                                                                                                                                it3 = it2;
-                                                                                                                                Intrinsics.checkNotNullExpressionValue(declaredFields4, "getDeclaredFields(...)");
-                                                                                                                                objArr = declaredFields4;
-                                                                                                                                length = objArr.length;
-                                                                                                                                i5 = 0;
-                                                                                                                                while (true) {
-                                                                                                                                    if (i5 < length) {
-                                                                                                                                        z = false;
-                                                                                                                                        break;
-                                                                                                                                    }
-                                                                                                                                    i6 = i5;
-                                                                                                                                    if (Intrinsics.areEqual(((Field) objArr[i5]).getType(), cls3)) {
-                                                                                                                                        z = true;
-                                                                                                                                        break;
-                                                                                                                                    }
-                                                                                                                                    i5 = i6 + 1;
-                                                                                                                                }
-                                                                                                                                if (z) {
-                                                                                                                                }
-                                                                                                                                if (i4 != 0) {
-                                                                                                                                    break;
-                                                                                                                                }
-                                                                                                                                it2 = it3;
-                                                                                                                                i2 = i3;
-                                                                                                                            } else {
-                                                                                                                                i3 = i2;
-                                                                                                                                it3 = it2;
-                                                                                                                            }
-                                                                                                                            if (i4 != 0) {
-                                                                                                                                break;
-                                                                                                                            }
-                                                                                                                            it2 = it3;
-                                                                                                                            i2 = i3;
-                                                                                                                        }
-                                                                                                                        method15 = (Method) next;
-                                                                                                                        if (method15 != null) {
-                                                                                                                            method15.setAccessible(true);
-                                                                                                                            Unit unit1115 = Unit.INSTANCE;
-                                                                                                                        } else {
-                                                                                                                            method15 = null;
-                                                                                                                        }
-                                                                                                                        method16 = method15;
-                                                                                                                    } else {
-                                                                                                                        method13 = methodResolveAllHooks$lambda$123$findFirstMethod6;
-                                                                                                                        method14 = methodResolveAllHooks$lambda$123$findFirstMethod7;
-                                                                                                                        method16 = null;
-                                                                                                                    }
-                                                                                                                    Method methodResolveAllHooks$lambda$123$findFirstMethod114 = resolveAllHooks$lambda$123$findFirstMethod(dexKitBridge, this, cl, "showSplashAd, appId:%s, show:%s, errCode:%s");
-                                                                                                                    FindMethod findMethod1118 = new FindMethod();
-                                                                                                                    MethodMatcher methodMatcher26 = new MethodMatcher();
-                                                                                                                    com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher26, "boolean", null, false, 6, null);
-                                                                                                                    methodMatcher26.paramCount(0);
-                                                                                                                    Method method3112 = method16;
-                                                                                                                    methodMatcher26.usingStrings("MagicAdBrandServiceFeatureService", "openAdBrandServiceCard ");
-                                                                                                                    findMethod1118.matcher(methodMatcher26);
-                                                                                                                    Unit unit1116 = Unit.INSTANCE;
-                                                                                                                    methodDataFirstOrNull = dexKitBridge.findMethod(findMethod1118).firstOrNull(new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda8
-                                                                                                                        @Override // kotlin.jvm.functions.Function1
-                                                                                                                        public final Object invoke(Object obj2) {
-                                                                                                                            return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$52((MethodData) obj2));
-                                                                                                                        }
-                                                                                                                    });
-                                                                                                                    if (methodDataFirstOrNull != null) {
-                                                                                                                        Result.Companion companion1117 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                        WechatHook wechatHook1115 = this;
-                                                                                                                        Method methodInstance1112 = methodDataFirstOrNull.getMethodInstance(cl);
-                                                                                                                        methodInstance1112.setAccessible(true);
-                                                                                                                        objM3559constructorimpl11 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(methodInstance1112);
-                                                                                                                        if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl11)) {
-                                                                                                                            objM3559constructorimpl11 = null;
-                                                                                                                        }
-                                                                                                                        method18 = (Method) objM3559constructorimpl11;
-                                                                                                                    } else {
-                                                                                                                        method18 = null;
-                                                                                                                    }
-                                                                                                                    Method method3113 = method18;
-                                                                                                                    Method methodResolveAllHooks$lambda$123$findFirstMethod115 = resolveAllHooks$lambda$123$findFirstMethod(dexKitBridge, this, cl, "MicroMsg.BizFlutterDynamicCardHelper", "openAdRecBrandServiceCard,");
-                                                                                                                    Method methodResolveAllHooks$lambda$123$findFirstMethod29 = resolveAllHooks$lambda$123$findFirstMethod(dexKitBridge, this, cl, "MicroMsg.BizFlutterDynamicCardHelper", "openAdBrandServiceOftenReadCard,");
-                                                                                                                    Method methodResolveAllHooks$lambda$123$findFirstMethod210 = resolveAllHooks$lambda$123$findFirstMethod(dexKitBridge, this, cl, "MagicAdBrandServiceFeatureService", "notifyFrameSetInfo frameSetName:");
-                                                                                                                    Method methodResolveAllHooks$lambda$123$findFirstMethod211 = resolveAllHooks$lambda$123$findFirstMethod(dexKitBridge, this, cl, "MagicAdBrandServiceFeatureService", "notifyAdServerInfoEvent feedsType:");
-                                                                                                                    FindMethod findMethod1119 = new FindMethod();
-                                                                                                                    MethodMatcher methodMatcher27 = new MethodMatcher();
-                                                                                                                    com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher27, "void", null, false, 6, null);
-                                                                                                                    methodMatcher27.usingStrings("MicroMsg.AppBrandProcessesManager", "tryPreloadNextTaskProcess serviceType[%s] scene[%s] hit interval limit");
-                                                                                                                    findMethod1119.matcher(methodMatcher27);
-                                                                                                                    Unit unit1117 = Unit.INSTANCE;
-                                                                                                                    methodDataFirstOrNull2 = dexKitBridge.findMethod(findMethod1119).firstOrNull(new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda9
-                                                                                                                        @Override // kotlin.jvm.functions.Function1
-                                                                                                                        public final Object invoke(Object obj2) {
-                                                                                                                            return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$58((MethodData) obj2));
-                                                                                                                        }
-                                                                                                                    });
-                                                                                                                    if (methodDataFirstOrNull2 != null) {
-                                                                                                                        Result.Companion companion212 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                        WechatHook wechatHook1116 = this;
-                                                                                                                        Method methodInstance1113 = methodDataFirstOrNull2.getMethodInstance(cl);
-                                                                                                                        methodInstance1113.setAccessible(true);
-                                                                                                                        objM3559constructorimpl10 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(methodInstance1113);
-                                                                                                                        if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl10)) {
-                                                                                                                            objM3559constructorimpl10 = null;
-                                                                                                                        }
-                                                                                                                        method19 = (Method) objM3559constructorimpl10;
-                                                                                                                    } else {
-                                                                                                                        method19 = null;
-                                                                                                                    }
-                                                                                                                    Method method3114 = method19;
-                                                                                                                    FindMethod findMethod24 = new FindMethod();
-                                                                                                                    MethodMatcher methodMatcher28 = new MethodMatcher();
-                                                                                                                    com.qq.xposedtest.KtShim.DexKit.declaredClass$default(methodMatcher28, "com.tencent.mm.plugin.appbrand.task.ipc.AppBrandRuntimePreloadNextInvoke", null, false, 6, null);
-                                                                                                                    com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher28, "void", null, false, 6, null);
-                                                                                                                    methodMatcher28.usingStrings("MicroMsg.AppBrandRuntimePreloadNextInvoke");
-                                                                                                                    findMethod24.matcher(methodMatcher28);
-                                                                                                                    Unit unit1118 = Unit.INSTANCE;
-                                                                                                                    methodDataFirstOrNull3 = dexKitBridge.findMethod(findMethod24).firstOrNull(new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda10
-                                                                                                                        @Override // kotlin.jvm.functions.Function1
-                                                                                                                        public final Object invoke(Object obj2) {
-                                                                                                                            return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$64((MethodData) obj2));
-                                                                                                                        }
-                                                                                                                    });
-                                                                                                                    if (methodDataFirstOrNull3 != null) {
-                                                                                                                        Result.Companion companion213 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                        WechatHook wechatHook1117 = this;
-                                                                                                                        Method methodInstance1114 = methodDataFirstOrNull3.getMethodInstance(cl);
-                                                                                                                        methodInstance1114.setAccessible(true);
-                                                                                                                        objM3559constructorimpl9 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(methodInstance1114);
-                                                                                                                        if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl9)) {
-                                                                                                                            objM3559constructorimpl9 = null;
-                                                                                                                        }
-                                                                                                                        method20 = (Method) objM3559constructorimpl9;
-                                                                                                                    } else {
-                                                                                                                        method20 = null;
-                                                                                                                    }
-                                                                                                                    Method method3115 = method20;
-                                                                                                                    FindMethod findMethod25 = new FindMethod();
-                                                                                                                    MethodMatcher methodMatcher11110 = new MethodMatcher();
-                                                                                                                    com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher11110, "void", null, false, 6, null);
-                                                                                                                    methodMatcher11110.usingStrings("try preloadWebView sWebViewInstance");
-                                                                                                                    findMethod25.matcher(methodMatcher11110);
-                                                                                                                    Unit unit1119 = Unit.INSTANCE;
-                                                                                                                    methodDataFirstOrNull4 = dexKitBridge.findMethod(findMethod25).firstOrNull(new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda11
-                                                                                                                        @Override // kotlin.jvm.functions.Function1
-                                                                                                                        public final Object invoke(Object obj2) {
-                                                                                                                            return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$70((MethodData) obj2));
-                                                                                                                        }
-                                                                                                                    });
-                                                                                                                    if (methodDataFirstOrNull4 != null) {
-                                                                                                                        Result.Companion companion1118 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                        WechatHook wechatHook1118 = this;
-                                                                                                                        Method methodInstance1115 = methodDataFirstOrNull4.getMethodInstance(cl);
-                                                                                                                        methodInstance1115.setAccessible(true);
-                                                                                                                        objM3559constructorimpl8 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(methodInstance1115);
-                                                                                                                        if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl8)) {
-                                                                                                                            objM3559constructorimpl8 = null;
-                                                                                                                        }
-                                                                                                                        method21 = (Method) objM3559constructorimpl8;
-                                                                                                                    } else {
-                                                                                                                        method21 = null;
-                                                                                                                    }
-                                                                                                                    Method method3116 = method21;
-                                                                                                                    FindMethod findMethod11110 = new FindMethod();
-                                                                                                                    MethodMatcher methodMatcher11111 = new MethodMatcher();
-                                                                                                                    com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher11111, "boolean", null, false, 6, null);
-                                                                                                                    methodMatcher11111.usingStrings("called preloadWebViewEnable:%s");
-                                                                                                                    findMethod11110.matcher(methodMatcher11111);
-                                                                                                                    Unit unit11110 = Unit.INSTANCE;
-                                                                                                                    methodDataFirstOrNull5 = dexKitBridge.findMethod(findMethod11110).firstOrNull(new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda12
-                                                                                                                        @Override // kotlin.jvm.functions.Function1
-                                                                                                                        public final Object invoke(Object obj2) {
-                                                                                                                            return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$76((MethodData) obj2));
-                                                                                                                        }
-                                                                                                                    });
-                                                                                                                    if (methodDataFirstOrNull5 != null) {
-                                                                                                                        Result.Companion companion1119 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                        WechatHook wechatHook1119 = this;
-                                                                                                                        Method methodInstance1116 = methodDataFirstOrNull5.getMethodInstance(cl);
-                                                                                                                        methodInstance1116.setAccessible(true);
-                                                                                                                        objM3559constructorimpl7 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(methodInstance1116);
-                                                                                                                        if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl7)) {
-                                                                                                                            objM3559constructorimpl7 = null;
-                                                                                                                        }
-                                                                                                                        method22 = (Method) objM3559constructorimpl7;
-                                                                                                                    } else {
-                                                                                                                        method22 = null;
-                                                                                                                    }
-                                                                                                                    Method method3117 = method22;
-                                                                                                                    FindMethod findMethod11111 = new FindMethod();
-                                                                                                                    MethodMatcher methodMatcher11112 = new MethodMatcher();
-                                                                                                                    com.qq.xposedtest.KtShim.DexKit.declaredClass$default(methodMatcher11112, "com.tencent.mm.plugin.finder.preload.tabPreload.FinderStreamTabPreloadCore", null, false, 6, null);
-                                                                                                                    com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher11112, "boolean", null, false, 6, null);
-                                                                                                                    methodMatcher11112.usingStrings("isEnablePreloadStreamRefresh false then return");
-                                                                                                                    findMethod11111.matcher(methodMatcher11112);
-                                                                                                                    Unit unit2117 = Unit.INSTANCE;
-                                                                                                                    methodDataFirstOrNull6 = dexKitBridge.findMethod(findMethod11111).firstOrNull(new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda1
-                                                                                                                        @Override // kotlin.jvm.functions.Function1
-                                                                                                                        public final Object invoke(Object obj2) {
-                                                                                                                            return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$82((MethodData) obj2));
-                                                                                                                        }
-                                                                                                                    });
-                                                                                                                    if (methodDataFirstOrNull6 != null) {
-                                                                                                                        Result.Companion companion11110 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                        WechatHook wechatHook22 = this;
-                                                                                                                        Method methodInstance1117 = methodDataFirstOrNull6.getMethodInstance(cl);
-                                                                                                                        methodInstance1117.setAccessible(true);
-                                                                                                                        objM3559constructorimpl6 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(methodInstance1117);
-                                                                                                                        if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl6)) {
-                                                                                                                            objM3559constructorimpl6 = null;
-                                                                                                                        }
-                                                                                                                        method23 = (Method) objM3559constructorimpl6;
-                                                                                                                    } else {
-                                                                                                                        method23 = null;
-                                                                                                                    }
-                                                                                                                    Method method4111 = method23;
-                                                                                                                    FindMethod findMethod11112 = new FindMethod();
-                                                                                                                    MethodMatcher methodMatcher11113 = new MethodMatcher();
-                                                                                                                    com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher11113, "void", null, false, 6, null);
-                                                                                                                    methodMatcher11113.paramCount(0);
-                                                                                                                    methodMatcher11113.usingStrings("Matrix.Tracer", "[onAlive] %s");
-                                                                                                                    findMethod11112.matcher(methodMatcher11113);
-                                                                                                                    Unit unit2118 = Unit.INSTANCE;
-                                                                                                                    methodDataFirstOrNull7 = dexKitBridge.findMethod(findMethod11112).firstOrNull(new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda2
-                                                                                                                        @Override // kotlin.jvm.functions.Function1
-                                                                                                                        public final Object invoke(Object obj2) {
-                                                                                                                            return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$88((MethodData) obj2));
-                                                                                                                        }
-                                                                                                                    });
-                                                                                                                    if (methodDataFirstOrNull7 != null) {
-                                                                                                                        FindMethod findMethod11113 = new FindMethod();
-                                                                                                                        MethodMatcher methodMatcher11114 = new MethodMatcher();
-                                                                                                                        com.qq.xposedtest.KtShim.DexKit.declaredClass$default(methodMatcher11114, methodDataFirstOrNull7.getClassName(), null, false, 6, null);
-                                                                                                                        com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher11114, "void", null, false, 6, null);
-                                                                                                                        methodMatcher11114.paramCount(0);
-                                                                                                                        MethodMatcher methodMatcher11115 = new MethodMatcher();
-                                                                                                                        com.qq.xposedtest.KtShim.DexKit.declaredClass$default(methodMatcher11115, methodDataFirstOrNull7.getClassName(), null, false, 6, null);
-                                                                                                                        com.qq.xposedtest.KtShim.DexKit.name$default(methodMatcher11115, methodDataFirstOrNull7.getName(), null, false, 6, null);
-                                                                                                                        methodMatcher11114.addInvoke(methodMatcher11115);
-                                                                                                                        findMethod11113.matcher(methodMatcher11114);
-                                                                                                                        Unit unit2119 = Unit.INSTANCE;
-                                                                                                                        methodDataFirstOrNull8 = dexKitBridge.findMethod(findMethod11113).firstOrNull(new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda3
-                                                                                                                            @Override // kotlin.jvm.functions.Function1
-                                                                                                                            public final Object invoke(Object obj2) {
-                                                                                                                                return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$92((MethodData) obj2));
-                                                                                                                            }
-                                                                                                                        });
-                                                                                                                        if (methodDataFirstOrNull8 != null) {
-                                                                                                                            Result.Companion companion11111 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                            WechatHook wechatHook11110 = this;
-                                                                                                                            Method methodInstance1118 = methodDataFirstOrNull8.getMethodInstance(cl);
-                                                                                                                            methodInstance1118.setAccessible(true);
-                                                                                                                            objM3559constructorimpl = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(methodInstance1118);
-                                                                                                                            if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl)) {
-                                                                                                                                objM3559constructorimpl = null;
-                                                                                                                            }
-                                                                                                                            method24 = (Method) objM3559constructorimpl;
-                                                                                                                        } else {
-                                                                                                                            method24 = null;
-                                                                                                                        }
-                                                                                                                        method25 = method24;
-                                                                                                                    } else {
-                                                                                                                        method25 = null;
-                                                                                                                    }
-                                                                                                                    FindMethod findMethod11114 = new FindMethod();
-                                                                                                                    MethodMatcher methodMatcher11116 = new MethodMatcher();
-                                                                                                                    com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher11116, "void", null, false, 6, null);
-                                                                                                                    methodMatcher11116.paramCount(1);
-                                                                                                                    Method method4112 = method25;
-                                                                                                                    methodMatcher11116.usingStrings("Matrix.Plugin", "json error");
-                                                                                                                    findMethod11114.matcher(methodMatcher11116);
-                                                                                                                    Unit unit21110 = Unit.INSTANCE;
-                                                                                                                    methodDataFirstOrNull9 = dexKitBridge.findMethod(findMethod11114).firstOrNull(new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda5
-                                                                                                                        @Override // kotlin.jvm.functions.Function1
-                                                                                                                        public final Object invoke(Object obj2) {
-                                                                                                                            return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$98((MethodData) obj2));
-                                                                                                                        }
-                                                                                                                    });
-                                                                                                                    if (methodDataFirstOrNull9 != null) {
-                                                                                                                        Result.Companion companion11112 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                        WechatHook wechatHook11111 = this;
-                                                                                                                        Method methodInstance1119 = methodDataFirstOrNull9.getMethodInstance(cl);
-                                                                                                                        methodInstance1119.setAccessible(true);
-                                                                                                                        objM3559constructorimpl5 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(methodInstance1119);
-                                                                                                                        if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl5)) {
-                                                                                                                            objM3559constructorimpl5 = null;
-                                                                                                                        }
-                                                                                                                        method26 = (Method) objM3559constructorimpl5;
-                                                                                                                    } else {
-                                                                                                                        method26 = null;
-                                                                                                                    }
-                                                                                                                    Method method4113 = method26;
-                                                                                                                    FindMethod findMethod11115 = new FindMethod();
-                                                                                                                    MethodMatcher methodMatcher11117 = new MethodMatcher();
-                                                                                                                    com.qq.xposedtest.KtShim.DexKit.declaredClass$default(methodMatcher11117, "com.tencent.matrix.traffic.TrafficPlugin", null, false, 6, null);
-                                                                                                                    com.qq.xposedtest.KtShim.DexKit.returnType$default(methodMatcher11117, "void", null, false, 6, null);
-                                                                                                                    methodMatcher11117.paramCount(0);
-                                                                                                                    methodMatcher11117.usingStrings("TrafficPlugin", "start");
-                                                                                                                    findMethod11115.matcher(methodMatcher11117);
-                                                                                                                    Unit unit21111 = Unit.INSTANCE;
-                                                                                                                    methodDataFirstOrNull10 = dexKitBridge.findMethod(findMethod11115).firstOrNull(new Function1() { // from class: com.qq.xposedtest.wechat.WechatHook$$ExternalSyntheticLambda6
-                                                                                                                        @Override // kotlin.jvm.functions.Function1
-                                                                                                                        public final Object invoke(Object obj2) {
-                                                                                                                            return Boolean.valueOf(WechatHook.resolveAllHooks$lambda$123$lambda$104((MethodData) obj2));
-                                                                                                                        }
-                                                                                                                    });
-                                                                                                                    if (methodDataFirstOrNull10 != null) {
-                                                                                                                        Result.Companion companion11113 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                        WechatHook wechatHook11112 = this;
-                                                                                                                        Method methodInstance11110 = methodDataFirstOrNull10.getMethodInstance(cl);
-                                                                                                                        methodInstance11110.setAccessible(true);
-                                                                                                                        objM3559constructorimpl4 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(methodInstance11110);
-                                                                                                                        if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl4)) {
-                                                                                                                            objM3559constructorimpl4 = null;
-                                                                                                                        }
-                                                                                                                        method27 = (Method) objM3559constructorimpl4;
-                                                                                                                    } else {
-                                                                                                                        method27 = null;
-                                                                                                                    }
-                                                                                                                    Method method4114 = method27;
-                                                                                                                    FindClass findClass9 = new FindClass();
-                                                                                                                    ClassMatcher classMatcher9 = new ClassMatcher();
-                                                                                                                    classMatcher9.usingEqStrings("MicroMsg.NetSceneSendMsg");
-                                                                                                                    findClass9.matcher(classMatcher9);
-                                                                                                                    Unit unit21112 = Unit.INSTANCE;
-                                                                                                                    iterableFindClass2 = dexKitBridge.findClass(findClass9);
-                                                                                                                    arrayList2 = new ArrayList();
-                                                                                                                    for (ClassData classData2 : iterableFindClass2) {
-                                                                                                                        Result.Companion companion11114 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                        WechatHook wechatHook11113 = this;
-                                                                                                                        iterable4 = iterableFindClass2;
-                                                                                                                        objM3559constructorimpl3 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(classData2.getInstance(cl));
-                                                                                                                        if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl3)) {
-                                                                                                                            objM3559constructorimpl3 = null;
-                                                                                                                        }
-                                                                                                                        cls12 = (Class) objM3559constructorimpl3;
-                                                                                                                        if (cls12 != null) {
-                                                                                                                            arrayList2.add(cls12);
-                                                                                                                        }
-                                                                                                                        iterableFindClass2 = iterable4;
-                                                                                                                    }
-                                                                                                                    it4 = ((List) arrayList2).iterator();
-                                                                                                                    do {
-                                                                                                                        if (it4.hasNext()) {
-                                                                                                                            next2 = null;
-                                                                                                                            break;
-                                                                                                                        }
-                                                                                                                        next2 = it4.next();
-                                                                                                                        if (findSendMsgCtor((Class) next2) != null) {
-                                                                                                                            z4 = true;
-                                                                                                                        } else {
-                                                                                                                            z4 = false;
-                                                                                                                        }
-                                                                                                                    } while (!z4);
-                                                                                                                    Object sendCls4 = next2;
-                                                                                                                    cls4 = (Class) sendCls4;
-                                                                                                                    if (cls4 != null) {
-                                                                                                                        superclass = null;
-                                                                                                                    } else {
-                                                                                                                        superclass = null;
-                                                                                                                    }
-                                                                                                                    cls5 = superclass;
-                                                                                                                    if (cls5 != null) {
-                                                                                                                        cls6 = Integer.TYPE;
-                                                                                                                        FindClass findClass10 = new FindClass();
-                                                                                                                        ClassMatcher classMatcher10 = new ClassMatcher();
-                                                                                                                        classMatcher10.usingEqStrings("MicroMsg.NetSceneQueue");
-                                                                                                                        findClass10.matcher(classMatcher10);
-                                                                                                                        Unit unit21113 = Unit.INSTANCE;
-                                                                                                                        iterableFindClass3 = dexKitBridge.findClass(findClass10);
-                                                                                                                        arrayList3 = new ArrayList();
-                                                                                                                        for (ClassData classData3 : iterableFindClass3) {
-                                                                                                                            Result.Companion companion11115 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                            WechatHook wechatHook11114 = this;
-                                                                                                                            iterable3 = iterableFindClass3;
-                                                                                                                            objM3559constructorimpl2 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(classData3.getInstance(cl));
-                                                                                                                            if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl2)) {
-                                                                                                                                objM3559constructorimpl2 = null;
-                                                                                                                            }
-                                                                                                                            cls8 = (Class) objM3559constructorimpl2;
-                                                                                                                            if (cls8 != null) {
-                                                                                                                                arrayList3.add(cls8);
-                                                                                                                            }
-                                                                                                                            iterableFindClass3 = iterable3;
-                                                                                                                        }
-                                                                                                                        iterable = (List) arrayList3;
-                                                                                                                        i7 = 0;
-                                                                                                                        it5 = iterable.iterator();
-                                                                                                                        while (true) {
-                                                                                                                            if (it5.hasNext()) {
-                                                                                                                                next3 = null;
-                                                                                                                                break;
-                                                                                                                            }
-                                                                                                                            next3 = it5.next();
-                                                                                                                            iterable2 = iterable;
-                                                                                                                            Object[] declaredMethods5 = ((Class) next3).getDeclaredMethods();
-                                                                                                                            i8 = i7;
-                                                                                                                            Intrinsics.checkNotNullExpressionValue(declaredMethods5, "getDeclaredMethods(...)");
-                                                                                                                            objArr2 = declaredMethods5;
-                                                                                                                            length2 = objArr2.length;
-                                                                                                                            i9 = 0;
-                                                                                                                            while (true) {
-                                                                                                                                if (i9 < length2) {
-                                                                                                                                    it6 = it5;
-                                                                                                                                    z2 = false;
-                                                                                                                                    break;
-                                                                                                                                }
-                                                                                                                                method29 = (Method) objArr2[i9];
-                                                                                                                                i10 = i9;
-                                                                                                                                i11 = length2;
-                                                                                                                                if (Intrinsics.areEqual(method29.getReturnType(), Boolean.TYPE)) {
-                                                                                                                                    it6 = it5;
-                                                                                                                                    if (Arrays.equals(method29.getParameterTypes(), new Class[]{cls5, cls6})) {
-                                                                                                                                    }
-                                                                                                                                    if (z3) {
-                                                                                                                                        z2 = true;
-                                                                                                                                        break;
-                                                                                                                                    }
-                                                                                                                                    i9 = i10 + 1;
-                                                                                                                                    length2 = i11;
-                                                                                                                                    it5 = it6;
-                                                                                                                                } else {
-                                                                                                                                    it6 = it5;
-                                                                                                                                }
-                                                                                                                                if (z3) {
-                                                                                                                                    z2 = true;
-                                                                                                                                    break;
-                                                                                                                                }
-                                                                                                                                i9 = i10 + 1;
-                                                                                                                                length2 = i11;
-                                                                                                                                it5 = it6;
-                                                                                                                            }
-                                                                                                                            if (z2) {
-                                                                                                                                break;
-                                                                                                                            }
-                                                                                                                            iterable = iterable2;
-                                                                                                                            i7 = i8;
-                                                                                                                            it5 = it6;
-                                                                                                                        }
-                                                                                                                        queueCls = next3;
-                                                                                                                        cls7 = (Class) queueCls;
-                                                                                                                        if (cls7 != null) {
-                                                                                                                            FindMethod findMethod11116 = new FindMethod();
-                                                                                                                            MethodMatcher methodMatcher11118 = new MethodMatcher();
-                                                                                                                            methodMatcher11118.returnType(cls7);
-                                                                                                                            methodMatcher11118.paramCount(0);
-                                                                                                                            method28 = methodResolveAllHooks$lambda$123$findFirstMethod9;
-                                                                                                                            com.qq.xposedtest.KtShim.DexKit.modifiers$default(methodMatcher11118, 8, null, 2, null);
-                                                                                                                            findMethod11116.matcher(methodMatcher11118);
-                                                                                                                            Unit unit21114 = Unit.INSTANCE;
-                                                                                                                            methodDataFirstOrNull11 = dexKitBridge.findMethod(findMethod11116).firstOrNull();
-                                                                                                                            if (methodDataFirstOrNull11 != null) {
-                                                                                                                                methodInstance4 = null;
-                                                                                                                            } else {
-                                                                                                                                methodInstance4 = null;
-                                                                                                                            }
-                                                                                                                        } else {
-                                                                                                                            method28 = methodResolveAllHooks$lambda$123$findFirstMethod9;
-                                                                                                                            methodInstance4 = null;
-                                                                                                                        }
-                                                                                                                    } else {
-                                                                                                                        method28 = methodResolveAllHooks$lambda$123$findFirstMethod9;
-                                                                                                                        methodInstance4 = null;
-                                                                                                                    }
-                                                                                                                    Unit unit21115 = Unit.INSTANCE;
-                                                                                                                    CloseableKt.closeFinally(dexKitBridgeCreate, null);
-                                                                                                                    SenderHooks sender5 = buildSenderHooks((Class) sendCls4, (Class) queueCls, methodInstance4);
-                                                                                                                    Method method4115 = method9;
-                                                                                                                    Method method4116 = method4;
-                                                                                                                    Method method4117 = method3;
-                                                                                                                    SharedPreferences.Editor editorPutString10 = cache.edit().putString("insertMethod", cache.encodeMethod(method31)).putString("revokeHandler", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod8)).putString("setRevokeContent", cache.encodeMethod(method28)).putString("snsFilterMethod", cache.encodeMethod(method4115)).putString("snsExec", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod)).putString(str4, cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod2)).putString("snsUpdate", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod3)).putString("snsRawQuery", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod4)).putString(str9, cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod5)).putString(str8, cache.encodeMethods(adQueryMethods3)).putString(str7, cache.encodeMethod(method4116)).putString("sendPatMethod", cache.encodeMethod(method4117)).putString("voiceTransformMethod", cache.encodeMethod(method2)).putString("voiceEnterMethod", cache.encodeMethod(method8)).putString("chatBindMethod", cache.encodeMethod(method7)).putString("snsCopyStateMethod", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod15)).putString("emojiDecodeMethod", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod16)).putString("silkSetSpeedMethod", cache.encodeMethod(method6)).putString("silkStartPlayMethod", cache.encodeMethod(method33)).putString("voiceForwardPrepMethod", cache.encodeMethod(method12));
-                                                                                                                    cls9 = (Class) uploadVoiceCls;
-                                                                                                                    if (cls9 != null) {
-                                                                                                                        name = cls9.getName();
-                                                                                                                    } else {
-                                                                                                                        name = null;
-                                                                                                                    }
-                                                                                                                    if (name == null) {
-                                                                                                                        name = "";
-                                                                                                                    }
-                                                                                                                    SharedPreferences.Editor editorPutString11 = editorPutString10.putString("uploadVoiceCls", name).putString("sendTypingMethod", cache.encodeMethod(method13)).putString("chatMenuCreateMethod", cache.encodeMethod(method3112)).putString("chatMenuClickMethod", cache.encodeMethod(method14)).putString("appBrandSplashAdMethod", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod114)).putString("bizAdOpenMethod", cache.encodeMethod(method3113)).putString("bizAdRecOpenMethod", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod115)).putString("bizAdOftenReadOpenMethod", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod29)).putString("bizAdNotifyFrameSetMethod", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod210)).putString("bizAdNotifyServerInfoMethod", cache.encodeMethod(methodResolveAllHooks$lambda$123$findFirstMethod211)).putString("appBrandTryPreloadMethod", cache.encodeMethod(method3114)).putString("appBrandPreloadNextMethod", cache.encodeMethod(method3115)).putString("webViewPreloadMethod", cache.encodeMethod(method3116)).putString("webViewPreloadEnableMethod", cache.encodeMethod(method3117)).putString("finderTabPreloadEnableMethod", cache.encodeMethod(method4111)).putString("matrixTracerStartMethod", cache.encodeMethod(method4112)).putString("matrixPluginReportMethod", cache.encodeMethod(method4113)).putString("matrixTrafficStartMethod", cache.encodeMethod(method4114));
-                                                                                                                    cls10 = (Class) sendCls4;
-                                                                                                                    if (cls10 != null) {
-                                                                                                                        name2 = cls10.getName();
-                                                                                                                    } else {
-                                                                                                                        name2 = null;
-                                                                                                                    }
-                                                                                                                    if (name2 == null) {
-                                                                                                                        name2 = "";
-                                                                                                                    }
-                                                                                                                    SharedPreferences.Editor editorPutString12 = editorPutString11.putString("sendMsgCls", name2);
-                                                                                                                    cls11 = (Class) queueCls;
-                                                                                                                    if (cls11 != null) {
-                                                                                                                        name3 = cls11.getName();
-                                                                                                                    } else {
-                                                                                                                        name3 = null;
-                                                                                                                    }
-                                                                                                                    if (name3 == null) {
-                                                                                                                        str5 = "";
-                                                                                                                    } else {
-                                                                                                                        str5 = name3;
-                                                                                                                    }
-                                                                                                                    editorPutString12.putString("queueCls", str5).putString("queueGetter", cache.encodeMethod(methodInstance4)).apply();
-                                                                                                                    return new ResolvedWechatHooks(method31, methodResolveAllHooks$lambda$123$findFirstMethod8, method28, method4115, methodResolveAllHooks$lambda$123$findFirstMethod, methodResolveAllHooks$lambda$123$findFirstMethod2, methodResolveAllHooks$lambda$123$findFirstMethod3, methodResolveAllHooks$lambda$123$findFirstMethod4, methodResolveAllHooks$lambda$123$findFirstMethod5, adQueryMethods3, method4116, method4117, method2, method8, method7, methodResolveAllHooks$lambda$123$findFirstMethod15, methodResolveAllHooks$lambda$123$findFirstMethod16, method6, method33, method12, (Class) uploadVoiceCls, method13, method3112, method14, methodResolveAllHooks$lambda$123$findFirstMethod114, method3113, methodResolveAllHooks$lambda$123$findFirstMethod115, methodResolveAllHooks$lambda$123$findFirstMethod29, methodResolveAllHooks$lambda$123$findFirstMethod210, methodResolveAllHooks$lambda$123$findFirstMethod211, method3114, method3115, method3116, method3117, method4111, method4112, method4113, method4114, sender5);
-                                                                                                                } catch (Throwable ignored) {}
-                                                                                                                ClassMatcher classMatcher2 = new ClassMatcher();
-FindClass findClass2 = new FindClass();
-classMatcher2.usingEqStrings("MicroMsg.NetSceneUploadVoice");
-findClass2.matcher(classMatcher2);
-Unit unit120 = Unit.INSTANCE;
-iterableFindClass = dexKitBridge.findClass(findClass2);
-arrayList = new ArrayList();
-for (ClassData classData : iterableFindClass) {
-                                                                                                                    Result.Companion companion32 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                                                                                                                    WechatHook wechatHook23 = this;
-                                                                                                                    iterable5 = iterableFindClass;
-                                                                                                                    objM3559constructorimpl12 = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(classData.getInstance(cl));
-                                                                                                                    if (com.qq.xposedtest.KtShim.Result.m3565isFailureimpl(objM3559constructorimpl12)) {
-                                                                                                                        objM3559constructorimpl12 = null;
-                                                                                                                    }
-                                                                                                                    cls13 = (Class) objM3559constructorimpl12;
-                                                                                                                    if (cls13 != null) {
-                                                                                                                        arrayList.add(cls13);
-                                                                                                                    }
-                                                                                                                    iterableFindClass = iterable5;
-                                                                                                                }
-                                                                                                                i = 0;
-                                                                                                                it = ((List) arrayList).iterator();
-                                                                                                                while (true) {
-                                                                                                                    if (it.hasNext()) {
-                                                                                                                        obj = null;
-                                                                                                                        break;
-                                                                                                                    }
-                                                                                                                    next4 = it.next();
-                                                                                                                    i12 = i;
-                                                                                                                    Object[] declaredConstructors3 = ((Class) next4).getDeclaredConstructors();
-                                                                                                                    it7 = it;
-                                                                                                                    Intrinsics.checkNotNullExpressionValue(declaredConstructors3, "getDeclaredConstructors(...)");
-                                                                                                                    objArr3 = declaredConstructors3;
-                                                                                                                    length3 = objArr3.length;
-                                                                                                                    i13 = 0;
-                                                                                                                    while (true) {
-                                                                                                                        if (i13 < length3) {
-                                                                                                                            obj = next4;
-                                                                                                                            z5 = false;
-                                                                                                                            break;
-                                                                                                                        }
-                                                                                                                        i14 = i13;
-                                                                                                                        i15 = length3;
-                                                                                                                        obj = next4;
-                                                                                                                        if (Arrays.equals(((Constructor) objArr3[i13]).getParameterTypes(), new Class[]{String.class, Integer.TYPE})) {
-                                                                                                                            z5 = true;
-                                                                                                                            break;
-                                                                                                                        }
-                                                                                                                        i13 = i14 + 1;
-                                                                                                                        length3 = i15;
-                                                                                                                        next4 = obj;
-                                                                                                                    }
-                                                                                                                    if (z5) {
-                                                                                                                        break;
-                                                                                                                    }
-                                                                                                                    i = i12;
-                                                                                                                    it = it7;
-                                                                                                                }
-                                                                                                                uploadVoiceCls = obj;
-                                                                                                                methodResolveAllHooks$lambda$123$findFirstMethod6 = resolveAllHooks$lambda$123$findFirstMethod(dexKitBridge, this, cl, "sendTyping lastChatStatus:%s , chatStatus:%s");
-                                                                                                            } catch (Throwable ignored) {}
-                                                                                                            FindClass findClass11 = new FindClass();
-                                                                                                            ClassMatcher classMatcher11 = new ClassMatcher();
-                                                                                                        } catch (Throwable ignored) {}
-                                                                                                        method11 = null;
-                                                                                                        method12 = method11;
-                                                                                                    } catch (Throwable ignored) {}
-                                                                                                } catch (Throwable ignored) {}
-                                                                                            } catch (Throwable ignored) {}
-                                                                                        } catch (Throwable ignored) {}
-                                                                                    } catch (Throwable ignored) {}
-                                                                                } catch (Throwable ignored) {}
-                                                                            } catch (Throwable ignored) {}
-                                                                        } catch (Throwable ignored) {}
-                                                                    } catch (Throwable ignored) {}
-                                                                } catch (Throwable ignored) {}
-                                                            } catch (Throwable ignored) {}
-                                                            throw th;
-                                                        } catch (Throwable th101) {
-                                                            CloseableKt.closeFinally(dexKitBridgeCreate, th);
-                                                            throw th101;
-                                                        }
-                                                    } catch (Throwable ignored) {}
-                                                    findMethod = new FindMethod();
-                                                } catch (Throwable ignored) {}
-                                                methodResolveAllHooks$lambda$123$findFirstMethod5 = resolveAllHooks$lambda$123$findFirstMethod(dexKitBridge, this, cl, "insert ad, skXml %s, adXml %s, snsXml %s");
-                                            } catch (Throwable ignored) {}
-                                            methodResolveAllHooks$lambda$123$findFirstMethod4 = resolveAllHooks$lambda$123$findFirstMethod(dexKitBridge, this, cl, "rawQuery", "com.tencent.mm.plugin.sns.storage.SnsSqliteDB");
-                                        } catch (Throwable ignored) {}
-                                        methodResolveAllHooks$lambda$123$findFirstMethod3 = resolveAllHooks$lambda$123$findFirstMethod(dexKitBridge, this, cl, "update", "com.tencent.mm.plugin.sns.storage.SnsSqliteDB");
-                                    } catch (Throwable ignored) {}
-                                    methodResolveAllHooks$lambda$123$findFirstMethod2 = resolveAllHooks$lambda$123$findFirstMethod(dexKitBridge, this, cl, "delete", "com.tencent.mm.plugin.sns.storage.SnsSqliteDB");
-                                } catch (Throwable ignored) {}
-                                methodResolveAllHooks$lambda$123$findFirstMethod = resolveAllHooks$lambda$123$findFirstMethod(dexKitBridge, this, cl, "execSQL", "com.tencent.mm.plugin.sns.storage.SnsSqliteDB");
-                            } catch (Throwable ignored) {}
-                        } catch (Throwable ignored) {}
-                    } catch (Throwable ignored) {}
-                } catch (Throwable ignored) {}
+            } catch (Throwable t) {
+                logE("扫描 snsFilterMethod 失败", t);
+            }
+
+            // 5-9. SnsSqliteDB & insertAd
+            try {
+                snsExec = resolveAllHooks$lambda$123$findFirstMethod(bridge, this, cl, "execSQL", "com.tencent.mm.plugin.sns.storage.SnsSqliteDB");
             } catch (Throwable ignored) {}
-        } catch (Throwable ignored) {}
+            try {
+                snsDelete = resolveAllHooks$lambda$123$findFirstMethod(bridge, this, cl, "delete", "com.tencent.mm.plugin.sns.storage.SnsSqliteDB");
+            } catch (Throwable ignored) {}
+            try {
+                snsUpdate = resolveAllHooks$lambda$123$findFirstMethod(bridge, this, cl, "update", "com.tencent.mm.plugin.sns.storage.SnsSqliteDB");
+            } catch (Throwable ignored) {}
+            try {
+                snsRawQuery = resolveAllHooks$lambda$123$findFirstMethod(bridge, this, cl, "rawQuery", "com.tencent.mm.plugin.sns.storage.SnsSqliteDB");
+            } catch (Throwable ignored) {}
+            try {
+                insertAd = resolveAllHooks$lambda$123$findFirstMethod(bridge, this, cl, "insert ad, skXml %s, adXml %s, snsXml %s");
+            } catch (Throwable ignored) {}
+
+            // 10. adQueryMethods
+            try {
+                FindMethod fm = new FindMethod();
+                MethodMatcher mm = new MethodMatcher();
+                mm.usingStrings("select *,rowid from AdSnsInfo  where createTime > ");
+                fm.matcher(mm);
+                for (MethodData md : bridge.findMethod(fm)) {
+                    if (md.isConstructor()) continue;
+                    try {
+                        Method m = md.getMethodInstance(cl);
+                        if (m != null && Cursor.class.isAssignableFrom(m.getReturnType())) {
+                            m.setAccessible(true);
+                            adQueryMethods.add(m);
+                        }
+                    } catch (Throwable ignored) {}
+                }
+            } catch (Throwable t) {
+                logE("扫描 adQueryMethods 失败", t);
+            }
+
+            // 11-13. feedPageList, sendPatMethod, voiceTransformMethod
+            try {
+                feedPageList = resolveAllHooks$lambda$123$findFirstMethod(bridge, this, cl, "getPageList", "com.tencent.mm.plugin.sns.ui.improve.repository.SnsImproveStorage");
+            } catch (Throwable ignored) {}
+            try {
+                sendPatMethod = resolveAllHooks$lambda$123$findFirstMethod(bridge, this, cl, "scene %d, sendPatMsg to %s, pattedUser %s");
+            } catch (Throwable ignored) {}
+            try {
+                voiceTransformMethod = resolveAllHooks$lambda$123$findFirstMethod(bridge, this, cl, "go VoiceTransTextAct  msg is revoke");
+            } catch (Throwable ignored) {}
+
+            // 14. voiceEnterMethod
+            if (voiceTransformMethod != null) {
+                try {
+                    FindMethod fm = new FindMethod();
+                    MethodMatcher mm = new MethodMatcher();
+                    mm.declaredClass(voiceTransformMethod.getDeclaringClass().getName(), org.luckypray.dexkit.query.enums.StringMatchType.Equals, false);
+                    mm.paramCount(0);
+                    mm.returnType("void", org.luckypray.dexkit.query.enums.StringMatchType.Equals, false);
+                    MethodMatcher invokeMatcher = new MethodMatcher();
+                    invokeMatcher.declaredClass("com.tencent.mm.repairer.config.chatting.RepairerConfigVoiceSessionAutoTrans", org.luckypray.dexkit.query.enums.StringMatchType.Equals, false);
+                    mm.addInvoke(invokeMatcher);
+                    fm.matcher(mm);
+                    voiceEnterMethod = firstNonCtorMethod(bridge, fm, cl);
+                } catch (Throwable ignored) {}
+            }
+
+            // 15-18. chatBindMethod, snsCopyStateMethod, emojiDecodeMethod, silkSetSpeedMethod
+            try {
+                chatBindMethod = resolveAllHooks$lambda$123$findFirstMethod(bridge, this, cl, "MicroMsg.ChattingDataAdapterV3", "_onBindViewHolder[");
+            } catch (Throwable ignored) {}
+            try {
+                snsCopyStateMethod = resolveAllHooks$lambda$123$findFirstMethod(bridge, this, cl, "com.tencent.mm.plugin.sns.statesave.SnsCopyStateSave");
+            } catch (Throwable ignored) {}
+            try {
+                emojiDecodeMethod = resolveAllHooks$lambda$123$findFirstMethod(bridge, this, cl, "decode emoji file failed. path is no exist :%s ");
+            } catch (Throwable ignored) {}
+            try {
+                silkSetSpeedMethod = resolveAllHooks$lambda$123$findFirstMethod(bridge, this, cl, "setPlaySpeed() called with: speed = [");
+            } catch (Throwable ignored) {}
+
+            // 19. silkStartPlayMethod
+            if (silkSetSpeedMethod != null) {
+                try {
+                    FindMethod fm = new FindMethod();
+                    MethodMatcher mm = new MethodMatcher();
+                    mm.declaredClass(silkSetSpeedMethod.getDeclaringClass().getName(), org.luckypray.dexkit.query.enums.StringMatchType.Equals, false);
+                    mm.paramCount(4);
+                    mm.returnType("boolean", org.luckypray.dexkit.query.enums.StringMatchType.Equals, false);
+                    mm.usingStrings("startPlay error status:");
+                    fm.matcher(mm);
+                    silkStartPlayMethod = firstNonCtorMethod(bridge, fm, cl);
+                } catch (Throwable ignored) {}
+            }
+
+            // 20. voiceForwardPrepMethod
+            try {
+                FindClass fc = new FindClass();
+                ClassMatcher cm = new ClassMatcher();
+                cm.usingStrings("startRecord insert voicestg success");
+                fc.matcher(cm);
+                ClassData cd = bridge.findClass(fc).firstOrNull();
+                if (cd != null) {
+                    Class<?> cls = cd.getInstance(cl);
+                    for (Method m : cls.getDeclaredMethods()) {
+                        if (Modifier.isStatic(m.getModifiers())
+                                && String.class.equals(m.getReturnType())
+                                && Arrays.equals(m.getParameterTypes(), new Class<?>[]{String.class, String.class, Integer.TYPE})) {
+                            m.setAccessible(true);
+                            voiceForwardPrepMethod = m;
+                            break;
+                        }
+                    }
+                }
+            } catch (Throwable ignored) {}
+
+            // 21. uploadVoiceCls
+            try {
+                FindClass fc = new FindClass();
+                ClassMatcher cm = new ClassMatcher();
+                cm.usingEqStrings("MicroMsg.NetSceneUploadVoice");
+                fc.matcher(cm);
+                for (ClassData cd : bridge.findClass(fc)) {
+                    try {
+                        Class<?> cls = cd.getInstance(cl);
+                        for (Constructor<?> ctor : cls.getDeclaredConstructors()) {
+                            if (Arrays.equals(ctor.getParameterTypes(), new Class<?>[]{String.class, Integer.TYPE})) {
+                                uploadVoiceCls = cls;
+                                break;
+                            }
+                        }
+                        if (uploadVoiceCls != null) break;
+                    } catch (Throwable ignored) {}
+                }
+            } catch (Throwable ignored) {}
+
+            // 22. sendTypingMethod
+            try {
+                sendTypingMethod = resolveAllHooks$lambda$123$findFirstMethod(bridge, this, cl, "sendTyping lastChatStatus:%s , chatStatus:%s");
+            } catch (Throwable ignored) {}
+
+            // 23-24. chatMenuClickMethod & chatMenuCreateMethod
+            try {
+                chatMenuClickMethod = resolveAllHooks$lambda$123$findFirstMethod(bridge, this, cl, "context item select failed, null dataTag");
+                if (chatMenuClickMethod != null) {
+                    Class<?> hostCls = null;
+                    for (Constructor<?> ctor : chatMenuClickMethod.getDeclaringClass().getDeclaredConstructors()) {
+                        if (ctor.getParameterCount() == 1) {
+                            hostCls = ctor.getParameterTypes()[0];
+                            break;
+                        }
+                    }
+                    if (hostCls != null) {
+                        FindMethod fm = new FindMethod();
+                        fm.searchPackages("com.tencent.mm.ui.chatting.viewitems");
+                        MethodMatcher mm = new MethodMatcher();
+                        mm.returnType("void", org.luckypray.dexkit.query.enums.StringMatchType.Equals, false);
+                        mm.paramTypes(null, "android.view.View", "android.view.ContextMenu$ContextMenuInfo");
+                        fm.matcher(mm);
+                        for (MethodData md : bridge.findMethod(fm)) {
+                            if (md.isConstructor()) continue;
+                            try {
+                                Method m = md.getMethodInstance(cl);
+                                if (m == null || Modifier.isAbstract(m.getModifiers())) continue;
+                                boolean hasHostField = false;
+                                for (Field f : m.getDeclaringClass().getDeclaredFields()) {
+                                    if (hostCls.equals(f.getType())) {
+                                        hasHostField = true;
+                                        break;
+                                    }
+                                }
+                                if (hasHostField) {
+                                    m.setAccessible(true);
+                                    chatMenuCreateMethod = m;
+                                    break;
+                                }
+                            } catch (Throwable ignored) {}
+                        }
+                    }
+                }
+            } catch (Throwable ignored) {}
+
+            // 25. appBrandSplashAdMethod
+            try {
+                appBrandSplashAdMethod = resolveAllHooks$lambda$123$findFirstMethod(bridge, this, cl, "showSplashAd, appId:%s, show:%s, errCode:%s");
+            } catch (Throwable ignored) {}
+
+            // 26-30. BizAd methods
+            try {
+                FindMethod fm = new FindMethod();
+                MethodMatcher mm = new MethodMatcher();
+                mm.returnType("boolean", org.luckypray.dexkit.query.enums.StringMatchType.Equals, false);
+                mm.paramCount(0);
+                mm.usingStrings("MagicAdBrandServiceFeatureService", "openAdBrandServiceCard ");
+                fm.matcher(mm);
+                bizAdOpenMethod = firstNonCtorMethod(bridge, fm, cl);
+            } catch (Throwable ignored) {}
+            try {
+                bizAdRecOpenMethod = resolveAllHooks$lambda$123$findFirstMethod(bridge, this, cl, "MicroMsg.BizFlutterDynamicCardHelper", "openAdRecBrandServiceCard,");
+            } catch (Throwable ignored) {}
+            try {
+                bizAdOftenReadOpenMethod = resolveAllHooks$lambda$123$findFirstMethod(bridge, this, cl, "MicroMsg.BizFlutterDynamicCardHelper", "openAdBrandServiceOftenReadCard,");
+            } catch (Throwable ignored) {}
+            try {
+                bizAdNotifyFrameSetMethod = resolveAllHooks$lambda$123$findFirstMethod(bridge, this, cl, "MagicAdBrandServiceFeatureService", "notifyFrameSetInfo frameSetName:");
+            } catch (Throwable ignored) {}
+            try {
+                bizAdNotifyServerInfoMethod = resolveAllHooks$lambda$123$findFirstMethod(bridge, this, cl, "MagicAdBrandServiceFeatureService", "notifyAdServerInfoEvent feedsType:");
+            } catch (Throwable ignored) {}
+
+            // 31-35. PowerSave preload methods
+            try {
+                FindMethod fm = new FindMethod();
+                MethodMatcher mm = new MethodMatcher();
+                mm.returnType("void", org.luckypray.dexkit.query.enums.StringMatchType.Equals, false);
+                mm.usingStrings("MicroMsg.AppBrandProcessesManager", "tryPreloadNextTaskProcess serviceType[%s] scene[%s] hit interval limit");
+                fm.matcher(mm);
+                appBrandTryPreloadMethod = firstNonCtorMethod(bridge, fm, cl);
+            } catch (Throwable ignored) {}
+            try {
+                FindMethod fm = new FindMethod();
+                MethodMatcher mm = new MethodMatcher();
+                mm.declaredClass("com.tencent.mm.plugin.appbrand.task.ipc.AppBrandRuntimePreloadNextInvoke", org.luckypray.dexkit.query.enums.StringMatchType.Equals, false);
+                mm.returnType("void", org.luckypray.dexkit.query.enums.StringMatchType.Equals, false);
+                mm.usingStrings("MicroMsg.AppBrandRuntimePreloadNextInvoke");
+                fm.matcher(mm);
+                appBrandPreloadNextMethod = firstNonCtorMethod(bridge, fm, cl);
+            } catch (Throwable ignored) {}
+            try {
+                FindMethod fm = new FindMethod();
+                MethodMatcher mm = new MethodMatcher();
+                mm.returnType("void", org.luckypray.dexkit.query.enums.StringMatchType.Equals, false);
+                mm.usingStrings("try preloadWebView sWebViewInstance");
+                fm.matcher(mm);
+                webViewPreloadMethod = firstNonCtorMethod(bridge, fm, cl);
+            } catch (Throwable ignored) {}
+            try {
+                FindMethod fm = new FindMethod();
+                MethodMatcher mm = new MethodMatcher();
+                mm.returnType("boolean", org.luckypray.dexkit.query.enums.StringMatchType.Equals, false);
+                mm.usingStrings("called preloadWebViewEnable:%s");
+                fm.matcher(mm);
+                webViewPreloadEnableMethod = firstNonCtorMethod(bridge, fm, cl);
+            } catch (Throwable ignored) {}
+            try {
+                FindMethod fm = new FindMethod();
+                MethodMatcher mm = new MethodMatcher();
+                mm.declaredClass("com.tencent.mm.plugin.finder.preload.tabPreload.FinderStreamTabPreloadCore", org.luckypray.dexkit.query.enums.StringMatchType.Equals, false);
+                mm.returnType("boolean", org.luckypray.dexkit.query.enums.StringMatchType.Equals, false);
+                mm.usingStrings("isEnablePreloadStreamRefresh false then return");
+                fm.matcher(mm);
+                finderTabPreloadEnableMethod = firstNonCtorMethod(bridge, fm, cl);
+            } catch (Throwable ignored) {}
+
+            // 36-38. Matrix hooks
+            try {
+                FindMethod fm1 = new FindMethod();
+                MethodMatcher mm1 = new MethodMatcher();
+                mm1.returnType("void", org.luckypray.dexkit.query.enums.StringMatchType.Equals, false);
+                mm1.paramCount(0);
+                mm1.usingStrings("Matrix.Tracer", "[onAlive] %s");
+                fm1.matcher(mm1);
+                MethodData onAliveData = null;
+                for (MethodData md : bridge.findMethod(fm1)) {
+                    if (!md.isConstructor()) {
+                        onAliveData = md;
+                        break;
+                    }
+                }
+                if (onAliveData != null) {
+                    FindMethod fm2 = new FindMethod();
+                    MethodMatcher mm2 = new MethodMatcher();
+                    mm2.declaredClass(onAliveData.getClassName(), org.luckypray.dexkit.query.enums.StringMatchType.Equals, false);
+                    mm2.returnType("void", org.luckypray.dexkit.query.enums.StringMatchType.Equals, false);
+                    mm2.paramCount(0);
+                    MethodMatcher invokeM = new MethodMatcher();
+                    invokeM.declaredClass(onAliveData.getClassName(), org.luckypray.dexkit.query.enums.StringMatchType.Equals, false);
+                    invokeM.name(onAliveData.getName(), org.luckypray.dexkit.query.enums.StringMatchType.Equals, false);
+                    mm2.addInvoke(invokeM);
+                    fm2.matcher(mm2);
+                    matrixTracerStartMethod = firstNonCtorMethod(bridge, fm2, cl);
+                }
+            } catch (Throwable ignored) {}
+            try {
+                FindMethod fm = new FindMethod();
+                MethodMatcher mm = new MethodMatcher();
+                mm.returnType("void", org.luckypray.dexkit.query.enums.StringMatchType.Equals, false);
+                mm.paramCount(1);
+                mm.usingStrings("Matrix.Plugin", "json error");
+                fm.matcher(mm);
+                matrixPluginReportMethod = firstNonCtorMethod(bridge, fm, cl);
+            } catch (Throwable ignored) {}
+            try {
+                FindMethod fm = new FindMethod();
+                MethodMatcher mm = new MethodMatcher();
+                mm.declaredClass("com.tencent.matrix.traffic.TrafficPlugin", org.luckypray.dexkit.query.enums.StringMatchType.Equals, false);
+                mm.returnType("void", org.luckypray.dexkit.query.enums.StringMatchType.Equals, false);
+                mm.paramCount(0);
+                mm.usingStrings("TrafficPlugin", "start");
+                fm.matcher(mm);
+                matrixTrafficStartMethod = firstNonCtorMethod(bridge, fm, cl);
+            } catch (Throwable ignored) {}
+
+            // 39. SenderHooks (sendCls, queueCls, queueGetter)
+            try {
+                FindClass fc = new FindClass();
+                ClassMatcher cm = new ClassMatcher();
+                cm.usingEqStrings("MicroMsg.NetSceneSendMsg");
+                fc.matcher(cm);
+                for (ClassData cd : bridge.findClass(fc)) {
+                    try {
+                        Class<?> cls = cd.getInstance(cl);
+                        if (findSendMsgCtor(cls) != null) {
+                            sendCls = cls;
+                            break;
+                        }
+                    } catch (Throwable ignored) {}
+                }
+                Class<?> baseCls = (sendCls != null && sendCls.getSuperclass() != null && !Object.class.equals(sendCls.getSuperclass()))
+                        ? sendCls.getSuperclass()
+                        : null;
+                if (baseCls != null) {
+                    FindClass fcQueue = new FindClass();
+                    ClassMatcher cmQueue = new ClassMatcher();
+                    cmQueue.usingEqStrings("MicroMsg.NetSceneQueue");
+                    fcQueue.matcher(cmQueue);
+                    for (ClassData cd : bridge.findClass(fcQueue)) {
+                        try {
+                            Class<?> cls = cd.getInstance(cl);
+                            for (Method m : cls.getDeclaredMethods()) {
+                                if (Boolean.TYPE.equals(m.getReturnType())
+                                        && (Arrays.equals(m.getParameterTypes(), new Class<?>[]{baseCls, Integer.TYPE})
+                                        || Arrays.equals(m.getParameterTypes(), new Class<?>[]{baseCls}))) {
+                                    queueCls = cls;
+                                    break;
+                                }
+                            }
+                            if (queueCls != null) break;
+                        } catch (Throwable ignored) {}
+                    }
+                    if (queueCls != null) {
+                        FindMethod fmGetter = new FindMethod();
+                        MethodMatcher mmGetter = new MethodMatcher();
+                        mmGetter.returnType(queueCls);
+                        mmGetter.paramCount(0);
+                        mmGetter.modifiers(Modifier.STATIC, org.luckypray.dexkit.query.enums.MatchType.Contains);
+                        fmGetter.matcher(mmGetter);
+                        queueGetter = firstNonCtorMethod(bridge, fmGetter, cl);
+                    }
+                }
+            } catch (Throwable t) {
+                logE("扫描 SenderHooks 失败", t);
+            }
+        } finally {
+            try {
+                bridge.close();
+            } catch (Throwable ignored) {}
+        }
+
+        SenderHooks sender = buildSenderHooks(sendCls, queueCls, queueGetter);
+        cache.edit()
+                .putString("insertMethod", cache.encodeMethod(insertMethod))
+                .putString("revokeHandler", cache.encodeMethod(revokeHandler))
+                .putString("setRevokeContent", cache.encodeMethod(setRevokeContent))
+                .putString("snsFilterMethod", cache.encodeMethod(snsFilterMethod))
+                .putString("snsExec", cache.encodeMethod(snsExec))
+                .putString("snsDelete", cache.encodeMethod(snsDelete))
+                .putString("snsUpdate", cache.encodeMethod(snsUpdate))
+                .putString("snsRawQuery", cache.encodeMethod(snsRawQuery))
+                .putString("insertAd", cache.encodeMethod(insertAd))
+                .putString("adQueryMethods", cache.encodeMethods(adQueryMethods))
+                .putString("feedPageList", cache.encodeMethod(feedPageList))
+                .putString("sendPatMethod", cache.encodeMethod(sendPatMethod))
+                .putString("voiceTransformMethod", cache.encodeMethod(voiceTransformMethod))
+                .putString("voiceEnterMethod", cache.encodeMethod(voiceEnterMethod))
+                .putString("chatBindMethod", cache.encodeMethod(chatBindMethod))
+                .putString("snsCopyStateMethod", cache.encodeMethod(snsCopyStateMethod))
+                .putString("emojiDecodeMethod", cache.encodeMethod(emojiDecodeMethod))
+                .putString("silkSetSpeedMethod", cache.encodeMethod(silkSetSpeedMethod))
+                .putString("silkStartPlayMethod", cache.encodeMethod(silkStartPlayMethod))
+                .putString("voiceForwardPrepMethod", cache.encodeMethod(voiceForwardPrepMethod))
+                .putString("uploadVoiceCls", uploadVoiceCls != null ? uploadVoiceCls.getName() : "")
+                .putString("sendTypingMethod", cache.encodeMethod(sendTypingMethod))
+                .putString("chatMenuCreateMethod", cache.encodeMethod(chatMenuCreateMethod))
+                .putString("chatMenuClickMethod", cache.encodeMethod(chatMenuClickMethod))
+                .putString("appBrandSplashAdMethod", cache.encodeMethod(appBrandSplashAdMethod))
+                .putString("bizAdOpenMethod", cache.encodeMethod(bizAdOpenMethod))
+                .putString("bizAdRecOpenMethod", cache.encodeMethod(bizAdRecOpenMethod))
+                .putString("bizAdOftenReadOpenMethod", cache.encodeMethod(bizAdOftenReadOpenMethod))
+                .putString("bizAdNotifyFrameSetMethod", cache.encodeMethod(bizAdNotifyFrameSetMethod))
+                .putString("bizAdNotifyServerInfoMethod", cache.encodeMethod(bizAdNotifyServerInfoMethod))
+                .putString("appBrandTryPreloadMethod", cache.encodeMethod(appBrandTryPreloadMethod))
+                .putString("appBrandPreloadNextMethod", cache.encodeMethod(appBrandPreloadNextMethod))
+                .putString("webViewPreloadMethod", cache.encodeMethod(webViewPreloadMethod))
+                .putString("webViewPreloadEnableMethod", cache.encodeMethod(webViewPreloadEnableMethod))
+                .putString("finderTabPreloadEnableMethod", cache.encodeMethod(finderTabPreloadEnableMethod))
+                .putString("matrixTracerStartMethod", cache.encodeMethod(matrixTracerStartMethod))
+                .putString("matrixPluginReportMethod", cache.encodeMethod(matrixPluginReportMethod))
+                .putString("matrixTrafficStartMethod", cache.encodeMethod(matrixTrafficStartMethod))
+                .putString("sendMsgCls", sendCls != null ? sendCls.getName() : "")
+                .putString("queueCls", queueCls != null ? queueCls.getName() : "")
+                .putString("queueGetter", cache.encodeMethod(queueGetter))
+                .apply();
+
+        return new ResolvedWechatHooks(
+                insertMethod,
+                revokeHandler,
+                setRevokeContent,
+                snsFilterMethod,
+                snsExec,
+                snsDelete,
+                snsUpdate,
+                snsRawQuery,
+                insertAd,
+                adQueryMethods,
+                feedPageList,
+                sendPatMethod,
+                voiceTransformMethod,
+                voiceEnterMethod,
+                chatBindMethod,
+                snsCopyStateMethod,
+                emojiDecodeMethod,
+                silkSetSpeedMethod,
+                silkStartPlayMethod,
+                voiceForwardPrepMethod,
+                uploadVoiceCls,
+                sendTypingMethod,
+                chatMenuCreateMethod,
+                chatMenuClickMethod,
+                appBrandSplashAdMethod,
+                bizAdOpenMethod,
+                bizAdRecOpenMethod,
+                bizAdOftenReadOpenMethod,
+                bizAdNotifyFrameSetMethod,
+                bizAdNotifyServerInfoMethod,
+                appBrandTryPreloadMethod,
+                appBrandPreloadNextMethod,
+                webViewPreloadMethod,
+                webViewPreloadEnableMethod,
+                finderTabPreloadEnableMethod,
+                matrixTracerStartMethod,
+                matrixPluginReportMethod,
+                matrixTrafficStartMethod,
+                sender);
+    }
+
+    private static Method firstNonCtorMethod(DexKitBridge bridge, FindMethod fm, ClassLoader cl) {
+        for (MethodData md : bridge.findMethod(fm)) {
+            if (md.isConstructor()) continue;
+            try {
+                Method m = md.getMethodInstance(cl);
+                if (m != null) {
+                    m.setAccessible(true);
+                    return m;
+                }
+            } catch (Throwable ignored) {}
+        }
         return null;
     }
 

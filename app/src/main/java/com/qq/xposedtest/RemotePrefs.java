@@ -441,6 +441,7 @@ public final class RemotePrefs implements SharedPreferences {
     public static final void scheduleAsyncSync$lambda$3(RemotePrefs this$0) {
         try {
             this$0.syncNow();
+        } catch (Throwable ignored) {
         } finally {
             this$0.syncing.set(false);
         }
@@ -453,67 +454,58 @@ public final class RemotePrefs implements SharedPreferences {
         long now = System.currentTimeMillis();
         this.lastAttemptMs.set(now);
         Context ctx = INSTANCE.obtainContext();
-        if (ctx != null) {
-            try {
-                if (Intrinsics.areEqual(ctx.getPackageName(), "com.qq.xposedtest")) {
-                    Map<String, ?> all = INSTANCE.openModulePrefs(ctx, this.fileName).getAll();
-                    Intrinsics.checkNotNullExpressionValue(all, "getAll(...)");
-                    applySnapshot(all);
-                    this.lastSuccessMs.set(System.currentTimeMillis());
-                    return;
-                }
-            } catch (Throwable t) {
-                long prev = this.lastErrorLogMs.get();
-                if (now - prev >= 60000 && this.lastErrorLogMs.compareAndSet(prev, now)) {
-                    try {
-                        Result.Companion companion = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                        XposedBridge.log("[RemotePrefs] 读取 " + this.fileName + " 失败 (proc=" + INSTANCE.getProcessName() + "): " + t);
-                        com.qq.xposedtest.KtShim.Result.m3559constructorimpl(Unit.INSTANCE);
-                        return;
-                    } catch (Throwable th) {
-                        Result.Companion companion2 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-                        com.qq.xposedtest.KtShim.Result.m3559constructorimpl(ResultKt.createFailure(th));
-                        return;
-                    }
-                }
-                return;
-            }
-        }
-        XSharedPreferences sp = getXsp();
-        if (sp != null) {
-            sp.reload();
-            Map<String, ?> all2 = sp.getAll();
-            if (all2 != null && !all2.isEmpty()) {
-                applySnapshot(all2);
+        try {
+            if (ctx != null && Intrinsics.areEqual(ctx.getPackageName(), "com.qq.xposedtest")) {
+                Map<String, ?> all = INSTANCE.openModulePrefs(ctx, this.fileName).getAll();
+                Intrinsics.checkNotNullExpressionValue(all, "getAll(...)");
+                applySnapshot(all);
                 this.lastSuccessMs.set(System.currentTimeMillis());
                 return;
             }
-        }
-        if (ctx != null && (res = ctx.getContentResolver().call(PrefsProvider.INSTANCE.getCONTENT_URI(), "getAll", this.fileName, (Bundle) null)) != null && (data = res.getBundle("data")) != null) {
-            ArrayList<String> stringArrayList = res.getStringArrayList("string_set_keys");
-            java.util.Set setKeys = (stringArrayList == null || (hashSet = CollectionsKt.toHashSet(stringArrayList)) == null) ? SetsKt.emptySet() : hashSet;
-            HashMap map = new HashMap();
-            for (String key : data.keySet()) {
-                Object value = data.get(key);
-                if (value != null) {
-                    if (setKeys.contains(key) && (value instanceof ArrayList)) {
-                        LinkedHashSet set = new LinkedHashSet(((ArrayList) value).size());
-                        Iterator it = ((ArrayList) value).iterator();
-                        Intrinsics.checkNotNullExpressionValue(it, "iterator(...)");
-                        while (it.hasNext()) {
-                            Object item = it.next();
-                            if (item instanceof String) {
-                                set.add(item);
-                            }
-                        }
-                        map.put(key, set);
-                    } else {
-                        map.put(key, value);
-                    }
+            XSharedPreferences sp = getXsp();
+            if (sp != null) {
+                sp.reload();
+                Map<String, ?> all2 = sp.getAll();
+                if (all2 != null && !all2.isEmpty()) {
+                    applySnapshot(all2);
+                    this.lastSuccessMs.set(System.currentTimeMillis());
+                    return;
                 }
             }
-            applySnapshot(map);
-            this.lastSuccessMs.set(System.currentTimeMillis());
+            if (ctx != null && (res = ctx.getContentResolver().call(PrefsProvider.INSTANCE.getCONTENT_URI(), "getAll", this.fileName, (Bundle) null)) != null && (data = res.getBundle("data")) != null) {
+                ArrayList<String> stringArrayList = res.getStringArrayList("string_set_keys");
+                java.util.Set setKeys = (stringArrayList == null || (hashSet = CollectionsKt.toHashSet(stringArrayList)) == null) ? SetsKt.emptySet() : hashSet;
+                HashMap map = new HashMap();
+                for (String key : data.keySet()) {
+                    Object value = data.get(key);
+                    if (value != null) {
+                        if (setKeys.contains(key) && (value instanceof ArrayList)) {
+                            LinkedHashSet set = new LinkedHashSet(((ArrayList) value).size());
+                            Iterator it = ((ArrayList) value).iterator();
+                            Intrinsics.checkNotNullExpressionValue(it, "iterator(...)");
+                            while (it.hasNext()) {
+                                Object item = it.next();
+                                if (item instanceof String) {
+                                    set.add(item);
+                                }
+                            }
+                            map.put(key, set);
+                        } else {
+                            map.put(key, value);
+                        }
+                    }
+                }
+                applySnapshot(map);
+                this.lastSuccessMs.set(System.currentTimeMillis());
+            }
+        } catch (Throwable t) {
+            long prev = this.lastErrorLogMs.get();
+            if (now - prev >= 60000 && this.lastErrorLogMs.compareAndSet(prev, now)) {
+                try {
+                    XposedBridge.log("[RemotePrefs] 读取 " + this.fileName + " 失败 (proc=" + INSTANCE.getProcessName() + "): " + t);
+                } catch (Throwable ignored) {
+                }
+            }
         }
     }
 

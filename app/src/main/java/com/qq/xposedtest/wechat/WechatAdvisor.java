@@ -603,72 +603,38 @@ public final class WechatAdvisor {
             if (activityOf(f) == act && act.hasWindowFocus() && v != null && v.isShown() && v.getGlobalVisibleRect(r) && r.width() > dm.widthPixels / 2 && r.left < dm.widthPixels / 3) {
                 chatShown = true;
             }
-            if (this.advisorOn || !chatShown) {
-                want = 8;
-            } else {
-                want = 0;
-            }
-            if (btn.getVisibility() != want) {
-                btn.setVisibility(want);
-            }
-            if (want != 0 && (btn instanceof TextView)) {
-                if (talker == null || !this.analysisStage.containsKey(talker)) {
-                    analyzing = false;
-                } else {
-                    analyzing = true;
-                }
-                if (talker == null || !this.discussStage.containsKey(talker)) {
-                    discussing = false;
-                } else {
-                    discussing = true;
-                }
-                if (talker == null || !this.unreadAdvice.containsKey(talker)) {
-                    hasUnread = false;
-                } else {
-                    hasUnread = true;
-                }
-                if (talker == null || !this.unreadDiscuss.containsKey(talker)) {
-                    hasUnreadDiscuss = false;
-                } else {
-                    hasUnreadDiscuss = true;
-                }
-                boolean replyRunning = (talker == null || WechatData.INSTANCE.getReplyStage().get(talker) == null) ? false : true;
-                if (analyzing) {
-                    pair = TuplesKt.to("AI\n分析中", -299988763);
-                } else if (discussing) {
-                    pair = TuplesKt.to("AI\n讨论中", -299988763);
-                } else if (hasUnread) {
-                    pair = TuplesKt.to("AI\n有结果", -301946796);
-                } else if (hasUnreadDiscuss) {
-                    pair = TuplesKt.to("AI\n有回复", -301946796);
-                } else {
-                    pair = replyRunning ? TuplesKt.to("AI\n回复中", -285239296) : TuplesKt.to("AI\n参谋", -871906976);
-                }
-                String label = (String) pair.component1();
-                int color = ((Number) pair.component2()).intValue();
-                if (!Intrinsics.areEqual(((TextView) btn).getText().toString(), label)) {
-                    ((TextView) btn).setText(label);
-                    Drawable background = ((TextView) btn).getBackground();
-                    GradientDrawable gradientDrawable = background instanceof GradientDrawable ? (GradientDrawable) background : null;
-                    if (gradientDrawable != null) {
-                        gradientDrawable.setColor(color);
-                        return;
-                    }
-                    return;
-                }
-                return;
-            }
         }
-        chatShown = false;
-        if (this.advisorOn) {
-            want = 8;
-        } else {
-            want = 8;
-        }
+        want = (this.advisorOn && chatShown) ? 0 : 8;
         if (btn.getVisibility() != want) {
             btn.setVisibility(want);
         }
-        if (want != 0) {
+        if (want == 0 && (btn instanceof TextView)) {
+            analyzing = talker != null && this.analysisStage.containsKey(talker);
+            discussing = talker != null && this.discussStage.containsKey(talker);
+            hasUnread = talker != null && this.unreadAdvice.containsKey(talker);
+            hasUnreadDiscuss = talker != null && this.unreadDiscuss.containsKey(talker);
+            boolean replyRunning = (talker == null || WechatData.INSTANCE.getReplyStage().get(talker) == null) ? false : true;
+            if (analyzing) {
+                pair = TuplesKt.to("AI\n分析中", -299988763);
+            } else if (discussing) {
+                pair = TuplesKt.to("AI\n讨论中", -299988763);
+            } else if (hasUnread) {
+                pair = TuplesKt.to("AI\n有结果", -301946796);
+            } else if (hasUnreadDiscuss) {
+                pair = TuplesKt.to("AI\n有回复", -301946796);
+            } else {
+                pair = replyRunning ? TuplesKt.to("AI\n回复中", -285239296) : TuplesKt.to("AI\n参谋", -871906976);
+            }
+            String label = (String) pair.component1();
+            int color = ((Number) pair.component2()).intValue();
+            if (!Intrinsics.areEqual(((TextView) btn).getText().toString(), label)) {
+                ((TextView) btn).setText(label);
+                Drawable background = ((TextView) btn).getBackground();
+                GradientDrawable gradientDrawable = background instanceof GradientDrawable ? (GradientDrawable) background : null;
+                if (gradientDrawable != null) {
+                    gradientDrawable.setColor(color);
+                }
+            }
         }
     }
 
