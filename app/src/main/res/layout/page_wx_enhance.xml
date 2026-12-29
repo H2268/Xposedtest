@@ -58,6 +58,11 @@
                     android:id="@+id/wx_block_update"
                     android:text="屏蔽微信版本更新弹窗（拦截升级提示页）"
                     style="@style/CardSwitch"/>
+                <View style="@style/CardDivider"/>
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/wx_block_tinker"
+                    android:text="屏蔽微信热更新补丁（禁用并拦截 Tinker 热更）"
+                    style="@style/CardSwitch"/>
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
         <com.google.android.material.card.MaterialCardView style="@style/SectionCard">

@@ -75,6 +75,41 @@
                 android:padding="16dp"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content">
+                <LinearLayout
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:text="去除一加时钟「红 1」"
+                        android:layout_weight="1"
+                        style="@style/SectionCardTitle"/>
+                    <com.google.android.material.materialswitch.MaterialSwitch
+                        android:id="@+id/red_one_disable_switch"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+                </LinearLayout>
+                <TextView
+                    android:textSize="12.5sp"
+                    android:textColor="@color/brand_on_container"
+                    android:id="@+id/red_one_status"
+                    android:background="@drawable/bg_pill"
+                    android:padding="12dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="正在检测状态…"
+                    android:lineSpacingExtra="4dp"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.card.MaterialCardView style="@style/SectionCard">
+            <LinearLayout
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
                 <TextView
                     android:text="反诈与安全监测组件清理"
                     style="@style/SectionCardTitle"/>

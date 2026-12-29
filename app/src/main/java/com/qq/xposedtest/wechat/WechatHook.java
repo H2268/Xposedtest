@@ -78,11 +78,93 @@ public final class WechatHook {
         this.lastRecvByTalker = mapSynchronizedMap2;
     }
 
+    private final boolean shouldBlockTinker(android.content.Context ctx, boolean queryRemote) {
+        SharedPreferences localSp = null;
+        boolean cached = true;
+        try {
+            localSp = ctx.getSharedPreferences("hxd_enhance_local", 0);
+            cached = localSp.getBoolean("enhance_block_tinker", true);
+        } catch (Throwable ignored) {
+        }
+        if (!queryRemote) {
+            return cached;
+        }
+        try {
+            android.os.Bundle res = ctx.getContentResolver().call(
+                    com.qq.xposedtest.PrefsProvider.INSTANCE.getCONTENT_URI(),
+                    "getAll",
+                    "wechat_autoreply",
+                    (android.os.Bundle) null);
+            if (res != null) {
+                android.os.Bundle data = res.getBundle("data");
+                boolean live = (data != null && data.containsKey("enhance_block_tinker"))
+                        ? data.getBoolean("enhance_block_tinker", true)
+                        : true;
+                if (localSp != null && (!localSp.contains("enhance_block_tinker") || cached != live)) {
+                    localSp.edit().putBoolean("enhance_block_tinker", live).commit();
+                }
+                return live;
+            }
+        } catch (Throwable ignored) {
+        }
+        return cached;
+    }
+
+    private final void installTinkerBlocker(ClassLoader baseCl, final String proc) {
+        try {
+            Class<?> tinkerAppCls = XposedHelpers.findClassIfExists("com.tencent.tinker.loader.app.TinkerApplication", baseCl);
+            if (tinkerAppCls != null) {
+                XposedHelpers.findAndHookMethod(tinkerAppCls, "onBaseContextAttached",
+                        android.content.Context.class, Long.TYPE, Long.TYPE, new XC_MethodHook() {
+                            @Override
+                            protected void beforeHookedMethod(MethodHookParam param) {
+                                android.content.Context ctx = (param.args != null && param.args.length > 0 && param.args[0] instanceof android.content.Context)
+                                        ? (android.content.Context) param.args[0]
+                                        : (param.thisObject instanceof android.content.Context ? (android.content.Context) param.thisObject : null);
+                                if (ctx == null) {
+                                    return;
+                                }
+                                boolean queryRemote = "com.tencent.mm".equals(proc) || "com.tencent.mm:patch".equals(proc);
+                                if (shouldBlockTinker(ctx, queryRemote)) {
+                                    int oldFlags = XposedHelpers.getIntField(param.thisObject, "tinkerFlags");
+                                    if (oldFlags != 0) {
+                                        XposedHelpers.setIntField(param.thisObject, "tinkerFlags", 0);
+                                        logI("已禁用微信 Tinker 热更补丁加载 (proc=" + proc + ", flags " + oldFlags + " -> 0)");
+                                    }
+                                }
+                            }
+                        });
+            }
+        } catch (Throwable t) {
+            logE("安装 TinkerApplication 热更拦截失败 (proc=" + proc + ")", t);
+        }
+        try {
+            Class<?> patchSvcCls = XposedHelpers.findClassIfExists("com.tencent.tinker.lib.service.TinkerPatchService", baseCl);
+            if (patchSvcCls != null) {
+                XposedHelpers.findAndHookMethod(patchSvcCls, "onHandleIntent", android.content.Intent.class, new XC_MethodHook() {
+                    @Override
+                    protected void beforeHookedMethod(MethodHookParam param) {
+                        android.content.Context ctx = param.thisObject instanceof android.content.Context
+                                ? (android.content.Context) param.thisObject
+                                : null;
+                        if (ctx == null || shouldBlockTinker(ctx, true)) {
+                            logI("已拦截微信 Tinker 热更补丁合成服务 (proc=" + proc + ", TinkerPatchService)");
+                            param.setResult(null);
+                        }
+                    }
+                });
+            }
+        } catch (Throwable t) {
+            logE("安装 TinkerPatchService 热更拦截失败 (proc=" + proc + ")", t);
+        }
+    }
+
     public final void install() {
         String proc = this.lpparam.processName;
         boolean isMain = Intrinsics.areEqual(proc, "com.tencent.mm");
         final boolean isTools = Intrinsics.areEqual(proc, "com.tencent.mm:tools") || Intrinsics.areEqual(proc, "com.tencent.mm:toolsmp");
         Intrinsics.checkNotNull(proc);
+        installTinkerBlocker(this.lpparam.classLoader, proc);
         final boolean isAppBrand = com.qq.xposedtest.KtShim.Strings.startsWith$default(proc, "com.tencent.mm:appbrand", false, 2, (Object) null);
         final boolean isPush = Intrinsics.areEqual(proc, "com.tencent.mm:push");
         final boolean isSandbox = Intrinsics.areEqual(proc, "com.tencent.mm:sandbox");
@@ -288,7 +370,7 @@ public final class WechatHook {
         Throwable th = null;
         Method methodInstance = null;
         Method method = null;
-        WechatDexCache cache = new WechatDexCache(app);
+        WechatDexCache cache = new WechatDexCache(app, cl);
         if (cache.isValid() && (method = cache.getMethod("appBrandSplashAdMethod", cl)) != null) {
             return method;
         }
@@ -359,7 +441,7 @@ public final class WechatHook {
     }
 
     public final ResolvedWechatHooks resolveAllHooks(Application app, final ClassLoader cl) throws IOException {
-        WechatDexCache cache = new WechatDexCache(app);
+        WechatDexCache cache = new WechatDexCache(app, cl);
         if (cache.isValid()) {
             Method insertM = cache.getMethod("insertMethod", cl);
             Method revokeM = cache.getMethod("revokeHandler", cl);

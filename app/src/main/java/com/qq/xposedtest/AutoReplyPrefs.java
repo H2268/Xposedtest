@@ -24,6 +24,7 @@ public final class AutoReplyPrefs {
     public static final String ENHANCE_AUTO_VOICE_TEXT = "enhance_auto_voice_text";
     public static final String ENHANCE_BIZ_TL_NO_AD = "enhance_biz_tl_no_ad";
     public static final String ENHANCE_BLOCK_PAT = "enhance_block_pat";
+    public static final String ENHANCE_BLOCK_TINKER = "enhance_block_tinker";
     public static final String ENHANCE_BLOCK_UPDATE = "enhance_block_update";
     public static final String ENHANCE_EMOJI_SAVE = "enhance_emoji_save";
     public static final String ENHANCE_HIDE_TYPING = "enhance_hide_typing";

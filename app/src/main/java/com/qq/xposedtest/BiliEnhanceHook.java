@@ -78,6 +78,8 @@ import org.json.JSONObject;
 public final class BiliEnhanceHook implements IXposedHookLoadPackage {
     /* private */ static final String BSB_API_BASE = "https://bsb.prts.cc/api/skipSegments";
     /* private */ static final long BUFFER_COLOR_FALLBACK = 7421932181611610112L;
+    /* private */ static final String CLS_AD_PAUSED_PANEL = "com.bilibili.ad.adview.videodetail.pausedpage.AdPausedPagePanel";
+    /* private */ static final String CLS_AD_UPPER_BANNER_FLIPPER = "com.bilibili.ad.adview.videodetail.upper.banner.v2.flipper.BannerFlipperView";
     /* private */ static final String CLS_AD_UPPER_ROOT = "com.bilibili.ad.adview.videodetail.upper.AdUpperRootFrameLayout";
     /* private */ static final String CLS_BLROUTER = "com.bilibili.lib.blrouter.BLRouter";
     /* private */ static final String CLS_COMPOSE_DRAW_SCOPE = "androidx.compose.ui.graphics.drawscope.DrawScope";
@@ -594,6 +596,7 @@ public final class BiliEnhanceHook implements IXposedHookLoadPackage {
             hookCommentContent(cl);
             hookCommentMainList(cl);
             hookDetailUpperAdBanner(cl);
+            hookDetailPausedAdPanel(cl);
             hookDisableStoryRouter(cl);
         }
     }
@@ -2476,6 +2479,12 @@ public final class BiliEnhanceHook implements IXposedHookLoadPackage {
                 com.qq.xposedtest.KtShim.Result.m3559constructorimpl(ResultKt.createFailure(th));
             }
             biliEnhanceHook.logI("Hooked DetailUpperAdBanner (com.bilibili.ad.adview.videodetail.upper.AdUpperRootFrameLayout, ctors=" + setHookAllConstructors.size() + ")");
+            try {
+                Class<?> flipperCls = cl.loadClass(CLS_AD_UPPER_BANNER_FLIPPER);
+                Set flipperCtors = XposedBridge.hookAllConstructors(flipperCls, new BiliEnhanceHook$hookDetailUpperAdBanner$1$hooks$1(function2));
+                biliEnhanceHook.logI("Hooked DetailUpperAdBannerFlipper (" + CLS_AD_UPPER_BANNER_FLIPPER + ", ctors=" + flipperCtors.size() + ")");
+            } catch (Throwable ignoredFlipper) {
+            }
             objM3559constructorimpl = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(Unit.INSTANCE);
         } catch (Throwable th2) {
             Result.Companion companion4 = com.qq.xposedtest.KtShim.Result.INSTANCE;
@@ -2490,13 +2499,31 @@ public final class BiliEnhanceHook implements IXposedHookLoadPackage {
     /* JADX INFO: Access modifiers changed from: private */
     public static final Unit hookDetailUpperAdBanner$lambda$86$lambda$83(View v) {
         Intrinsics.checkNotNullParameter(v, "v");
-        if (v.getVisibility() != 8) {
-            v.setVisibility(8);
+        if (v.getVisibility() != View.GONE) {
+            v.setVisibility(View.GONE);
         }
+        v.setMinimumHeight(0);
         ViewGroup.LayoutParams layoutParams = v.getLayoutParams();
-        if (layoutParams != null && layoutParams.height != 0) {
-            layoutParams.height = 0;
-            v.setLayoutParams(layoutParams);
+        if (layoutParams != null) {
+            boolean changed = false;
+            if (layoutParams.height != 0) {
+                layoutParams.height = 0;
+                changed = true;
+            }
+            if (layoutParams instanceof ViewGroup.MarginLayoutParams) {
+                ViewGroup.MarginLayoutParams mlp = (ViewGroup.MarginLayoutParams) layoutParams;
+                if (mlp.topMargin != 0) {
+                    mlp.topMargin = 0;
+                    changed = true;
+                }
+                if (mlp.bottomMargin != 0) {
+                    mlp.bottomMargin = 0;
+                    changed = true;
+                }
+            }
+            if (changed) {
+                v.setLayoutParams(layoutParams);
+            }
         }
         return Unit.INSTANCE;
     }
@@ -2505,28 +2532,59 @@ public final class BiliEnhanceHook implements IXposedHookLoadPackage {
     public static final Unit hookDetailUpperAdBanner$lambda$86$lambda$84(Function1 $collapseView, View v) {
         Intrinsics.checkNotNullParameter(v, "v");
         $collapseView.invoke(v);
-        ViewParent parent = v.getParent();
-        ViewGroup p1 = parent instanceof ViewGroup ? (ViewGroup) parent : null;
-        if (p1 != null && p1.getChildCount() <= 1) {
-            $collapseView.invoke(p1);
-            ViewParent parent2 = p1.getParent();
-            ViewGroup p2 = parent2 instanceof ViewGroup ? (ViewGroup) parent2 : null;
-            if (p2 != null && Intrinsics.areEqual(p2.getClass().getSimpleName(), "CollapsableChildFrameLayout")) {
-                boolean hasOtherVisible = false;
-                int childCount = p2.getChildCount();
-                for (int i = 0; i < childCount; i++) {
-                    View child = p2.getChildAt(i);
-                    if (child != p1 && child.getVisibility() == 0) {
-                        hasOtherVisible = true;
-                        break;
-                    }
+        View cur = v;
+        for (int depth = 0; depth < 8; depth++) {
+            ViewParent parent = cur.getParent();
+            if (!(parent instanceof ViewGroup)) {
+                break;
+            }
+            ViewGroup vg = (ViewGroup) parent;
+            boolean isCollapsableRoot = Intrinsics.areEqual(vg.getClass().getSimpleName(), "CollapsableChildFrameLayout");
+            boolean hasOtherVisible = false;
+            int childCount = vg.getChildCount();
+            for (int i = 0; i < childCount; i++) {
+                View child = vg.getChildAt(i);
+                if (child == cur) {
+                    continue;
                 }
-                if (!hasOtherVisible) {
-                    $collapseView.invoke(p2);
+                String childClsName = child.getClass().getName();
+                if (Intrinsics.areEqual(childClsName, CLS_AD_UPPER_ROOT) || Intrinsics.areEqual(childClsName, CLS_AD_UPPER_BANNER_FLIPPER)) {
+                    $collapseView.invoke(child);
+                    continue;
+                }
+                if (child.getVisibility() == View.VISIBLE) {
+                    hasOtherVisible = true;
+                    break;
                 }
             }
+            if (hasOtherVisible) {
+                break;
+            }
+            $collapseView.invoke(vg);
+            if (isCollapsableRoot) {
+                break;
+            }
+            cur = vg;
         }
         return Unit.INSTANCE;
+    }
+
+    /* private */ final void hookDetailPausedAdPanel(ClassLoader cl) {
+        try {
+            Class<?> pausedCls = cl.loadClass(CLS_AD_PAUSED_PANEL);
+            Set hooks = XposedBridge.hookAllMethods(pausedCls, "onShow", new XC_MethodHook() {
+                @Override
+                protected void beforeHookedMethod(XC_MethodHook.MethodHookParam param) {
+                    if (param.args != null && param.args.length > 0 && param.args[0] != null) {
+                        param.args[0] = null;
+                        BiliEnhanceHook.this.logI("Blocked AdPausedPagePanel.onShow");
+                    }
+                }
+            });
+            logI("Hooked DetailPausedAdPanel (" + CLS_AD_PAUSED_PANEL + ", onShow=" + hooks.size() + ")");
+        } catch (Throwable th) {
+            Log.w("BiliEnhanceHook", "hookDetailPausedAdPanel skipped: " + th.getMessage());
+        }
     }
 
     /* private */ final void hookDisableStoryRouter(ClassLoader cl) {

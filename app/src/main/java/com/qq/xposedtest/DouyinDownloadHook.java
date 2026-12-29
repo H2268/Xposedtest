@@ -83,8 +83,10 @@ public class DouyinDownloadHook implements IXposedHookLoadPackage {
     private static final String CLS_STORY_FUNCTION = "com.ss.android.ugc.aweme.im.share.aweme.only.sharepanel.function.ShareToStoryFunction";
     private static final String CLS_VIDEO_SHARE_VIEW = "com.ss.android.ugc.aweme.feed.ui.VideoShareView";
     private static final String GSON_SERIALIZED_NAME = "com.google.gson.annotations.SerializedName";
+    private static final int DUMP_ICON_RES = 17301582;
     private static final int ICON_RES = 17301633;
     private static final String MARK_AWEME = "dyMineAweme";
+    private static final String MARK_DUMP = "dyMineDumpData";
     private static final String MARK_MINE = "dyMineDownload";
     private static final String SAVE_SUBDIR = "Douyin";
     private static final String TAG = "DyDownload";
@@ -113,6 +115,8 @@ public class DouyinDownloadHook implements IXposedHookLoadPackage {
     private final AtomicBoolean hooked = new AtomicBoolean(false);
     private final AtomicInteger notifyId = new AtomicInteger(20000);
     private volatile boolean channelReady = false;
+    private volatile String lastInjectedAid;
+    private volatile long lastInjectedAt;
 
     private enum MediaKind {
         VIDEO,
@@ -162,7 +166,9 @@ public class DouyinDownloadHook implements IXposedHookLoadPackage {
                     }
                     XC_MethodHook textHook = new XC_MethodHook() { // from class: com.qq.xposedtest.DouyinDownloadHook.2
                         protected void afterHookedMethod(XC_MethodHook.MethodHookParam param) {
-                            if (DouyinDownloadHook.this.isMine(param.thisObject)) {
+                            if (DouyinDownloadHook.this.isMineDump(param.thisObject)) {
+                                param.setResult("保存数据");
+                            } else if (DouyinDownloadHook.this.isMineDownload(param.thisObject)) {
                                 param.setResult("下载到本地");
                             }
                         }
@@ -174,7 +180,9 @@ public class DouyinDownloadHook implements IXposedHookLoadPackage {
                     }
                     XC_MethodHook iconHook = new XC_MethodHook() { // from class: com.qq.xposedtest.DouyinDownloadHook.3
                         protected void afterHookedMethod(XC_MethodHook.MethodHookParam param) {
-                            if (DouyinDownloadHook.this.isMine(param.thisObject)) {
+                            if (DouyinDownloadHook.this.isMineDump(param.thisObject)) {
+                                param.setResult(Integer.valueOf((int) DouyinDownloadHook.DUMP_ICON_RES));
+                            } else if (DouyinDownloadHook.this.isMineDownload(param.thisObject)) {
                                 param.setResult(17301633);
                             }
                         }
@@ -197,7 +205,16 @@ public class DouyinDownloadHook implements IXposedHookLoadPackage {
                     try {
                         XposedHelpers.findAndHookMethod(this.downloadFuncCls, "LJIILIIL", new Object[]{new XC_MethodHook() { // from class: com.qq.xposedtest.DouyinDownloadHook.5
                             protected void beforeHookedMethod(XC_MethodHook.MethodHookParam param) {
-                                if (!DouyinDownloadHook.this.isMine(param.thisObject)) {
+                                if (DouyinDownloadHook.this.isMineDump(param.thisObject)) {
+                                    try {
+                                        DouyinDownloadHook.this.onDumpItemClick(param.thisObject);
+                                    } catch (Throwable t) {
+                                        DouyinDownloadHook.this.log("onDumpItemClick 异常: " + t);
+                                    }
+                                    param.setResult(Boolean.TRUE);
+                                    return;
+                                }
+                                if (!DouyinDownloadHook.this.isMineDownload(param.thisObject)) {
                                     return;
                                 }
                                 try {
@@ -208,7 +225,7 @@ public class DouyinDownloadHook implements IXposedHookLoadPackage {
                                 param.setResult(Boolean.TRUE);
                             }
                         }});
-                        log("已 hook DownloadFunction.LJIILIIL(点击拦截)");
+                        log("已 hook DownloadFunction.LJIILIIL(点击拦截+保存数据)");
                     } catch (Throwable t) {
                         log("hook 点击拦截失败: " + t);
                     }
@@ -508,7 +525,6 @@ public class DouyinDownloadHook implements IXposedHookLoadPackage {
         List list;
         Object obj;
         Object fieldQuietly;
-        Object obj2 = null;
         Object obj3 = methodHookParam.args[0];
         if ((obj3 instanceof List) && !((List) obj3).isEmpty() && (obj = (list = (List) obj3).get(0)) != null) {
             Field fieldResolveWrapperFuncField = resolveWrapperFuncField(obj.getClass());
@@ -516,40 +532,79 @@ public class DouyinDownloadHook implements IXposedHookLoadPackage {
                 log("未在包装类 " + obj.getClass().getName() + " 中找到 IShareFunction 字段");
                 return;
             }
-            boolean z = false;
+            boolean hasStoryFunc = false;
+            boolean hasFallbackActionFunc = false;
             Iterator it = list.iterator();
             while (it.hasNext()) {
-                if (this.storyFuncCls.isInstance(readFieldQuietly(it.next(), fieldResolveWrapperFuncField))) {
-                    z = true;
-                    break;
+                Object fn = readFieldQuietly(it.next(), fieldResolveWrapperFuncField);
+                if (fn != null) {
+                    if (this.storyFuncCls.isInstance(fn)) {
+                        hasStoryFunc = true;
+                        break;
+                    }
+                    String cn = fn.getClass().getSimpleName();
+                    if (this.downloadFuncCls.isInstance(fn)
+                            || cn.contains("Report")
+                            || cn.contains("Dislike")
+                            || cn.contains("CopyLink")) {
+                        hasFallbackActionFunc = true;
+                    }
                 }
             }
-            if (!z || (fieldQuietly = readFieldQuietly(obj, fieldResolveWrapperFuncField)) == null) {
+            if ((fieldQuietly = readFieldQuietly(obj, fieldResolveWrapperFuncField)) == null) {
                 return;
             }
             Object objectField = XposedHelpers.getObjectField(fieldQuietly, "a");
-            Object objNewInstance = XposedHelpers.newInstance(this.downloadFuncCls, new Object[0]);
-            XposedHelpers.setObjectField(objNewInstance, "a", objectField);
-            XposedHelpers.setAdditionalInstanceField(objNewInstance, "dyMineDownload", Boolean.TRUE);
             Object objExtractAweme = extractAweme(objectField);
-            if (objExtractAweme != null) {
-                XposedHelpers.setAdditionalInstanceField(objNewInstance, "dyMineAweme", objExtractAweme);
+            if (objExtractAweme == null) {
+                objExtractAweme = deepFindAweme(objectField, 3);
             }
-            Object objBuildWrapper = buildWrapper(obj, objNewInstance);
-            if (objBuildWrapper == null) {
+            String aid = objExtractAweme != null ? baseName(objExtractAweme) : null;
+            long now = System.currentTimeMillis();
+            if (!hasStoryFunc) {
+                if (!hasFallbackActionFunc) {
+                    return;
+                }
+                if (aid != null && aid.equals(this.lastInjectedAid) && now - this.lastInjectedAt < 1500) {
+                    return;
+                }
+            }
+            if (aid != null) {
+                this.lastInjectedAid = aid;
+                this.lastInjectedAt = now;
+            }
+
+            Object downloadFunc = XposedHelpers.newInstance(this.downloadFuncCls, new Object[0]);
+            XposedHelpers.setObjectField(downloadFunc, "a", objectField);
+            XposedHelpers.setAdditionalInstanceField(downloadFunc, MARK_MINE, Boolean.TRUE);
+            if (objExtractAweme != null) {
+                XposedHelpers.setAdditionalInstanceField(downloadFunc, MARK_AWEME, objExtractAweme);
+            }
+            Object downloadWrapper = buildWrapper(obj, downloadFunc);
+            if (downloadWrapper == null) {
                 log("构造包装类 " + obj.getClass().getName() + " 失败");
                 return;
             }
-            ArrayList arrayList = new ArrayList(list.size() + 1);
-            arrayList.add(objBuildWrapper);
+
+            Object dumpFunc = XposedHelpers.newInstance(this.downloadFuncCls, new Object[0]);
+            XposedHelpers.setObjectField(dumpFunc, "a", objectField);
+            XposedHelpers.setAdditionalInstanceField(dumpFunc, MARK_DUMP, Boolean.TRUE);
+            if (objExtractAweme != null) {
+                XposedHelpers.setAdditionalInstanceField(dumpFunc, MARK_AWEME, objExtractAweme);
+            }
+            Object dumpWrapper = buildWrapper(obj, dumpFunc);
+
+            ArrayList arrayList = new ArrayList(list.size() + 2);
+            arrayList.add(downloadWrapper);
+            if (dumpWrapper != null) {
+                arrayList.add(dumpWrapper);
+            }
             for (Object obj4 : list) {
-                Object obj5 = obj2;
                 if (!isMine(readFieldQuietly(obj4, fieldResolveWrapperFuncField))) {
                     arrayList.add(obj4);
                 }
-                obj2 = obj5;
             }
-            methodHookParam.args[Boolean.TRUE.equals(obj2) ? 1 : 0] = arrayList;
+            methodHookParam.args[0] = arrayList;
         }
     }
 
@@ -677,12 +732,60 @@ public class DouyinDownloadHook implements IXposedHookLoadPackage {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public boolean isMine(Object func) {
+    public boolean isMineDownload(Object func) {
         try {
-            return Boolean.TRUE.equals(XposedHelpers.getAdditionalInstanceField(func, "dyMineDownload"));
+            return func != null && Boolean.TRUE.equals(XposedHelpers.getAdditionalInstanceField(func, MARK_MINE));
         } catch (Throwable th) {
             return false;
         }
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public boolean isMineDump(Object func) {
+        try {
+            return func != null && Boolean.TRUE.equals(XposedHelpers.getAdditionalInstanceField(func, MARK_DUMP));
+        } catch (Throwable th) {
+            return false;
+        }
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public boolean isMine(Object func) {
+        return isMineDownload(func) || isMineDump(func);
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public void onDumpItemClick(Object myFunc) {
+        Object aHolder = null;
+        try {
+            aHolder = XposedHelpers.getObjectField(myFunc, "a");
+        } catch (Throwable th) {
+        }
+        Object aweme = null;
+        try {
+            aweme = XposedHelpers.getAdditionalInstanceField(myFunc, MARK_AWEME);
+        } catch (Throwable th2) {
+        }
+        if (aweme == null) {
+            aweme = extractAweme(aHolder);
+        }
+        if (aweme == null) {
+            aweme = deepFindAweme(aHolder, 4);
+        }
+        if (aweme == null) {
+            log("点击保存数据但未取到 Aweme");
+            return;
+        }
+        Context ctx = extractContext(aHolder);
+        Activity activity = findActivity(ctx);
+        if (activity == null) {
+            Context appCtx = currentActivityCtx();
+            if (ctx == null) {
+                ctx = appCtx;
+            }
+            activity = findActivity(appCtx);
+        }
+        AwemeDataDumper.dumpAsync(ctx, activity, aweme);
     }
 
     /* JADX INFO: Access modifiers changed from: private */

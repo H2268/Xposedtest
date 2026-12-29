@@ -90,6 +90,7 @@ public final class AutoReplySettings {
         CompoundButton autoPcLogin = (CompoundButton) a.findViewById(R.id.wx_auto_pc_login);
         CompoundButton unlimitSelect = (CompoundButton) a.findViewById(R.id.wx_unlimit_select);
         CompoundButton blockUpdate = (CompoundButton) a.findViewById(R.id.wx_block_update);
+        CompoundButton blockTinker = (CompoundButton) a.findViewById(R.id.wx_block_tinker);
         CompoundButton psSensor = (CompoundButton) a.findViewById(R.id.wx_ps_sensor);
         CompoundButton psPreload = (CompoundButton) a.findViewById(R.id.wx_ps_preload);
         CompoundButton psFinderPreload = (CompoundButton) a.findViewById(R.id.wx_ps_finder_preload);
@@ -109,6 +110,7 @@ public final class AutoReplySettings {
         bindToggle(a, sp, autoPcLogin, "enhance_auto_pc_login", true, "桌面端扫码自动确认登录");
         bindToggle(a, sp, unlimitSelect, "enhance_unlimit_select", true, "突破 9 人转发与 9 张发图");
         bindToggle(a, sp, blockUpdate, "enhance_block_update", true, "屏蔽版本更新弹窗");
+        bindToggle(a, sp, blockTinker, "enhance_block_tinker", true, "屏蔽微信热更新补丁（重启微信生效）");
         bindToggle(a, sp, psSensor, "enhance_ps_sensor", true, "后台传感器治理");
         bindToggle(a, sp, psPreload, "enhance_ps_preload", true, "禁小程序/XWeb 预热");
         bindToggle(a, sp, psFinderPreload, "enhance_ps_finder_preload", true, "禁视频号预加载");

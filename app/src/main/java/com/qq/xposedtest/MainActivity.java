@@ -14,6 +14,7 @@ import com.google.android.material.bottomnavigation.BottomNavigationView;
 import com.google.android.material.navigation.NavigationBarView;
 import com.qq.xposedtest.coloros.AntiFraudCleanupHelper;
 import com.qq.xposedtest.coloros.ColorOsSettings;
+import com.qq.xposedtest.coloros.OnePlusRedOneHelper;
 import com.qq.xposedtest.coloros.SystemBloatCleanupHelper;
 import com.qq.xposedtest.coloros.WirelessAdbHelper;
 import java.io.BufferedReader;
@@ -56,6 +57,7 @@ public class MainActivity extends AppCompatActivity {
         OplusOtaLinkHelper.bind(this);
         ColorOsSettings.bind(this);
         WirelessAdbHelper.bind(this);
+        OnePlusRedOneHelper.bind(this);
         AntiFraudCleanupHelper.bind(this);
         SystemBloatCleanupHelper.bind(this);
         setupNavigation();

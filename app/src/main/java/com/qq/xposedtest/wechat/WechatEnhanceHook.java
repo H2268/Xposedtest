@@ -164,7 +164,25 @@ public final class WechatEnhanceHook {
 
     /* JADX INFO: Access modifiers changed from: private */
     public final boolean prefBool(String key, boolean def) {
-        return prefs.getBoolean(key, def);
+        boolean val = prefs.getBoolean(key, def);
+        if ("enhance_block_tinker".equals(key)) {
+            syncLocalBlockTinker(val);
+        }
+        return val;
+    }
+
+    private final void syncLocalBlockTinker(boolean enabled) {
+        Application app = appRef;
+        if (app == null) {
+            return;
+        }
+        try {
+            SharedPreferences sp = app.getSharedPreferences("hxd_enhance_local", 0);
+            if (!sp.contains("enhance_block_tinker") || sp.getBoolean("enhance_block_tinker", true) != enabled) {
+                sp.edit().putBoolean("enhance_block_tinker", enabled).apply();
+            }
+        } catch (Throwable ignored) {
+        }
     }
 
     public final void installMainHooks(Application app, ClassLoader cl, Method insertMethod, Method sendPatMethod, Method voiceTransformMethod, Method voiceEnterMethod, Method chatBindMethod, Method snsCopyStateMethod, Method emojiDecodeMethod, Method silkSetSpeedMethod, Method silkStartPlayMethod, Method voiceForwardPrepMethod, Class<?> uploadVoiceCls, Method sendTypingMethod, Method chatMenuCreateMethod, Method chatMenuClickMethod, Method bizAdOpenMethod, Method bizAdRecOpenMethod, Method bizAdOftenReadOpenMethod, Method bizAdNotifyFrameSetMethod, Method bizAdNotifyServerInfoMethod) {
@@ -208,6 +226,13 @@ public final class WechatEnhanceHook {
         installAutoPcLogin(cl);
         installUnlimitForward(cl);
         installBlockUpdate(cl);
+        installBlockTinkerRuntime(cl);
+        mainHandler.postDelayed(new Runnable() {
+            @Override
+            public void run() {
+                prefBool("enhance_block_tinker", true);
+            }
+        }, 2500L);
         installAutoVoiceToText(insertMethod, voiceTransformMethod, voiceEnterMethod);
         installSnsNoFold(snsCopyStateMethod);
         installEmojiDecodeCache(emojiDecodeMethod);
@@ -681,11 +706,13 @@ public final class WechatEnhanceHook {
     }
 
     /* private */ final void installDefaultOriginalImage(ClassLoader cl) {
-        Object objM3559constructorimpl = null;
+        boolean hookedAlbum = false;
+        boolean hookedPicker = false;
+        boolean hookedPickerArgs = false;
+        boolean hookedPreview = false;
+        final WechatEnhanceHook wechatEnhanceHook = this;
         try {
-            Result.Companion companion = com.qq.xposedtest.KtShim.Result.INSTANCE;
-            final WechatEnhanceHook wechatEnhanceHook = this;
-            XposedHelpers.findAndHookMethod(cl.loadClass("com.tencent.mm.plugin.gallery.ui.AlbumPreviewUI"), "onCreate", new Object[]{Bundle.class, new XC_MethodHook() { // from class: com.qq.xposedtest.wechat.WechatEnhanceHook$installDefaultOriginalImage$1$1
+            XposedHelpers.findAndHookMethod(cl.loadClass("com.tencent.mm.plugin.gallery.ui.AlbumPreviewUI"), "onCreate", new Object[]{Bundle.class, new XC_MethodHook() {
                 protected void beforeHookedMethod(XC_MethodHook.MethodHookParam param) {
                     Intent intent;
                     Intrinsics.checkNotNullParameter(param, "param");
@@ -694,34 +721,117 @@ public final class WechatEnhanceHook {
                     if (act == null || (intent = act.getIntent()) == null || intent.getBooleanExtra("is_from_emoji_ALBUM", false)) {
                         return;
                     }
-                    if (WechatEnhanceHook.this.prefBool("enhance_original_img", true)) {
-                        if (!intent.hasExtra("send_raw_img")) {
-                            intent.putExtra("send_raw_img", true);
-                        }
-                        if (!intent.hasExtra("key_send_raw_image")) {
-                            intent.putExtra("key_send_raw_image", true);
-                        }
+                    Bundle savedState = (param.args != null && param.args.length > 0 && param.args[0] instanceof Bundle)
+                            ? (Bundle) param.args[0]
+                            : null;
+                    if (savedState == null && WechatEnhanceHook.this.prefBool("enhance_original_img", true)) {
+                        intent.putExtra("send_raw_img", true);
+                        intent.putExtra("key_send_raw_image", true);
                     }
                     if (WechatEnhanceHook.this.prefBool("enhance_unlimit_select", true)) {
                         int sourceType = intent.getIntExtra("query_source_type", 0);
                         int curMax = intent.getIntExtra("max_select_count", -1);
                         if (sourceType != 4 && curMax == 9) {
                             intent.putExtra("max_select_count", 30);
-                            WechatEnhanceHook.this.logI("聊天选图上限已提升: 9 → 30 (source=" + sourceType + ")");
+                            WechatEnhanceHook.this.logI("聊天选图上限已提升: 9 → 30 (AlbumPreviewUI, source=" + sourceType + ")");
                         }
                     }
                 }
             }});
-            wechatEnhanceHook.logI("发图默认原图 + 选图上限提升已安装 (AlbumPreviewUI)");
-            objM3559constructorimpl = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(Unit.INSTANCE);
+            hookedAlbum = true;
         } catch (Throwable th) {
-            Result.Companion companion2 = com.qq.xposedtest.KtShim.Result.INSTANCE;
-            objM3559constructorimpl = com.qq.xposedtest.KtShim.Result.m3559constructorimpl(ResultKt.createFailure(th));
+            INSTANCE.logE("发图默认原图(AlbumPreviewUI)安装失败", th);
         }
-        Throwable thM3562exceptionOrNullimpl = com.qq.xposedtest.KtShim.Result.m3562exceptionOrNullimpl(objM3559constructorimpl);
-        if (thM3562exceptionOrNullimpl != null) {
-            INSTANCE.logE("发图默认原图安装失败", thM3562exceptionOrNullimpl);
+
+        try {
+            XposedHelpers.findAndHookMethod(cl.loadClass("com.tencent.mm.plugin.gallery.ui.ImagePreviewUI"), "onCreate", new Object[]{Bundle.class, new XC_MethodHook() {
+                @Override
+                protected void beforeHookedMethod(XC_MethodHook.MethodHookParam param) {
+                    Object obj = param.thisObject;
+                    Activity act = obj instanceof Activity ? (Activity) obj : null;
+                    Intent intent = act != null ? act.getIntent() : null;
+                    if (intent == null || intent.getBooleanExtra("is_from_emoji_ALBUM", false)) {
+                        return;
+                    }
+                    Bundle savedState = (param.args != null && param.args.length > 0 && param.args[0] instanceof Bundle)
+                            ? (Bundle) param.args[0]
+                            : null;
+                    if (savedState == null && !intent.hasExtra("send_raw_img") && WechatEnhanceHook.this.prefBool("enhance_original_img", true)) {
+                        intent.putExtra("send_raw_img", true);
+                    }
+                }
+            }});
+            hookedPreview = true;
+        } catch (Throwable ignored) {
         }
+
+        try {
+            Class<?> pickerArgsCls = cl.loadClass("com.tencent.mm.plugin.picker.scene.chatting.ChattingLocalMediaPickerFeatureArguments");
+            XposedHelpers.findAndHookMethod(pickerArgsCls, "getInitialSendOriginal", new XC_MethodHook() {
+                @Override
+                protected void beforeHookedMethod(MethodHookParam param) {
+                    if (WechatEnhanceHook.this.prefBool("enhance_original_img", true)) {
+                        param.setResult(Boolean.TRUE);
+                    }
+                }
+            });
+            XposedBridge.hookAllConstructors(pickerArgsCls, new XC_MethodHook() {
+                @Override
+                protected void afterHookedMethod(MethodHookParam param) {
+                    if (param.thisObject != null && WechatEnhanceHook.this.prefBool("enhance_original_img", true)) {
+                        try {
+                            XposedHelpers.setBooleanField(param.thisObject, "initialSendOriginal", true);
+                        } catch (Throwable ignored) {
+                        }
+                    }
+                }
+            });
+            hookedPickerArgs = true;
+        } catch (Throwable th) {
+            INSTANCE.logE("新版选图器默认原图(ChattingLocalMediaPickerFeatureArguments)安装失败", th);
+        }
+
+        try {
+            Class<?> pickerUiCls = cl.loadClass("com.tencent.mm.plugin.picker.LocalMediaPickerUI");
+            XposedHelpers.findAndHookMethod(pickerUiCls, "onCreate", Bundle.class, new XC_MethodHook() {
+                @Override
+                protected void beforeHookedMethod(MethodHookParam param) {
+                    Object obj = param.thisObject;
+                    Activity act = obj instanceof Activity ? (Activity) obj : null;
+                    Intent intent = act != null ? act.getIntent() : null;
+                    if (intent == null) {
+                        return;
+                    }
+                    Bundle savedState = (param.args != null && param.args.length > 0 && param.args[0] instanceof Bundle)
+                            ? (Bundle) param.args[0]
+                            : null;
+                    if (savedState == null && WechatEnhanceHook.this.prefBool("enhance_original_img", true)) {
+                        try {
+                            Object featArgs = intent.getParcelableExtra("local_media_picker_feature_arguments");
+                            if (featArgs != null) {
+                                XposedHelpers.setBooleanField(featArgs, "initialSendOriginal", true);
+                            }
+                        } catch (Throwable ignored) {
+                        }
+                    }
+                    if (WechatEnhanceHook.this.prefBool("enhance_unlimit_select", true)) {
+                        int curMax = intent.getIntExtra("local_media_picker_max_select_count", -1);
+                        if (curMax == 9) {
+                            intent.putExtra("local_media_picker_max_select_count", 30);
+                            WechatEnhanceHook.this.logI("聊天选图上限已提升: 9 → 30 (LocalMediaPickerUI)");
+                        }
+                    }
+                }
+            });
+            hookedPicker = true;
+        } catch (Throwable th) {
+            INSTANCE.logE("新版选图器选图上限(LocalMediaPickerUI)安装失败", th);
+        }
+
+        wechatEnhanceHook.logI("发图默认原图 + 选图上限提升已安装 (AlbumPreviewUI=" + hookedAlbum
+                + ", LocalMediaPickerUI=" + hookedPicker
+                + ", PickerArgs=" + hookedPickerArgs
+                + ", ImagePreviewUI=" + hookedPreview + ")");
     }
 
     /* private */ final void installAutoPcLogin(ClassLoader cl) {
@@ -891,6 +1001,46 @@ public final class WechatEnhanceHook {
         if (thM3562exceptionOrNullimpl != null) {
             INSTANCE.logE("微信更新弹窗拦截安装失败", thM3562exceptionOrNullimpl);
         }
+    }
+
+    private final void installBlockTinkerRuntime(ClassLoader cl) {
+        boolean hookedSync = false;
+        boolean hookedPatchSvc = false;
+        try {
+            Class<?> syncRespCls = cl.loadClass("com.tencent.mm.plugin.hp.util.TinkerSyncResponse");
+            XposedHelpers.findAndHookMethod(syncRespCls, "a", new XC_MethodHook() {
+                @Override
+                protected void beforeHookedMethod(MethodHookParam param) {
+                    if (WechatEnhanceHook.this.prefBool("enhance_block_tinker", true)) {
+                        Object patchId = null;
+                        try {
+                            patchId = XposedHelpers.getObjectField(param.thisObject, "m");
+                        } catch (Throwable ignored) {
+                        }
+                        WechatEnhanceHook.this.logI("已拦截微信热更补丁云控下发 (TinkerSyncResponse, patchId=" + patchId + ")");
+                        param.setResult(Boolean.FALSE);
+                    }
+                }
+            });
+            hookedSync = true;
+        } catch (Throwable th) {
+            INSTANCE.logE("TinkerSyncResponse 热更云控拦截安装失败", th);
+        }
+        try {
+            Class<?> patchSvcCls = cl.loadClass("com.tencent.tinker.lib.service.TinkerPatchService");
+            XposedHelpers.findAndHookMethod(patchSvcCls, "onHandleIntent", Intent.class, new XC_MethodHook() {
+                @Override
+                protected void beforeHookedMethod(MethodHookParam param) {
+                    if (WechatEnhanceHook.this.prefBool("enhance_block_tinker", true)) {
+                        WechatEnhanceHook.this.logI("已拦截微信 Tinker 热更补丁合成服务 (runtime TinkerPatchService)");
+                        param.setResult(null);
+                    }
+                }
+            });
+            hookedPatchSvc = true;
+        } catch (Throwable ignored) {
+        }
+        logI("微信热更补丁运行期拦截已安装 (syncResp=" + hookedSync + ", patchService=" + hookedPatchSvc + ")");
     }
 
     /* private */ final void installAutoLoadOriginalImage(ClassLoader cl) {
@@ -2405,6 +2555,11 @@ public final class WechatEnhanceHook {
         }
     }
 
+    /* private */ final void runLinkBypassJs(final Object webView) {
+        final String js = "\n    (function(){\n      try {\n        if (window.__hxdLinkBypassed) return 'already';\n        function tryBypass() {\n          if (window.__hxdLinkBypassed) return true;\n          var host = (location.hostname || '').toLowerCase();\n          var bodyText = (document.body && document.body.innerText) || '';\n          var isIntercept = host.indexOf('weixin110.qq.com') !== -1\n            || (bodyText.indexOf('非微信官方网页') !== -1 && (bodyText.indexOf('继续访问') !== -1 || bodyText.indexOf('仍要访问') !== -1))\n            || (bodyText.indexOf('将要访问') !== -1 && bodyText.indexOf('申请恢复访问') !== -1);\n          if (!isIntercept) return false;\n          var els = document.querySelectorAll('a,button,div,span,p,label');\n          var target = null;\n          for (var i = 0; i < els.length; i++) {\n            var el = els[i];\n            var t = (el.textContent || '').trim();\n            if (t === '继续访问' || t === '仍要访问') {\n              target = el;\n            }\n          }\n          if (target) {\n            window.__hxdLinkBypassed = true;\n            var clickable = target.closest ? (target.closest('a,button,[role=\"button\"]') || target) : target;\n            clickable.click();\n            if (clickable !== target) { try { target.click(); } catch (e) {} }\n            return true;\n          }\n          return false;\n        }\n        if (tryBypass()) return 'clicked';\n        if (!window.__hxdLinkBypassObs && document.body) {\n          window.__hxdLinkBypassObs = new MutationObserver(function(){\n            if (tryBypass() && window.__hxdLinkBypassObs) {\n              window.__hxdLinkBypassObs.disconnect();\n            }\n          });\n          window.__hxdLinkBypassObs.observe(document.body, { childList: true, subtree: true, characterData: true });\n          setTimeout(function(){\n            tryBypass();\n            if (window.__hxdLinkBypassObs) { window.__hxdLinkBypassObs.disconnect(); }\n          }, 4000);\n        }\n        return 'watching';\n      } catch (e) { return 'err:' + e; }\n    })();\n  ";
+        evalJs(webView, js);
+    }
+
     /* JADX INFO: Access modifiers changed from: private */
     public final void onWebPageEvent(final Object webView, String url) {
         if (com.qq.xposedtest.KtShim.Strings.contains$default((CharSequence) url, (CharSequence) "mp.weixin.qq.com", false, 2, (Object) null) && prefBool("enhance_mp_no_ad", true)) {
@@ -2435,7 +2590,17 @@ public final class WechatEnhanceHook {
                 logI("跳过外链拦截(onPage): " + StringsKt.take(direct, 120));
                 return;
             }
-            evalJs(webView, "\n    (function(){\n      try {\n        if (window.__hxdLinkBypassed) return;\n        var btns = document.querySelectorAll('a,button,div');\n        for (var i = 0; i < btns.length; i++) {\n          var t = (btns[i].textContent || '').trim();\n          if (t === '继续访问' || t === '仍要访问') {\n            window.__hxdLinkBypassed = true;\n            btns[i].click();\n            return;\n          }\n        }\n        var desc = document.querySelector('.weui-msg__desc, #url, p');\n        if (desc) {\n          var m = (desc.textContent || '').match(/https?:\\/\\/[^\\s\"'<>]+/);\n          if (m && m[0] && m[0].indexOf('weixin110.qq.com') === -1) {\n            window.__hxdLinkBypassed = true;\n            location.replace(m[0]);\n          }\n        }\n      } catch (e) {}\n    })();\n  ");
+            runLinkBypassJs(webView);
+            View view2 = webView instanceof View ? (View) webView : null;
+            if (view2 != null) {
+                view2.postDelayed(new Runnable() {
+                    @Override
+                    public void run() {
+                        WechatEnhanceHook.INSTANCE.runLinkBypassJs(webView);
+                    }
+                }, 500L);
+            }
+            logI("尝试通过 JS 跳过外链拦截(onPage): " + StringsKt.take(url, 120));
         }
     }
 
@@ -2544,7 +2709,7 @@ public final class WechatEnhanceHook {
     /* private */ final boolean isInterceptPage(String url) {
         String lower = url.toLowerCase(Locale.ROOT);
         Intrinsics.checkNotNullExpressionValue(lower, "toLowerCase(...)");
-        return com.qq.xposedtest.KtShim.Strings.contains$default((CharSequence) lower, (CharSequence) "weixin110.qq.com/cgi-bin/mmspamsupport-bin/newredirectconfirmcgi", false, 2, (Object) null) || com.qq.xposedtest.KtShim.Strings.contains$default((CharSequence) lower, (CharSequence) "weixin110.qq.com/cgi-bin/readtemplate", false, 2, (Object) null) || com.qq.xposedtest.KtShim.Strings.contains$default((CharSequence) lower, (CharSequence) "mp.weixin.qq.com/mp/redirect", false, 2, (Object) null) || com.qq.xposedtest.KtShim.Strings.contains$default((CharSequence) lower, (CharSequence) "open.weixin.qq.com/connect/confirm", false, 2, (Object) null);
+        return com.qq.xposedtest.KtShim.Strings.contains$default((CharSequence) lower, (CharSequence) "weixin110.qq.com/", false, 2, (Object) null) || com.qq.xposedtest.KtShim.Strings.contains$default((CharSequence) lower, (CharSequence) "mp.weixin.qq.com/mp/redirect", false, 2, (Object) null) || com.qq.xposedtest.KtShim.Strings.contains$default((CharSequence) lower, (CharSequence) "open.weixin.qq.com/connect/confirm", false, 2, (Object) null);
     }
 
     /* JADX INFO: Access modifiers changed from: private */

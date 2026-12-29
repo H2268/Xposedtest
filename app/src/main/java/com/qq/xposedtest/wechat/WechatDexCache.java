@@ -34,11 +34,15 @@ public final class WechatDexCache {
     private final SharedPreferences sp;
 
     public WechatDexCache(Application app) {
+        this(app, app.getClassLoader());
+    }
+
+    public WechatDexCache(Application app, ClassLoader cl) {
         Intrinsics.checkNotNullParameter(app, "app");
         SharedPreferences sharedPreferences = app.getSharedPreferences("hxd_wechat_dexkit_cache", 0);
         Intrinsics.checkNotNullExpressionValue(sharedPreferences, "getSharedPreferences(...)");
         this.sp = sharedPreferences;
-        this.fingerprint = computeFingerprint(app);
+        this.fingerprint = computeFingerprint(app, cl);
     }
 
     public final String getFingerprint() {
@@ -286,7 +290,7 @@ public final class WechatDexCache {
         return (Class) objM3559constructorimpl;
     }
 
-    private final String computeFingerprint(Application app) {
+    private final String computeFingerprint(Application app, ClassLoader cl) {
         Object objM3559constructorimpl = null;
         long verCode;
         Object objM3559constructorimpl2 = null;
@@ -322,6 +326,11 @@ public final class WechatDexCache {
             objM3559constructorimpl2 = 0L;
         }
         long apkMod = ((Number) objM3559constructorimpl2).longValue();
+        String clInfo = cl != null ? (cl.getClass().getName() + ":" + cl.toString()) : "";
+        boolean tinkerActive = clInfo.toLowerCase(java.util.Locale.ROOT).contains("tinker");
+        if (!tinkerActive) {
+            return "v12|" + verCode + "|" + apkMod + "|tinker_disabled";
+        }
         File tinkerDir = new File(app.getDataDir(), "tinker");
         try {
             Result.Companion companion5 = com.qq.xposedtest.KtShim.Result.INSTANCE;
